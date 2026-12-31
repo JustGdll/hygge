@@ -20,11 +20,13 @@
 /BepInEx/plugins/PointAiming/
 /BepInEx/plugins/HollywoodFX/
 /BepInEx/plugins/SPTushonka.SeasonBackport/
+/BepInEx/plugins/Tyfon.DebugTooltip.dll
 
 /BepInEx/config/com.terkoiz.skipper.cfg
 /BepInEx/config/com.dark.skipperextended.cfg
 /BepInEx/config/com.rdprint.DadGamerMode.cfg
 /BepInEx/config/com.vipe-exx2.pointaiming.cfg
+/BepInEx/config/com.tyfon.debugtooltip.cfg
 
 # Ignore logs and cache files
 *.log
