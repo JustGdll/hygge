@@ -7,7 +7,7 @@
 !/BepInEx/plugins/
 !Setup_Mods.bat
 !Update_Mods.bat
-!Upload Mods.bat
+!Sync_Mods.bat
 
 # Keep config synced, except for the excluded mods below
 !/BepInEx/config/
