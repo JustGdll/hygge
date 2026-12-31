@@ -1,0 +1,36 @@
+# Ignore everything in the SPT folder by default
+/*
+
+# Only allow BepInEx/plugins to be uploaded
+!/BepInEx/
+/BepInEx/*
+!/BepInEx/plugins/
+!Setup_Mods.bat
+!Update_Mods.bat
+!Upload Mods.bat
+!tools/
+!tools/7za.exe
+
+
+# Keep config synced, except for the excluded mods below
+!/BepInEx/config/
+
+# --- Excluded Mods ---
+/BepInEx/plugins/POMSix/HeightCache
+/BepInEx/plugins/SkipperExtended/
+/BepInEx/plugins/Terkoiz.Skipper/
+/BepInEx/plugins/RDPrint.DadGamerMode/
+/BepInEx/plugins/PointAiming/
+/BepInEx/plugins/HollywoodFX/
+/BepInEx/plugins/SPTushonka.SeasonBackport/
+
+/BepInEx/config/com.terkoiz.skipper.cfg
+/BepInEx/config/com.dark.skipperextended.cfg
+/BepInEx/config/com.rdprint.DadGamerMode.cfg
+/BepInEx/config/com.vipe-exx2.pointaiming.cfg
+
+# Ignore logs and cache files
+*.log
+*.cache
+
+!mods.json
