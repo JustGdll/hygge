@@ -3,7 +3,7 @@
   "mods": [
     {
       "name": "SeasonBackport",
-      "version": "1.0.0-pre2",
+      "version": "1.0.0-pre2.1",
       "url": "https://patcher.sp-tushonka.com/mods/SeasonBackport-1.0.0-pre2.7z",
       "dest": "."
     }
