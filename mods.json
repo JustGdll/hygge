@@ -2,12 +2,6 @@
   "version": 1,
   "mods": [
     {
-      "name": "HollywoodFX",
-      "version": "3.1.0",
-      "url": "https://github.com/SleepingPills/HollywoodFX/releases/download/v3.1.0/HollywoodFX_3.1.0.zip",
-      "dest": "."
-    },
-    {
       "name": "SeasonBackport",
       "version": "1.0.0-pre2",
       "url": "https://patcher.sp-tushonka.com/mods/SeasonBackport-1.0.0-pre2.7z",
