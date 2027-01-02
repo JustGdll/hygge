@@ -5,17 +5,24 @@ cd /d "%~dp0"
 set "MANIFEST=%~dp0mods.json"
 set "STATE_FILE=%LOCALAPPDATA%\SPTModUpdater\installed_mods.json"
 
-echo Syncing SPT mods from GitHub...
-git fetch origin
-git reset --hard origin/main
-if errorlevel 1 (
-    echo [ERROR] Git sync failed.
-    goto :fail
-)
-
 if not exist "%MANIFEST%" (
     echo [ERROR] Manifest not found: %MANIFEST%
     goto :fail
+)
+
+if "%SKIP_GIT_RESET%"=="1" (
+    echo Skipping git reset because SKIP_GIT_RESET=1.
+) else (
+    echo Syncing SPT mods from GitHub...
+    copy /y "%MANIFEST%" "%TEMP%\spt_mods_local.json" >nul 2>&1
+    git fetch origin
+    git reset --hard origin/main
+    if errorlevel 1 (
+        echo [ERROR] Git sync failed.
+        goto :fail
+    )
+    REM If you want local mods.json edits to win over GitHub temporarily, uncomment the next line:
+    REM copy /y "%TEMP%\spt_mods_local.json" "%MANIFEST%" >nul 2>&1
 )
 
 REM Locate 7-Zip (bundled tools folder first, then PATH, then default install)
@@ -79,11 +86,13 @@ if "%URL%"=="" (
     exit /b 0
 )
 
-if not "%VER%"=="" (
-    call :check_installed_version "%NAME%" "%VER%"
-    if !errorlevel! EQU 0 (
-        echo %NAME% is already at v%VER% - skipping download.
-        exit /b 0
+if not "%FORCE_REINSTALL%"=="1" (
+    if not "%VER%"=="" (
+        call :check_installed_version "%NAME%" "%VER%"
+        if !errorlevel! EQU 0 (
+            echo %NAME% is already at v%VER% - skipping download.
+            exit /b 0
+        )
     )
 )
 
@@ -133,4 +142,29 @@ set "SPT_STATE_FILE=%STATE_FILE%"
 set "SPT_MOD_NAME=%~1"
 set "SPT_MOD_VER=%~2"
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-    "$p =$env:S
+    "$p = $env:SPT_STATE_FILE;" ^
+    "if (-not (Test-Path -LiteralPath $p)) { exit 1 };" ^
+    "try { $d = Get-Content -Raw -LiteralPath $p | ConvertFrom-Json } catch { exit 1 };" ^
+    "if ($null -eq $d -or $null -eq $d.PSObject.Properties[$env:SPT_MOD_NAME]) { exit 1 };" ^
+    "if ([string]$d.($env:SPT_MOD_NAME) -eq $env:SPT_MOD_VER) { exit 0 } else { exit 1 }"
+exit /b %errorlevel%
+
+:save_installed_version
+set "SPT_STATE_FILE=%STATE_FILE%"
+set "SPT_MOD_NAME=%~1"
+set "SPT_MOD_VER=%~2"
+powershell -NoProfile -ExecutionPolicy Bypass -Command ^
+    "$p = $env:SPT_STATE_FILE;" ^
+    "$dir = Split-Path -Parent $p;" ^
+    "if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null };" ^
+    "$d = @{};" ^
+    "if (Test-Path -LiteralPath $p) { try { $raw = Get-Content -Raw -LiteralPath $p | ConvertFrom-Json; if ($raw) { $raw.PSObject.Properties | ForEach-Object { $d[$_.Name] = $_.Value } } } catch {} };" ^
+    "$d[$env:SPT_MOD_NAME] = $env:SPT_MOD_VER;" ^
+    "$d | ConvertTo-Json | Set-Content -LiteralPath $p -Encoding UTF8"
+exit /b %errorlevel%
+
+:fail
+echo.
+echo Update failed.
+pause
+exit /b 1
