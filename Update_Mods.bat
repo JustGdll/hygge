@@ -35,8 +35,9 @@ if not defined SEVENZIP (
 
 REM Parse manifest into tab-separated rows: name<TAB>version<TAB>url<TAB>dest
 set "ROWS=%TEMP%\spt_manifest_%RANDOM%.tsv"
+set "SPT_MANIFEST=%MANIFEST%"
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-    "$m = Get-Content -Raw -LiteralPath '%MANIFEST%' | ConvertFrom-Json;" ^
+    "$m = Get-Content -Raw -LiteralPath $env:SPT_MANIFEST | ConvertFrom-Json;" ^
     "foreach ($item in $m.mods) {" ^
     "  $name = ($item.name -replace '[\r\n\t]', ' ');" ^
     "  $ver  = ([string]$item.version) -replace '[\r\n\t]', '';" ^
@@ -128,7 +129,8 @@ echo %NAME% updated to v%VER%.
 exit /b 0
 
 :check_installed_version
+set "SPT_STATE_FILE=%STATE_FILE%"
+set "SPT_MOD_NAME=%~1"
+set "SPT_MOD_VER=%~2"
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-    "$p = '%STATE_FILE%';" ^
-    "if (-not (Test-Path -LiteralPath $p)) { exit 1 };" ^
-    "$s = Get-Content -Raw -LiteralPath$p | ConvertFrom-Json;" ^
+    "$p =$env:S
