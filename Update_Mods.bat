@@ -88,10 +88,15 @@ if not "%VER%"=="" (
 
 echo.
 echo Downloading %NAME% ^(v%VER%^)...
-curl.exe -fSL --retry 3 --retry-delay 2 -o "%TMP_FILE%" "%URL%"
+echo URL: %URL%
+curl.exe -fSL -C - --retry 5 --retry-delay 3 --retry-all-errors -o "%TMP_FILE%" "%URL%"
 if errorlevel 1 (
-    echo [ERROR] Failed to download %NAME%.
-    exit /b 1
+    echo [WARN] Standard download failed for %NAME%. Retrying with TLS 1.2...
+    curl.exe -fSL -C - --tls-max 1.2 --retry 5 --retry-delay 3 --retry-all-errors -o "%TMP_FILE%" "%URL%"
+    if errorlevel 1 (
+        echo [ERROR] Failed to download %NAME%.
+        exit /b 1
+    )
 )
 
 if exist "%TMP_DIR%" rmdir /s /q "%TMP_DIR%"
@@ -126,27 +131,4 @@ exit /b 0
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
     "$p = '%STATE_FILE%';" ^
     "if (-not (Test-Path -LiteralPath $p)) { exit 1 };" ^
-    "$s = Get-Content -Raw -LiteralPath $p | ConvertFrom-Json;" ^
-    "$cur = $s.'%~1';" ^
-    "if ($cur -eq '%~2') { exit 0 } else { exit 1 }"
-exit /b %errorlevel%
-
-:save_installed_version
-powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-    "$p = '%STATE_FILE%';" ^
-    "$dir = Split-Path -Parent $p;" ^
-    "if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null };" ^
-    "$s = @{};" ^
-    "if (Test-Path -LiteralPath $p) {" ^
-    "  $existing = Get-Content -Raw -LiteralPath $p | ConvertFrom-Json;" ^
-    "  foreach ($prop in $existing.PSObject.Properties) { $s[$prop.Name] = [string]$prop.Value }" ^
-    "};" ^
-    "$s['%~1'] = '%~2';" ^
-    "$s | ConvertTo-Json | Set-Content -LiteralPath $p -Encoding UTF8"
-exit /b %errorlevel%
-
-:fail
-echo.
-echo Update finished with errors.
-pause
-exit /b 1
+    "$s = Get-Content -Raw -LiteralPath$p | ConvertFrom-Json;" ^
