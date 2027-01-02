@@ -1,0 +1,1538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1725 1802">
+  <!-- Generator: Adobe Illustrator 31.0.1, SVG Export Plug-In . SVG Version: 2.1.5 Build 8)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #101923;
+      }
+
+      .st1 {
+        fill: #252b32;
+      }
+
+      .st1, .st2, .st3 {
+        fill-rule: evenodd;
+      }
+
+      .st4 {
+        fill: #ffce00;
+      }
+
+      .st2 {
+        fill: #70777f;
+      }
+
+      .st3 {
+        fill: #182431;
+      }
+
+      .st5 {
+        display: none;
+      }
+
+      .st6 {
+        fill: none;
+        stroke: #182431;
+        stroke-linejoin: round;
+        stroke-width: 6px;
+      }
+    </style>
+  </defs>
+  <g id="Ground" class="st5" inkscape:groupmode="layer" inkscape:label="Ground Level">
+    <g id="Ground_Exterior">
+      <path class="st6" d="M1111,568h15v-16l37,2,1,44,6-1,4-4,2-7,14.97-26,1.11-10,4.34-24,5.58-31v-36l-.2-1.23-1.8-10.77-3-102.33,3-8.67v-28l-5-5h-102v200h-2v79h3v-2h5.5l-.5-12h24.44-12.44H1111ZM1094,592v-5h-9v2h-9v-48h-22v-43l-16-1-2,7,1,110h-144l1,122M687,735v-121h-142v-26h-28v67h-21v-13h-3v-7h-3v7h-3v43.99l-56-.32.04-27.67h-9.04v111h-37v4h-25v-4h-13v78h-4v-11.92M325,835.08v-66.08h-17v-20h52v-4h25v4h16v-161h-16v3h-22v-27h22v3h14v-10h25v10h70v-10h25v10h26l-.36-439,492.36,1v103h158l5-5v-81h-1l3-6-1-19c4.06-8.46,9.32-17.47,14-26l4-3,3-6,4-1,4-4c10.44-10.77,20.29-21.96,30.55-32.87,11.33-11.67,22.68-22.37,33.45-34.13l6-9h52l-8,19c-11.58,13.86-23.27,27.88-35.39,41.22-20.39,21.99-40.11,44.61-57.61,68.78l-7,10v83l4,5,40-1v73l-39-1-4,4-1,29,2.43,9-1.43,82.67-3.84,30.08-.16,1.25,2,16.33-.83,35.34c-.07,15.84,2.75,31.8,1.93,48.33l-27.1,50c-15.38,16.08-30.8,31.85-45.29,48.94-2.84,6.35-6.62,10.85-6.71,17.06l-2,1v137h0v111h2v7l225,1v-3h16v-1c1.06-1.93,1.94-4.08,3-6v-3l-.14-.4-18.86-6.6-6-2c-19.88-6.63-40.24-13.95-60-20h-9v-50h18c25.02,8.65,49.94,17.76,75,26l17,5h1v-3c.73-.92,1.27-2.08,2-3v-1h2c8.85,2.83,17.79,5.21,27,7v1h259v14h5v45h-5v4h5v45h-5v15h-310v-9h-19v-3h-191v42h3l4,3,17-1c38.13-.83,60.05,2.69,95,18l20,7v4l44-1,4,2,262,2v121h-308v-6.67l-20-4.33h-233l1,76h-195l-2,96h2v19h17v-16l20-1,4,3,2,36-2,7-4,2-1,13v90l.67,1h16.33v40h-16v191h-13v-191h-15v-40h13v-4h2v-100h-2v-2h-5v-4.67l-19,.67v46h2v3h8v11h-9l-1,2v152l-176,2v-115h-8v6h-10v54l-11,81v150l-2,16-1,4h-8l3-21v-16h-36v16l-3,21h-8l3-21v-150l11-81v-83h-8v-10h8v-57l11-82v-45l7-1-1-6h-6v-13h6v-4h-24l-22,1v-2h-3v2h-28l-7-1-42-29-86-6-11-2-23-4-3-7-16-2v-19.75l-17-.25-.17-4.5-317.83.5v-4h-4v3h-21v-51h21l1,2,3-4,335-1v-36l-335-2v-4h-4v3h-21v-51h21v3h4v-4l313,1,1-3h21v-35l-16.67-2.17-318.33.17v-4h-4v2h-21v-51h21v3h4v-4l266,1v-96.92M343,835.08v11.92l4,2-1,78v5h25l12-3h11v-20.56l10.33-5.77,11.23,2.22,18.22,1.11,59.72-10.33,20.5-8.67,11-18,6-2.5,4.05-3.83,5.95,2.33,18-3,12-4,8.17,2,5.83,4,26-1,22,1,12,3.5,7,1.5,11.33-3,5.67-2.83,3.5-3.17,6.5-5h8v-120M894,736v50l14,1v-13l20.02-.1-.02,13.1h14.22l-.05-7.61,31.83.17v7.44l9-1,14.5-14.67,64.5-74.33h2l1.78-1.89,2.33-3.11c14.93-12.23,30.64-25.89,43.13-40.31,4.96-5.89,9.71-11.88,14.76-17.69l.22-4.33-.22-2.67v-19h-3l-29,1,1-17h-1M1129,702v229h-45v-76h-48.5v-24c0-28,25.5-63,50.5-86s28-24,38-43H1129ZM1154,1027h23l3-2v-42h-56v10h14v22h-14v10h28L1154,1027ZM1096,1022h6v3h13v-10h-13v-22h13l-1-10-12,3h-18v36H1096ZM982,815.6l10-23.6h-18v5l-31.78-.44v-5.56h-14.22v19h-20v-16l-7.28.44-6.72,2.56v58l2.42,10.42,15.58,3.58,33.92-6,3.08-8h33V815.6ZM711,1334l1-86-1-4h-12v4l7,1v13h-7v6h7v30l-12,98v26h10v7h5v-5h2V1334ZM1114,1117v-9h-12v-21h12v-11h-12l-1,3h-17v38H1114ZM1124,1080v6h13v22h-13v9h56v-41l-4-1h-52V1080ZM1290,1087l-24-9-18-2h-3.56l-.47,41h-16.39l.42-42h-27l-5,1v41h121l8-3,5-1-3-6-6-5-4-3L1290,1087ZM1073,303h-37v162h4v-4l38-1v-157H1073ZM422,588v48h8v-33h57v13h3v9h3v-7h3v-30H422Z"/>
+    </g>
+    <g id="Ground_Ground" inkscape:label="Ground">
+      <path id="Ground_East_Floor" class="st2" d="M1111,568h15v-16l37,2,1,44,6-1,4-4,2-7,14.97-26,1.11-10,4.34-24,5.58-31v-36l-.2-1.23-1.8-10.77-3-102.33,3-8.67v-28l-5-5h-102v200h-2v79h3v-2h5.5l-.5-12h24.44-12.44H1111ZM1094,592v-5h-9v2h-9v-48h-22v-43l-16-1-2,7,1,110h-144l1,122-207-1v-121h-142v-26h-28v67h-21v-13h-3v-7h-3v7h-3v43.99l-56-.32.04-27.67h-9.04v111h-37v4h-25v-4h-13v78h-4v-11.92h-18v-66.08h-17v-20h52v-4h25v4h16v-161h-16v3h-22v-27h22v3h14v-10h25v10h70v-10h25v10h26l-.36-439,492.36,1v103h158l5-5v-81h-1l3-6-1-19c4.06-8.46,9.32-17.47,14-26l4-3,3-6,4-1,4-4c10.44-10.77,20.29-21.96,30.55-32.87,11.33-11.67,22.68-22.37,33.45-34.13l6-9h52l-8,19c-11.58,13.86-23.27,27.88-35.39,41.22-20.39,21.99-40.11,44.61-57.61,68.78l-7,10v83l4,5,40-1v73l-39-1-4,4-1,29,2.43,9-1.43,82.67-3.84,30.08-.16,1.25,2,16.33-.83,35.34c-.07,15.84,2.75,31.8,1.93,48.33l-27.1,50c-15.38,16.08-30.8,31.85-45.29,48.94-2.84,6.35-6.62,10.85-6.71,17.06l-2,1v137h0v111h2v7l225,1v-3h16v-1c1.06-1.93,1.94-4.08,3-6v-3l-.14-.4-18.86-6.6-6-2c-19.88-6.63-40.24-13.95-60-20h-9v-50h18c25.02,8.65,49.94,17.76,75,26l17,5h1v-3c.73-.92,1.27-2.08,2-3v-1h2c8.85,2.83,17.79,5.21,27,7v1h259v14h5v45h-5v4h5v45h-5v15h-310v-9h-19v-3h-191v42h3l4,3,17-1c38.13-.83,60.05,2.69,95,18l20,7v4l44-1,4,2,262,2v121h-308v-6.67l-20-4.33h-233l1,76h-195l-2,96h2v19h17v-16l20-1,4,3,2,36-2,7-4,2-1,13v90l.67,1h16.33v40h-16v191h-13v-191h-15v-40h13v-4h2v-100h-2v-2h-5v-4.67l-19,.67v46h2v3h8v11h-9l-1,2v152l-176,2v-115h-8v6h-10v54l-11,81v150l-2,16-1,4h-8l3-21v-16h-36v16l-3,21h-8l3-21v-150l11-81v-83h-8v-10h8v-57l11-82v-45l7-1-1-6h-6v-13h6v-4h-24l-22,1v-2h-3v2h-28l-7-1-42-29-86-6-11-2-23-4-3-7-16-2v-19.75l-17-.25-.17-4.5-317.83.5v-4h-4v3h-21v-51h21l1,2,3-4,335-1v-36l-335-2v-4h-4v3h-21v-51h21v3h4v-4l313,1,1-3h21v-35l-16.67-2.17-318.33.17v-4h-4v2h-21v-51h21v3h4v-4l266,1v-96.92h18v11.92l4,2-1,78v5h25l12-3h11v-20.56l10.33-5.77,11.23,2.22,18.22,1.11,59.72-10.33,20.5-8.67,11-18,6-2.5,4.05-3.83,5.95,2.33,18-3,12-4,8.17,2,5.83,4,26-1,22,1,12,3.5,7,1.5,11.33-3,5.67-2.83,3.5-3.17,6.5-5h8v-120l207,1v50l14,1v-13l20.02-.1-.02,13.1h14.22l-.05-7.61,31.83.17v7.44l9-1,14.5-14.67,64.5-74.33h2l1.78-1.89,2.33-3.11c14.93-12.23,30.64-25.89,43.13-40.31,4.96-5.89,9.71-11.88,14.76-17.69l.22-4.33-.22-2.67v-19h-3l-29,1,1-17h-1ZM1129,702v229h-45v-76h-48.5v-24c0-28,25.5-63,50.5-86s28-24,38-43H1129ZM1154,1027h23l3-2v-42h-56v10h14v22h-14v10h28L1154,1027ZM1096,1022h6v3h13v-10h-13v-22h13l-1-10-12,3h-18v36H1096ZM982,815.6l10-23.6h-18v5l-31.78-.44v-5.56h-14.22v19h-20v-16l-7.28.44-6.72,2.56v58l2.42,10.42,15.58,3.58,33.92-6,3.08-8h33V815.6ZM711,1334l1-86-1-4h-12v4l7,1v13h-7v6h7v30l-12,98v26h10v7h5v-5h2V1334ZM1114,1117v-9h-12v-21h12v-11h-12l-1,3h-17v38H1114ZM1124,1080v6h13v22h-13v9h56v-41l-4-1h-52V1080ZM1290,1087l-24-9-18-2h-3.56l-.47,41h-16.39l.42-42h-27l-5,1v41h121l8-3,5-1-3-6-6-5-4-3L1290,1087ZM1073,303h-37v162h4v-4l38-1v-157H1073ZM422,588v48h8v-33h57v13h3v9h3v-7h3v-30H422Z"/>
+    </g>
+    <g id="Ground_Walls" inkscape:label="Walls">
+      <path id="Ground-comparison_Walls_1" class="st3" d="M786,639h9v19h-9V639Z"/>
+      <path id="Ground-comparison_Walls_3" class="st3" d="M492,617h6v4h-6V617Z"/>
+      <path id="Ground-comparison_Walls_4" class="st3" d="M1455,1114h14v9h-14V1114Z"/>
+      <path id="Ground-comparison_Walls_5" class="st3" d="M1163,598h6v5h-6V598Z"/>
+      <path id="Ground-comparison_Walls_7" class="st3" d="M382,564h3v5h-3V564Z"/>
+      <path id="Ground-comparison_Walls_8" class="st3" d="M485,617h6v4h-6V617Z"/>
+      <path id="Ground-comparison_Walls_9" class="st3" d="M1403,1114h14v9h-14V1114Z"/>
+      <path id="Ground-comparison_Walls_10" class="st3" d="M794,1484h9v16h-9V1484Z"/>
+      <path id="Ground-comparison_Walls_11" class="st3" d="M645,918h23v13h-23V918Z"/>
+      <path id="Ground-comparison_Walls_12" class="st3" d="M685,604h16v18h-16V604Z"/>
+      <path id="Ground-comparison_Walls_13" class="st3" d="M794,1414h9v16h-9V1414Z"/>
+      <path id="Ground-comparison_Walls_14" class="st3" d="M1083,1022h5v6h-5V1022Z"/>
+      <path id="Ground-comparison_Walls_15" class="st3" d="M420,680h6v3h-6V680Z"/>
+      <path id="Ground-comparison_Walls_16" class="st3" d="M786,845h9v11h-9V845Z"/>
+      <path id="Ground-comparison_Walls_17" class="st3" d="M1566,1114h14v9h-14V1114Z"/>
+      <path id="Ground-comparison_Walls_18" class="st3" d="M394,917h4v6h-4V917Z"/>
+      <path id="Ground-comparison_Walls_19" class="st3" d="M790,919h23v13h-23V919Z"/>
+      <path id="Ground-comparison_Walls_20" class="st3" d="M553,918h23v13h-23V918Z"/>
+      <path id="Ground-comparison_Walls_21" class="st3" d="M1199,1024h3v3h-3V1024Z"/>
+      <path id="Ground-comparison_Walls_22" class="st3" d="M363,564h3v5h-3V564Z"/>
+      <path id="Ground-comparison_Walls_23" class="st3" d="M1175,1074h4v4h-4V1074Z"/>
+      <path id="Ground-comparison_Walls_24" class="st3" d="M343,848h3v5h-3V848Z"/>
+      <path id="Ground-comparison_Walls_25" class="st3" d="M505,1104h24v13h-24V1104Z"/>
+      <path id="Ground-comparison_Walls_26" class="st3" d="M1151,1024h3v3h-3V1024Z"/>
+      <path id="Ground-comparison_Walls_27" class="st3" d="M603,925h3v5h-3V925Z"/>
+      <path id="Ground-comparison_Walls_28" class="st3" d="M930,343h10v10h-10V343Z"/>
+      <path id="Ground-comparison_Walls_29" class="st3" d="M553,975h24v13h-24V975Z"/>
+      <path id="Ground-comparison_Walls_30" class="st3" d="M787,1104h24v13h-24V1104Z"/>
+      <path id="Ground-comparison_Walls_32" class="st3" d="M790,987h23v13h-23V987Z"/>
+      <path id="Ground-comparison_Walls_33" class="st3" d="M602,343h10v10h-10V343Z"/>
+      <path id="Ground-comparison_Walls_34" class="st3" d="M645,1172h23v13h-23V1172Z"/>
+      <path id="Ground-comparison_Walls_36" class="st3" d="M1048,988h3v5h-3V988Z"/>
+      <path id="Ground-comparison_Walls_37" class="st3" d="M646,1104h23v13h-23V1104Z"/>
+      <path id="Ground-comparison_Walls_38" class="st3" d="M786,760h9v12h-9V760Z"/>
+      <path id="Ground-comparison_Walls_39" class="st3" d="M702,988h3v5h-3V988Z"/>
+      <path id="Ground-comparison_Walls_40" class="st3" d="M815,343h10v10h-10V343Z"/>
+      <path id="Ground-comparison_Walls_41" class="st3" d="M1083,980h5v6h-5V980Z"/>
+      <path id="Ground-comparison_Walls_42" class="st3" d="M505,1172h23v13h-23V1172Z"/>
+      <path id="Ground-comparison_Walls_43" class="st3" d="M645,987h23v13h-23V987Z"/>
+      <path id="Ground-comparison_Walls_44" class="st3" d="M397,654h6v4h-6V654Z"/>
+      <path id="Ground-comparison_Walls_45" class="st3" d="M1081,1099h3v5h-3V1099Z"/>
+      <path id="Ground-comparison_Walls_46" class="st3" d="M702,1111h3v5h-3V1111Z"/>
+      <path id="Ground-comparison_Walls_47" class="st3" d="M593,1241h6v4h-6V1241Z"/>
+      <path id="Ground-comparison_Walls_48" class="st3" d="M1245,1166h4v3h-4V1166Z"/>
+      <path id="Ground-comparison_Walls_49" class="st3" d="M794,1343h9v17h-9V1343Z"/>
+      <path id="Ground-comparison_Walls_50" class="st3" d="M720,343h10v10h-10V343Z"/>
+      <path id="Ground-comparison_Walls_51" class="st3" d="M928,1172h23v14h-23V1172Z"/>
+      <path id="Ground-comparison_Walls_52" class="st3" d="M420,654h12v4h-12V654Z"/>
+      <path id="Ground-comparison_Walls_53" class="st3" d="M325,871h3v5h-3V871Z"/>
+      <path id="Ground-comparison_Walls_54" class="st3" d="M1123,697h7v10h-7V697Z"/>
+      <path id="Ground-comparison_Walls_55" class="st3" d="M928,1104h24v13h-24V1104Z"/>
+      <path id="Ground-comparison_Walls_56" class="st3" d="M897,128h10v10h-10V128Z"/>
+      <path id="Ground-comparison_Walls_57" class="st3" d="M1036,1111h4v5h-4V1111Z"/>
+      <path id="Ground-comparison_Walls_58" class="st3" d="M1081,997h3v4h-3V997Z"/>
+      <path id="Ground-comparison_Walls_59" class="st3" d="M794,1242h8.94v4h-8.94V1242Z"/>
+      <path id="Ground-comparison_Walls_60" class="st3" d="M845,988h4v5h-4V988Z"/>
+      <path id="Ground-comparison_Walls_61" class="st3" d="M1036,925h4v5h-4V925Z"/>
+      <path id="Ground-comparison_Walls_62" class="st3" d="M394,1188h4v6h-4V1188Z"/>
+      <path id="Ground-comparison_Walls_64" class="st3" d="M786,821h9v13h-9V821Z"/>
+      <path id="Ground-comparison_Walls_65" class="st3" d="M928,987h23v13h-23V987Z"/>
+      <path id="Ground-comparison_Walls_66" class="st3" d="M1098,232h5v3h-5V232Z"/>
+      <path id="Ground-comparison_Walls_67" class="st3" d="M1033,361h3v5h-3V361Z"/>
+      <path id="Ground-comparison_Walls_68" class="st3" d="M1007,1241h6v4h-6V1241Z"/>
+      <path id="Ground-comparison_Walls_69" class="st3" d="M787,1172h24v14h-24V1172Z"/>
+      <path id="Ground-comparison_Walls_70" class="st3" d="M749,1174h4v5h-4V1174Z"/>
+      <path id="Ground-comparison_Walls_72" class="st3" d="M1083,1166h5v6h-5V1166Z"/>
+      <path id="Ground-comparison_Walls_73" class="st3" d="M458,664h6v4h-6V664Z"/>
+      <path id="Ground-comparison_Walls_74" class="st3" d="M642,1240h5v4h-5V1240Z"/>
+      <path id="Ground-comparison_Walls_75" class="st3" d="M1048,1174h3v5h-3V1174Z"/>
+      <path id="Ground-comparison_Walls_76" class="st3" d="M1069,300h4v3h-4V300Z"/>
+      <path id="Ground-comparison_Walls_77" class="st3" d="M1355,1114h15v9h-15V1114Z"/>
+      <path id="Ground-comparison_Walls_78" class="st3" d="M545,556h3v5h-3V556Z"/>
+      <path id="Ground-comparison_Walls_80" class="st3" d="M1046,478h3v3h-3V478Z"/>
+      <path id="Ground-comparison_Walls_81" class="st3" d="M1512,1114h14v9h-14V1114Z"/>
+      <path id="Ground-comparison_Walls_84" class="st3" d="M1128,1117h4v3h-4V1117Z"/>
+      <path id="Ground-comparison_Walls_85" class="st3" d="M879,604h16v18h-16V604Z"/>
+      <path id="Ground-comparison_Walls_86" class="st3" d="M934,129h5v4h-5V129Z"/>
+      <path id="Ground-comparison_Walls_87" class="st3" d="M442,564h4v5h-4V564Z"/>
+      <path id="Ground-comparison_Walls_88" class="st3" d="M420,632h12v4h-12V632Z"/>
+      <path id="Ground-comparison_Walls_89" class="st3" d="M458,620h6v4h-6V620Z"/>
+      <path id="Ground-comparison_Walls_90" class="st3" d="M302,931h4v3h-4V931Z"/>
+      <path id="Ground-comparison_Walls_91" class="st3" d="M394,1093h4v5h-4V1093Z"/>
+      <path id="Ground-comparison_Walls_92" class="st3" d="M343,904h3v5h-3V904Z"/>
+      <path id="Ground-comparison_Walls_95" class="st3" d="M928,919h24v13h-24V919Z"/>
+      <path id="Ground-comparison_Walls_96" class="st3" d="M1122,566h6v3h-6V566Z"/>
+      <path id="Ground-comparison_Walls_97" class="st3" d="M464,564h4v5h-4V564Z"/>
+      <path id="Ground-comparison_Walls_98" class="st3" d="M702,925h3v5h-3V925Z"/>
+      <path id="Ground-comparison_Walls_99" class="st3" d="M397,632h6v4h-6V632Z"/>
+      <path id="Ground-comparison_Walls_101" class="st3" d="M485,639h6v4h-6V639Z"/>
+      <path id="Ground-comparison_Walls_102" class="st3" d="M1083,929h5v6h-5V929Z"/>
+      <path id="Ground-comparison_Walls_103" class="st3" d="M749,988h4v5h-4V988Z"/>
+      <path id="Ground-comparison_Walls_104" class="st3" d="M795,128h10v10h-10V128Z"/>
+      <path id="Ground-comparison_Walls_105" class="st3" d="M582,1111h4v5h-4V1111Z"/>
+      <path id="Ground-comparison_Walls_106" class="st3" d="M443,586h3v5h-3V586Z"/>
+      <path id="Ground-comparison_Walls_108" class="st3" d="M1198,1166h4v3h-4V1166Z"/>
+      <path id="Ground-comparison_Walls_109" class="st3" d="M545,411h3v5h-3V411Z"/>
+      <path id="Ground-comparison_Walls_110" class="st3" d="M1175,930h4v3h-4V930Z"/>
+      <path id="Ground-comparison_Walls_111" class="st3" d="M1061,232h6v3h-6V232Z"/>
+      <path id="Ground-comparison_Walls_112" class="st3" d="M1083,1114h5v6h-5V1114Z"/>
+      <path id="Ground-comparison_Walls_113" class="st3" d="M708,1244.58h6v5.84h-6V1244.58Z"/>
+      <path id="Ground-comparison_Walls_114" class="st3" d="M1128,928h4v5h-4V928Z"/>
+      <path id="Ground-comparison_Walls_115" class="st3" d="M545,608h4v6h-4V608Z"/>
+      <path id="Ground-comparison_Walls_116" class="st3" d="M845,1174h4v5h-4V1174Z"/>
+      <path id="Ground-comparison_Walls_118" class="st3" d="M1034,175h3v5h-3V175Z"/>
+      <path id="Ground-comparison_Walls_119" class="st3" d="M1072,478h3v3h-3V478Z"/>
+      <path id="Ground-comparison_Walls_120" class="st3" d="M981,129h5v4h-5V129Z"/>
+      <path id="Ground-comparison_Walls_122" class="st3" d="M325,848h3v5h-3V848Z"/>
+      <path id="Ground-comparison_Walls_124" class="st3" d="M1125,608h6v4h-6V608Z"/>
+      <path id="Ground-comparison_Walls_125" class="st3" d="M977,854h3v3h-3V854Z"/>
+      <path id="Ground-comparison_Walls_126" class="st3" d="M1128,1024h4v3h-4V1024Z"/>
+      <path id="Ground-comparison_Walls_127" class="st3" d="M1222,1074h4v3h-4V1074Z"/>
+      <path id="Ground-comparison_Walls_128" class="st3" d="M347,931h4v3h-4V931Z"/>
+      <path id="Ground-comparison_Walls_129" class="st3" d="M989,925h4v5h-4V925Z"/>
+      <path id="Ground-comparison_Walls_131" class="st3" d="M343,871h3v5h-3V871Z"/>
+      <path id="Ground-comparison_Walls_132" class="st3" d="M603,988h3v5h-3V988Z"/>
+      <path id="Ground-comparison_Walls_133" class="st3" d="M1199,981h3v5h-3V981Z"/>
+      <path id="Ground-comparison_Walls_134" class="st3" d="M1283,230h5v3h-5V230Z"/>
+      <path id="Ground-comparison_Walls_135" class="st3" d="M1269,931h4v3h-4V931Z"/>
+      <path id="Ground-comparison_Walls_136" class="st3" d="M1151,981h4v3h-4V981Z"/>
+      <path id="Ground-comparison_Walls_137" class="st3" d="M645,130h6v4h-6V130Z"/>
+      <path id="Ground-comparison_Walls_138" class="st3" d="M1222,931h4v3h-4V931Z"/>
+      <path id="Ground-comparison_Walls_139" class="st3" d="M1095,300h4v3h-4V300Z"/>
+      <path id="Ground-comparison_Walls_140" class="st3" d="M845,1111h4v5h-4V1111Z"/>
+      <path id="Ground-comparison_Walls_141" class="st3" d="M545,361h4v5h-4V361Z"/>
+      <path id="Ground-comparison_Walls_143" class="st3" d="M1034,301h6v3h-6V301Z"/>
+      <path id="Ground-comparison_Walls_144" class="st3" d="M1155,300h5v3h-5V300Z"/>
+      <path id="Ground-comparison_Walls_145" class="st3" d="M1060,478h3v3h-3V478Z"/>
+      <path id="Ground-comparison_Walls_147" class="st3" d="M989,1174h4v5h-4V1174Z"/>
+      <path id="Ground-comparison_Walls_148" class="st3" d="M325,904h3v5h-3V904Z"/>
+      <path id="Ground-comparison_Walls_151" class="st3" d="M1034,608h3v6h-3V608Z"/>
+      <path id="Ground-comparison_Walls_152" class="st3" d="M1081,913h3v4h-3V913Z"/>
+      <path id="Ground-comparison_Walls_153" class="st3" d="M1034,504h3v5h-3V504Z"/>
+      <path id="Ground-comparison_Walls_154" class="st3" d="M458,647h6v3h-6V647Z"/>
+      <path id="Ground-comparison_Walls_155" class="st3" d="M382,768h4v5h-4V768Z"/>
+      <path id="Ground-comparison_Walls_156" class="st3" d="M1267,981h4v3h-4V981Z"/>
+      <path id="Ground-comparison_Walls_157" class="st3" d="M845,925h4v5h-4V925Z"/>
+      <path id="Ground-comparison_Walls_158" class="st3" d="M324,927h4v7h-4V927Z"/>
+      <path id="Ground-comparison_Walls_159" class="st3" d="M695,128h10v10h-10V128Z"/>
+      <path id="Ground-comparison_Walls_160" class="st3" d="M749,1111h4v5h-4V1111Z"/>
+      <path id="Ground-comparison_Walls_161" class="st3" d="M1247,981h3v5h-3V981Z"/>
+      <path id="Ground-comparison_Walls_162" class="st3" d="M1283,302h5v3h-5V302Z"/>
+      <path id="Ground-comparison_Walls_164" class="st3" d="M420,726h2v4h-2V726Z"/>
+      <path id="Ground-comparison_Walls_165" class="st3" d="M594,130h5v4h-5V130Z"/>
+      <path id="Ground-comparison_Walls_166" class="st3" d="M893,1174h3v5h-3V1174Z"/>
+      <path id="Ground-comparison_Walls_167" class="st3" d="M1222,1166h4v3h-4V1166Z"/>
+      <path id="Ground-comparison_Walls_170" class="st3" d="M486,683h3v3h-3V683Z"/>
+      <path id="Ground-comparison_Walls_171" class="st3" d="M1151,1074h4v3h-4V1074Z"/>
+      <path id="Ground-comparison_Walls_172" class="st3" d="M1081,1090h3v4h-3V1090Z"/>
+      <path id="Ground-comparison_Walls_173" class="st3" d="M420,750h2v3h-2V750Z"/>
+      <path id="Ground-comparison_Walls_174" class="st3" d="M363,586h3v5h-3V586Z"/>
+      <path id="Ground-comparison_Walls_175" class="st3" d="M749,925h4v5h-4V925Z"/>
+      <path id="Ground-comparison_Walls_176" class="st3" d="M545,229h3v4h-3V229Z"/>
+      <path id="Ground-comparison_Walls_177" class="st3" d="M893,988h3v5h-3V988Z"/>
+      <path id="Ground-comparison_Walls_178" class="st3" d="M323,768h4v5h-4V768Z"/>
+      <path id="Ground-comparison_Walls_179" class="st3" d="M1199,1117h3v2h-3V1117Z"/>
+      <path id="Ground-comparison_Walls_180" class="st3" d="M1151,1117h2v2h-2V1117Z"/>
+      <path id="Ground-comparison_Walls_181" class="st3" d="M486,662h3v4h-3V662Z"/>
+      <path id="Ground-comparison_Walls_182" class="st3" d="M1269,1117h4v2h-4V1117Z"/>
+      <path id="Ground-comparison_Walls_183" class="st3" d="M1222,1117h2v2h-2V1117Z"/>
+      <path id="Ground-comparison_Walls_184" class="st3" d="M1034,129h3v5h-3V129Z"/>
+      <path id="Ground-comparison_Walls_185" class="st3" d="M583,611h6v3h-6V611Z"/>
+      <path id="Ground-comparison_Walls_186" class="st3" d="M1081,1006h3v4h-3V1006Z"/>
+      <path id="Ground-comparison_Walls_187" class="st3" d="M382,745h4v5h-4V745Z"/>
+      <path id="Ground-comparison_Walls_188" class="st3" d="M421,557h3v11h-3V557Z"/>
+      <path id="Ground-comparison_Walls_191" class="st3" d="M430,603h3v2h-3V603Z"/>
+      <path id="Ground-comparison_Walls_192" class="st3" d="M545,299h3v4h-3V299Z"/>
+      <path id="Ground-comparison_Walls_193" class="st3" d="M458,603h6v2h-6V603Z"/>
+      <path id="Ground-comparison_Walls_194" class="st3" d="M989,988h4v5h-4V988Z"/>
+      <path id="Ground-comparison_Walls_195" class="st3" d="M890,1242h2v3h-2V1242Z"/>
+      <path id="Ground-comparison_Walls_196" class="st3" d="M1082,1183h3v5h-3V1183Z"/>
+      <path id="Ground-comparison_Walls_197" class="st3" d="M1083,1073h5v6h-5V1073Z"/>
+      <path id="Ground-comparison_Walls_198" class="st3" d="M1175,1024h4v3h-4V1024Z"/>
+      <path id="Ground-comparison_Walls_199" class="st3" d="M492,639h6v4h-6V639Z"/>
+      <path id="Ground-comparison_Walls_200" class="st3" d="M1125,587h6v3h-6V587Z"/>
+      <path id="Ground-comparison_Walls_201" class="st3" d="M1222,981h3v5h-3V981Z"/>
+      <path id="Ground-comparison_Walls_202" class="st3" d="M893,1111h3v5h-3V1111Z"/>
+      <path id="Ground-comparison_Walls_204" class="st3" d="M634,611h5v3h-5V611Z"/>
+      <path id="Ground-comparison_Walls_206" class="st3" d="M981,611h5v3h-5V611Z"/>
+      <path id="Ground-comparison_Walls_207" class="st3" d="M1037,478h5v4h-5V478Z"/>
+      <path id="Ground-comparison_Walls_208" class="st3" d="M1293,1117h3v2h-3V1117Z"/>
+      <path id="Ground-comparison_Walls_209" class="st3" d="M545,504h3v5h-3V504Z"/>
+      <path id="Ground-comparison_Walls_211" class="st3" d="M360,745h4v5h-4V745Z"/>
+      <path id="Ground-comparison_Walls_213" class="st3" d="M1199,931h3v3h-3V931Z"/>
+      <path id="Ground-comparison_Walls_214" class="st3" d="M344,768h3v5h-3V768Z"/>
+      <path id="Ground-comparison_Walls_215" class="st3" d="M1269,1166h3v3h-3V1166Z"/>
+      <path id="Ground-comparison_Walls_216" class="st3" d="M1128,1166h2v3h-2V1166Z"/>
+      <path id="Ground-comparison_Walls_217" class="st3" d="M1033,411h3v5h-3V411Z"/>
+      <path id="Ground-comparison_Walls_219" class="st3" d="M515,639h2v4h-2V639Z"/>
+      <path id="Ground-comparison_Walls_220" class="st3" d="M360,768h4v5h-4V768Z"/>
+      <path id="Ground-comparison_Walls_221" class="st3" d="M1033,454h3v5h-3V454Z"/>
+      <path id="Ground-comparison_Walls_222" class="st3" d="M464,586h4v5h-4V586Z"/>
+      <path id="Ground-comparison_Walls_223" class="st3" d="M545,130h4v5h-4V130Z"/>
+      <path id="Ground-comparison_Walls_224" class="st3" d="M1164,927h4v5h-4V927Z"/>
+      <path id="Ground-comparison_Walls_225" class="st3" d="M930,611h5v3h-5V611Z"/>
+      <path id="Ground-comparison_Walls_226" class="st3" d="M989,1111h4v5h-4V1111Z"/>
+      <path id="Ground-comparison_Walls_227" class="st3" d="M420,702h5v3h-5V702Z"/>
+      <path id="Ground-comparison_Walls_228" class="st3" d="M893,925h3v5h-3V925Z"/>
+      <path id="Ground-comparison_Walls_229" class="st3" d="M1119,633h6v6h-6V633Z"/>
+      <path id="Ground-comparison_Walls_230" class="st3" d="M702,1174h3v5h-3V1174Z"/>
+      <path id="Ground-comparison_Walls_231" class="st3" d="M430,683h3v3h-3V683Z"/>
+      <path id="Ground-comparison_Walls_232" class="st3" d="M1198,1074h4v3h-4V1074Z"/>
+      <path id="Ground-comparison_Walls_234" class="st3" d="M1155,232h5v3h-5V232Z"/>
+      <path id="Ground-comparison_Walls_235" class="st3" d="M1128,981h3v3h-3V981Z"/>
+      <path id="Ground-comparison_Walls_236" class="st3" d="M1128,1074h4v3h-4V1074Z"/>
+      <path id="Ground-comparison_Walls_237" class="st3" d="M458,684h6v2h-6V684Z"/>
+      <path id="Ground-comparison_Walls_238" class="st3" d="M515,617h2v4h-2V617Z"/>
+      <path id="Ground-comparison_Walls_239" class="st3" d="M545,454h3v5h-3V454Z"/>
+      <path id="Ground-comparison_Walls_240" class="st3" d="M382,586h3v5h-3V586Z"/>
+      <path id="Ground-comparison_Walls_241" class="st3" d="M1176,1117h3v2h-3V1117Z"/>
+      <path id="Ground-comparison_Walls_242" class="st3" d="M343,927h3v4.62h-3V927Z"/>
+      <path id="Ground-comparison_Walls_244" class="st3" d="M486,603h3v2h-3V603Z"/>
+      <path id="Ground-comparison_Walls_245" class="st3" d="M1034,556h3v5h-3V556Z"/>
+      <path id="Ground-comparison_Walls_247" class="st3" d="M398,702h5v3h-5V702Z"/>
+      <path id="Ground-comparison_Walls_248" class="st3" d="M1175,1166h4v3h-4V1166Z"/>
+      <path id="Ground-comparison_Walls_249" class="st3" d="M399,557h3v11h-3V557Z"/>
+      <path id="Ground-comparison_Walls_250" class="st3" d="M397,680h6v3h-6V680Z"/>
+      <path id="Ground-comparison_Walls_251" class="st3" d="M1175,981h4v3h-4V981Z"/>
+      <path id="Ground-comparison_Walls_252" class="st3" d="M1246,1117h3v2h-3V1117Z"/>
+      <path id="Ground-comparison_Walls_253" class="st3" d="M1246,931h3v3h-3V931Z"/>
+      <path id="Ground-comparison_Walls_255" class="st3" d="M794,1245.53h8.94v43.47h-8.94V1245.53Z"/>
+      <path id="Ground-comparison_Walls_257" class="st3" d="M801,1244.58h12v5.84h-12V1244.58Z"/>
+      <path id="Ground-comparison_Walls_260" class="st3" d="M783,1244.58h11v5.84h-11V1244.58Z"/>
+      <path id="Ground-comparison_Walls_287" class="st3" d="M794,1551.5h8.94v49.83h-8.94V1551.5Z"/>
+      <path id="Ground-comparison_Walls_317" class="st3" d="M786,604h9v6h-9V604Z"/>
+      <path id="Ground-comparison_Walls_347" class="st3" d="M1083,1189h3.22v56h-3.22V1189Z"/>
+      <path id="Ground-comparison_Walls_348" class="st3" d="M1058,1186h24v1h-24V1186Z"/>
+      <path id="Ground-comparison_Walls_349" class="st3" d="M1058,1187h1v34.89h-1V1187Z"/>
+      <path id="Ground-comparison_Walls_356" class="st3" d="M545,136h1v84h-1V136Z"/>
+      <path id="Ground-comparison_Walls_357" class="st3" d="M548,220h36v1h-36V220Z"/>
+      <path id="Ground-comparison_Walls_359" class="st3" d="M580,217h4v3h-4V217Z"/>
+      <path id="Ground-comparison_Walls_362" class="st3" d="M546,219h4v1h-4V219Z"/>
+      <path id="Ground-comparison_Walls_364" class="st3" d="M946,796h12v3h-12V796Z"/>
+      <path id="Ground-comparison_Walls_367" class="st3" d="M154,978h7v9h-7V978Z"/>
+      <path id="Ground-comparison_Walls_368" class="st3" d="M161,983h3v4h-3V983Z"/>
+      <path id="Ground-comparison_Walls_369" class="st3" d="M153,978h1v7h-1V978Z"/>
+      <path id="Ground-comparison_Walls_370" class="st3" d="M612,131h11v26h-11V131Z"/>
+      <path id="Ground-comparison_Walls_371" class="st3" d="M639,131h2v21h-2V131Z"/>
+      <path id="Ground-comparison_Walls_372" class="st3" d="M623,131h1v13h-1V131Z"/>
+      <path id="Ground-comparison_Walls_373" class="st3" d="M641,131h1v4h-1V131Z"/>
+      <path id="Ground-comparison_Walls_374" class="st3" d="M638,131h1v4h-1V131Z"/>
+      <path id="Ground-comparison_Walls_375" class="st3" d="M641,148h1v4h-1V148Z"/>
+      <path id="Ground-comparison_Walls_376" class="st3" d="M638,148h1v4h-1V148Z"/>
+      <path id="Ground-comparison_Walls_377" class="st3" d="M1194,930h5v50h-5V930Z"/>
+      <path id="Ground-comparison_Walls_380" class="st3" d="M1194,980h4v3h-4V980Z"/>
+      <path id="Ground-comparison_Walls_382" class="st3" d="M1190,983h6v2h-6V983Z"/>
+      <path id="Ground-comparison_Walls_408" class="st3" d="M911,128h2v23h-2V128Z"/>
+      <path id="Ground-comparison_Walls_411" class="st3" d="M913,147h1v4h-1V147Z"/>
+      <path id="Ground-comparison_Walls_428" class="st3" d="M543,567h2v6h-2V567Z"/>
+      <path id="Ground-comparison_Walls_447" class="st3" d="M1190,1115h8v2h-8V1115Z"/>
+      <path id="Ground-comparison_Walls_449" class="st3" d="M596,221h54v1h-54V221Z"/>
+      <path id="Ground-comparison_Walls_450" class="st3" d="M628,218h11v1h-11V218Z"/>
+      <path id="Ground-comparison_Walls_451" class="st3" d="M596,219h4v2h-4V219Z"/>
+      <path id="Ground-comparison_Walls_452" class="st3" d="M607,218h2v3h-2V218Z"/>
+      <path id="Ground-comparison_Walls_453" class="st3" d="M646,220h4v1h-4V220Z"/>
+      <path id="Ground-comparison_Walls_454" class="st3" d="M629,219h4v2h-4V219Z"/>
+      <path id="Ground-comparison_Walls_455" class="st3" d="M609,220h7v1h-7V220Z"/>
+      <path id="Ground-comparison_Walls_456" class="st3" d="M600,220h7v1h-7V220Z"/>
+      <path id="Ground-comparison_Walls_457" class="st3" d="M646,222h4v1h-4V222Z"/>
+      <path id="Ground-comparison_Walls_458" class="st3" d="M629,222h4v1h-4V222Z"/>
+      <path id="Ground-comparison_Walls_459" class="st3" d="M672,1516h22v7h-22V1516Z"/>
+      <path id="Ground-comparison_Walls_461" class="st3" d="M643,1516h29v2h-29V1516Z"/>
+      <path id="Ground-comparison_Walls_462" class="st3" d="M643,1518h3v5h-3V1518Z"/>
+      <path id="Ground-comparison_Walls_463" class="st3" d="M684,1523h10v1h-10V1523Z"/>
+      <path id="Ground-comparison_Walls_464" class="st3" d="M672,1523h11v1h-11V1523Z"/>
+      <path id="Ground-comparison_Walls_467" class="st3" d="M1384,979h7v1h-7V979Z"/>
+      <path id="Ground-comparison_Walls_468" class="st3" d="M1390,980h1v6h-1V980Z"/>
+      <path id="Ground-comparison_Walls_479" class="st3" d="M639,170h2v22.42h-2V170Z"/>
+      <path id="Ground-comparison_Walls_481" class="st3" d="M641,170h1v4h-1V170Z"/>
+      <path id="Ground-comparison_Walls_482" class="st3" d="M638,170h1v4h-1V170Z"/>
+      <path id="Ground-comparison_Walls_483" class="st3" d="M641,188h1v4h-1V188Z"/>
+      <path id="Ground-comparison_Walls_496" class="st3" d="M792,173h1v9h-1V173Z"/>
+      <path id="Ground-comparison_Walls_497" class="st3" d="M791,180h1v18.92h-1V180Z"/>
+      <path id="Ground-comparison_Walls_500" class="st3" d="M247,1057h43v7h-43V1057Z"/>
+      <path id="Ground-comparison_Walls_504" class="st3" d="M285,1072h8v5h-8V1072Z"/>
+      <path id="Ground-comparison_Walls_505" class="st3" d="M290,1057h4v4h-4V1057Z"/>
+      <path id="Ground-comparison_Walls_512" class="st3" d="M288.98,1067h4.02v5h-4.02V1067Z"/>
+      <path id="Ground-comparison_Walls_516" class="st3" d="M425,650h5v4.81h-5V650Z"/>
+      <path id="Ground-comparison_Walls_518" class="st3" d="M345,877h1v26h-1V877Z"/>
+      <path id="Ground-comparison_Walls_525" class="st3" d="M1094,579h25.67v1h-25.67V579Z"/>
+      <path id="Ground-comparison_Walls_542" class="st3" d="M550,131h43v1h-43V131Z"/>
+      <path id="Ground-comparison_Walls_543" class="st3" d="M582,132h2v7h-2V132Z"/>
+      <path id="Ground-comparison_Walls_544" class="st3" d="M553,132h1v11h-1V132Z"/>
+      <path id="Ground-comparison_Walls_546" class="st3" d="M554,142h17v1h-17V142Z"/>
+      <path id="Ground-comparison_Walls_550" class="st3" d="M582,308h1v6h-1V308Z"/>
+      <path id="Ground-comparison_Walls_604" class="st3" d="M911,164h2v54h-2V164Z"/>
+      <path id="Ground-comparison_Walls_605" class="st3" d="M913,215h124v2h-124V215Z"/>
+      <path id="Ground-comparison_Walls_606" class="st3" d="M913,164h1v4h-1V164Z"/>
+      <path id="Ground-comparison_Walls_607" class="st3" d="M913,197h1v4h-1V197Z"/>
+      <path id="Ground-comparison_Walls_608" class="st3" d="M927,214h4v1h-4V214Z"/>
+      <path id="Ground-comparison_Walls_609" class="st3" d="M927,217h4v1h-4V217Z"/>
+      <path id="Ground-comparison_Walls_618" class="st3" d="M626,1242h2v3h-2V1242Z"/>
+      <path id="Ground-comparison_Walls_619" class="st3" d="M874,1244.58h16v5.84h-16V1244.58Z"/>
+      <path id="Ground-comparison_Walls_630" class="st3" d="M265,1041h5v2h-5V1041Z"/>
+      <path id="Ground-comparison_Walls_652" class="st3" d="M1051,907h35.94v8h-35.94V907Z"/>
+      <path id="Ground-comparison_Walls_653" class="st3" d="M1051,908h1v5h-1V908Z"/>
+      <path id="Ground-comparison_Walls_654" class="st3" d="M1036,483h5v1h-5V483Z"/>
+      <path id="Ground-comparison_Walls_670" class="st3" d="M809,154.89h1v12.11h-1V154.89Z"/>
+      <path id="Ground-comparison_Walls_671" class="st3" d="M808,166h1v7h-1V166Z"/>
+      <path id="Ground-comparison_Walls_690" class="st3" d="M1180,983.09h6v1.91h-6V983.09Z"/>
+      <path id="Ground-comparison_Walls_694" class="st3" d="M1390,929h7v1h-7V929Z"/>
+      <path id="Ground-comparison_Walls_695" class="st3" d="M1384,935h7v1h-7V935Z"/>
+      <path id="Ground-comparison_Walls_696" class="st3" d="M1390,930h1v5h-1V930Z"/>
+      <path id="Ground-comparison_Walls_698" class="st3" d="M1093,588h33.63v1h-33.63V588Z"/>
+      <path id="Ground-comparison_Walls_703" class="st3" d="M1092,589h34.08v1h-34.08V589Z"/>
+      <path id="Ground-comparison_Walls_712" class="st3" d="M948.33,131h20.79v26h-20.79V131Z"/>
+      <path id="Ground-comparison_Walls_732" class="st3" d="M543,582h2v6h-2V582Z"/>
+      <path id="Ground-comparison_Walls_733" class="st3" d="M652,131h42v1h-42V131Z"/>
+      <path id="Ground-comparison_Walls_752" class="st3" d="M1646,1164h6v1h-6V1164Z"/>
+      <path id="Ground-comparison_Walls_757" class="st3" d="M1013,1058h7v5h-7V1058Z"/>
+      <path id="Ground-comparison_Walls_792" class="st3" d="M810,204h1v9h-1V204Z"/>
+      <path id="Ground-comparison_Walls_793" class="st3" d="M809,212h1v6h-1V212Z"/>
+      <path id="Ground-comparison_Walls_830" class="st3" d="M1180,1115h6v2h-6V1115Z"/>
+      <path id="Ground-comparison_Walls_833" class="st3" d="M788,886h2v26h-2V886Z"/>
+      <path id="Ground-comparison_Walls_835" class="st3" d="M1645,1116h7v1h-7V1116Z"/>
+      <path id="Ground-comparison_Walls_836" class="st3" d="M1645,1120h7v1h-7V1120Z"/>
+      <path id="Ground-comparison_Walls_884" class="st3" d="M339,930h4v1.62h-4V930Z"/>
+      <path id="Ground-comparison_Walls_902" class="st3" d="M924,1241h2v4h-2V1241Z"/>
+      <path id="Ground-comparison_Walls_909" class="st3" d="M445,614h3v4h-3V614Z"/>
+      <path id="Ground-comparison_Walls_910" class="st3" d="M987,599h2v2h-2V599Z"/>
+      <path id="Ground-comparison_Walls_912" class="st3" d="M566,1025h23v1h-23V1025Z"/>
+      <path id="Ground-comparison_Walls_914" class="st3" d="M934,1241h2v4h-2V1241Z"/>
+      <path id="Ground-comparison_Walls_918" class="st3" d="M1040,497h35v2h-35V497Z"/>
+      <path id="Ground-comparison_Walls_936" class="st3" d="M147,932h3v10h-3V932Z"/>
+      <path id="Ground-comparison_Walls_937" class="st3" d="M150,932h1v7h-1V932Z"/>
+      <path id="Ground-comparison_Walls_938" class="st3" d="M146,935h1v7h-1V935Z"/>
+      <path id="Ground-comparison_Walls_941" class="st3" d="M960,796h12v3h-12V796Z"/>
+      <path id="Ground-comparison_Walls_947" class="st3" d="M607,190h2v2h-2V190Z"/>
+      <path id="Ground-comparison_Walls_955" class="st3" d="M779,886h1v20h-1V886Z"/>
+      <path id="Ground-comparison_Walls_966" class="st3" d="M590,213h2v2h-2V213Z"/>
+      <path id="Ground-comparison_Walls_967" class="st3" d="M325,854h1v16h-1V854Z"/>
+      <path id="Ground-comparison_Walls_976" class="st3" d="M1190.44,1023.22h7.45v2.28h-7.45V1023.22Z"/>
+      <path id="Ground-comparison_Walls_990" class="st3" d="M1404,929h1v7h-1V929Z"/>
+      <path id="Ground-comparison_Walls_991" class="st3" d="M1405,935h6v1h-6V935Z"/>
+      <path id="Ground-comparison_Walls_992" class="st3" d="M1406,931h5v1h-5V931Z"/>
+      <path id="Ground-comparison_Walls_1022" class="st3" d="M251,1027h6v5h-6V1027Z"/>
+      <path id="Ground-comparison_Walls_1023" class="st3" d="M252,1024h5v2h-5V1024Z"/>
+      <path id="Ground-comparison_Walls_1024" class="st3" d="M253,1032h4v1h-4V1032Z"/>
+      <path id="Ground-comparison_Walls_1036" class="st3" d="M345,854h1v16h-1V854Z"/>
+      <path id="Ground-comparison_Walls_1053" class="st3" d="M325,911h1v15h-1V911Z"/>
+      <path id="Ground-comparison_Walls_1059" class="st3" d="M488,635h5v1h-5V635Z"/>
+      <path id="Ground-comparison_Walls_1063" class="st3" d="M278,1026h5v6h-5V1026Z"/>
+      <path id="Ground-comparison_Walls_1064" class="st3" d="M1190,1075h8v2h-8V1075Z"/>
+      <path id="Ground-comparison_Walls_1080" class="st3" d="M425,635.56h5v4.44h-5V635.56Z"/>
+      <path id="Ground-comparison_Walls_1103" class="st3" d="M1083,1173h1v9h-1V1173Z"/>
+      <path id="Ground-comparison_Walls_1106" class="st3" d="M566,1007h23v2h-23V1007Z"/>
+      <path id="Ground-comparison_Walls_1110" class="st3" d="M882,853h13.28v5.83h-13.28V853Z"/>
+      <path id="Ground-comparison_Walls_1115" class="st3" d="M325,877h1v26h-1V877Z"/>
+      <path id="Ground-comparison_Walls_1120" class="st3" d="M1070,1167h13v1h-13V1167Z"/>
+      <path id="Ground-comparison_Walls_1121" class="st3" d="M1070,1168h1v9h-1V1168Z"/>
+      <path id="Ground-comparison_Walls_1122" class="st3" d="M1083,1168h1v5h-1V1168Z"/>
+      <path id="Ground-comparison_Walls_1126" class="st3" d="M1179,1075h7v2h-7V1075Z"/>
+      <path id="Ground-comparison_Walls_1131" class="st3" d="M1177,1023.22h8.67v2.28h-8.67V1023.22Z"/>
+      <path id="Ground-comparison_Walls_1134" class="st3" d="M328,930h6v1.62h-6V930Z"/>
+      <path id="Ground-comparison_Walls_1168" class="st3" d="M1646,1071h5v1h-5V1071Z"/>
+      <path id="Ground-comparison_Walls_1171" class="st3" d="M1058,1230h1v15h-1V1230Z"/>
+      <path id="Ground-comparison_Walls_1178" class="st3" d="M1036,475h5v1h-5V475Z"/>
+      <path id="Ground-comparison_Walls_1182" class="st3" d="M872,606.41h8.42v2.96h-8.42V606.41Z"/>
+      <path id="Ground-comparison_Walls_1191" class="st3" d="M912.33,1448h14.29v7h-14.29V1448Z"/>
+      <path id="Ground-comparison_Walls_1198" class="st3" d="M1404,979h7v1h-7V979Z"/>
+      <path id="Ground-comparison_Walls_1199" class="st3" d="M1404,980h1v6h-1V980Z"/>
+      <path id="Ground-comparison_Walls_1200" class="st3" d="M1406,983h5v1h-5V983Z"/>
+      <path id="Ground-comparison_Walls_1201" class="st3" d="M810,142h1v14h-1V142Z"/>
+      <path id="Ground-comparison_Walls_1204" class="st3" d="M608,1242h2v3h-2V1242Z"/>
+      <path id="Ground-comparison_Walls_1206" class="st3" d="M594,208h2v2h-2V208Z"/>
+      <path id="Ground-comparison_Walls_1208" class="st3" d="M744,1529h2v2h-2V1529Z"/>
+      <path id="Ground-comparison_Walls_1210" class="st3" d="M488,624h5v1h-5V624Z"/>
+      <path id="Ground-comparison_Walls_1218" class="st3" d="M345,910h1v16h-1V910Z"/>
+      <path id="Ground-comparison_Walls_1229" class="st3" d="M738,1529h2v2h-2V1529Z"/>
+      <path id="Ground-comparison_Walls_1238" class="st3" d="M987,571h2v2h-2V571Z"/>
+      <path id="Ground-comparison_Walls_1285" class="st3" d="M585,204h2v2h-2V204Z"/>
+      <path id="Ground-comparison_Walls_1289" class="st3" d="M584,198h2v2h-2V198Z"/>
+      <path id="Ground-comparison_Walls_2551" class="st3" d="M712.11,1247.8l1.54-2.27,30.42,20.67-1.54,2.27L712.11,1247.8Z"/>
+      <path id="Ground-comparison_Walls_2552" class="st3" d="M810.33,1246.54l2.72-.35,4.38,33.27-2.72.35L810.33,1246.54Z"/>
+      <path id="Ground-comparison_Walls_2553" class="st3" d="M874.45,1246.81l3.4-.04-19.86,27.66-2.23-1.6L874.45,1246.81Z"/>
+      <path id="Ground-comparison_Walls_2554" class="st3" d="M756.36,1265.68l-1.45-2.33,28.09-17.35,4.13.65L756.36,1265.68Z"/>
+      <path id="Ground-comparison_Walls_2555" class="st3" d="M840.71,597.56l.92-2.38,34.3,13.28-.92,2.38L840.71,597.56Z"/>
+      <path id="Ground-comparison_Walls_2556" class="st3" d="M803.94,609.01l-.07-1.97,36.76-1.28.07,1.97L803.94,609.01Z"/>
+      <path id="Ground-comparison_Walls_381" class="st3" d="M786,705.59h9v12h-9V705.59Z"/>
+      <path id="Ground-comparison_Walls_117" class="st3" d="M786,609.67h9v19h-9V609.67Z"/>
+      <path id="Ground-comparison_Walls_2557" class="st3" d="M740,600.89l.76-2.63,30.98,8.96-.76,2.63L740,600.89Z"/>
+      <path id="Ground-comparison_Walls_2558" class="st3" d="M700,609.15l.03-2.95,36.79.44-.03,2.95L700,609.15Z"/>
+      <path id="Ground-comparison_Walls_2559" class="st3" d="M702.7,854l-2.95-.02.25-36.79,2.95.02L702.7,854Z"/>
+      <path id="Ground-comparison_Walls_25510" class="st3" d="M766.98,853.53l-2.95-.21,2.66-36.69,2.94.21L766.98,853.53Z"/>
+      <path id="Ground-comparison_Walls_25511" class="st3" d="M811,857.56l-.33-2.93,36.55-4.19.33,2.93L811,857.56Z"/>
+      <path id="Ground-comparison_Walls_25512" class="st3" d="M848.43,841.84l1.17-2.71,33.75,14.65-1.18,2.71L848.43,841.84Z"/>
+      <path id="Ground-comparison_Walls_11101" class="st3" d="M764.03,853h47.3v5.83h-47.3V853Z"/>
+      <path id="Ground-comparison_Walls_11102" class="st3" d="M677.7,853h25.25v5.83h-25.25V853Z"/>
+      <path id="Ground-comparison_Walls_11103" class="st3" d="M670.62,609.01h25.26v5.84h-25.26V609.01Z"/>
+      <path id="Ground-comparison_Walls_11104" class="st3" d="M770.56,605.08h34.56v5.84h-34.56V605.08Z"/>
+      <path id="Ground-comparison_Walls_11105" class="st3" d="M872,605.08h8.12v5.84h-8.12V605.08Z"/>
+      <path id="Ground-comparison_Walls_526" class="st3" d="M1119.67,579h1v9h-1V579Z"/>
+      <path id="Ground-comparison_Walls_9181" class="st3" d="M1075,515.29v26.25h-2v-26.25H1075Z"/>
+      <path id="Ground-comparison_Walls_9182" class="st3" d="M1075,499v7.5h-2v-7.5H1075Z"/>
+      <path id="Ground-comparison_Walls_11061" class="st3" d="M58.54,1023.65v52.35h-3.37v-52.35H58.54Z"/>
+      <path id="Ground-comparison_Walls_11062" class="st3" d="M58.54,930.99v52.34h-3.37v-52.34H58.54Z"/>
+      <path id="Ground-comparison_Walls_11063" class="st3" d="M58.54,1116.83v52.34h-3.37v-52.34H58.54Z"/>
+    </g>
+    <g id="Ground_Objects" inkscape:label="Objects">
+      <path id="Ground-comparison_Objects_1" class="st0" d="M1207.5,558.79l15.71,15.71-7.71,7.71-15.71-15.71L1207.5,558.79Z"/>
+      <path id="Ground-comparison_Objects_2" class="st0" d="M1153.77,564.53l9.74.68-1.49,21.32-9.74-.68L1153.77,564.53Z"/>
+      <path id="Ground-comparison_Objects_3" class="st0" d="M1220.16,569.94l4.6,5.48-12.24,10.27-4.6-5.48L1220.16,569.94Z"/>
+      <path id="Ground-comparison_Objects_4" class="st0" d="M1116.96,588.84l6.46,9.57-18.32,12.36-6.46-9.57L1116.96,588.84Z"/>
+      <path id="Ground-comparison_Objects_5" class="st0" d="M1196.29,593.32l24.07,11.23-5.27,11.3-24.07-11.22L1196.29,593.32Z"/>
+      <path id="Ground-comparison_Objects_6" class="st0" d="M1203.44,596l2.58,11.2-50.63,11.69-2.59-11.2L1203.44,596Z"/>
+      <path id="Ground-comparison_Objects_7" class="st0" d="M1202.16,595.08l2.95,11.81-45.45,11.33-2.94-11.81L1202.16,595.08Z"/>
+      <path id="Ground-comparison_Objects_8" class="st0" d="M1202.28,595.55l2.77,11.1-45.45,11.33-2.77-11.09L1202.28,595.55Z"/>
+      <path id="Ground-comparison_Objects_9" class="st0" d="M1184.81,599.66l2.88,11.57-27.56,6.87-2.88-11.57L1184.81,599.66Z"/>
+      <path id="Ground-comparison_Objects_10" class="st0" d="M1159.08,664.2l2.26,21.5-11.15,1.18-2.26-21.51L1159.08,664.2Z"/>
+      <path id="Ground-comparison_Objects_11" class="st0" d="M1113.27,673.98l5.74,11.27-30.03,15.3-5.74-11.27L1113.27,673.98Z"/>
+      <path id="Ground-comparison_Objects_12" class="st0" d="M152.43,931.92l47.71,13.68-3.32,11.56-47.7-13.68L152.43,931.92Z"/>
+      <path id="Ground-comparison_Objects_13" class="st0" d="M118,949h63v17h-63V949Z"/>
+      <path id="Ground-comparison_Objects_14" class="st0" d="M280,949h63v17h-63V949Z"/>
+      <path id="Ground-comparison_Objects_15" class="st0" d="M186.63,960.06l4.55,11.26-28.82,11.64-4.55-11.26L186.63,960.06Z"/>
+      <path id="Ground-comparison_Objects_16" class="st0" d="M212.37,965.47l34.17,1.79-.7,13.23-34.17-1.79L212.37,965.47Z"/>
+      <path id="Ground-comparison_Objects_17" class="st0" d="M259.09,1025.25l24.89,8.58-3.87,11.23-24.89-8.57L259.09,1025.25Z"/>
+      <path id="Ground-comparison_Objects_18" class="st0" d="M235,1043h58v14h-58V1043Z"/>
+      <path id="Ground-comparison_Objects_19" class="st0" d="M240,1045h24v10h-24V1045Z"/>
+      <path id="Ground-comparison_Objects_20" class="st0" d="M290,1061h5v6h-5V1061Z"/>
+      <path id="Ground-comparison_Objects_21" class="st0" d="M597,875h30v13h-30V875Z"/>
+      <path id="Ground-comparison_Objects_22" class="st0" d="M596.25,885.53l23.19,21.62-8.72,9.36-23.19-21.63L596.25,885.53Z"/>
+      <path id="Ground-comparison_Objects_23" class="st0" d="M695.14,912.68l1.06,12.07-26.8,2.35-1.06-12.08L695.14,912.68Z"/>
+      <path id="Ground-comparison_Objects_24" class="st0" d="M453.73,925.3l19.81,6.82-3.52,10.22-19.81-6.82L453.73,925.3Z"/>
+      <path id="Ground-comparison_Objects_25" class="st0" d="M659,931h26v10h-26V931Z"/>
+      <path id="Ground-comparison_Objects_26" class="st0" d="M534.84,934.38l.21,11.93-49.04.86-.21-11.93L534.84,934.38Z"/>
+      <path id="Ground-comparison_Objects_27" class="st0" d="M343,949h63v17h-63V949Z"/>
+      <path id="Ground-comparison_Objects_28" class="st0" d="M470,950h70v14h-70V950Z"/>
+      <path id="Ground-comparison_Objects_29" class="st0" d="M581,950h75v14h-75V950Z"/>
+      <path id="Ground-comparison_Objects_30" class="st0" d="M657,950h57v14h-57V950Z"/>
+      <path id="Ground-comparison_Objects_31" class="st0" d="M676.93,969.72l12.85,47.95-11.9,3.19-12.85-47.95L676.93,969.72Z"/>
+      <path id="Ground-comparison_Objects_32" class="st0" d="M569,1017h15v7h-15V1017Z"/>
+      <path id="Ground-comparison_Objects_33" class="st0" d="M472,1042h63v17h-63V1042Z"/>
+      <path id="Ground-comparison_Objects_34" class="st0" d="M571,1043h70v14h-70V1043Z"/>
+      <path id="Ground-comparison_Objects_35" class="st0" d="M650,1044h58v14h-58V1044Z"/>
+      <path id="Ground-comparison_Objects_36" class="st0" d="M464.5,1052.79l14.21,14.21-8.71,8.71-14.21-14.21L464.5,1052.79Z"/>
+      <path id="Ground-comparison_Objects_37" class="st0" d="M470.99,1059.88l33.99,31.7-8.89,9.53-33.99-31.69L470.99,1059.88Z"/>
+      <path id="Ground-comparison_Objects_38" class="st0" d="M471.5,1059.79l32.71,32.71-8.21,8.21-32.71-32.71L471.5,1059.79Z"/>
+      <path id="Ground-comparison_Objects_39" class="st0" d="M617.41,1067.55l20.07,11.13-22.29,40.21-20.07-11.13L617.41,1067.55Z"/>
+      <path id="Ground-comparison_Objects_40" class="st0" d="M484.07,1071.94l20.6,19.89-8.5,8.8-20.6-19.89L484.07,1071.94Z"/>
+      <path id="Ground-comparison_Objects_41" class="st0" d="M730,752h13v26h-13V752Z"/>
+      <path id="Ground-comparison_Objects_42" class="st0" d="M1003.86,798.33l11.4,4.38-11.63,30.29-11.4-4.37L1003.86,798.33Z"/>
+      <path id="Ground-comparison_Objects_43" class="st0" d="M854.68,867.97l7.93,24.4-12.4,4.02-7.92-24.4L854.68,867.97Z"/>
+      <path id="Ground-comparison_Objects_44" class="st0" d="M1011,886h11v32h-11V886Z"/>
+      <path id="Ground-comparison_Objects_45" class="st0" d="M938.18,902.3l25.53,7.32-3.39,11.8-25.52-7.32L938.18,902.3Z"/>
+      <path id="Ground-comparison_Objects_46" class="st0" d="M901,905h46v11h-46V905Z"/>
+      <path id="Ground-comparison_Objects_47" class="st0" d="M901,905h28v11h-28V905Z"/>
+      <path id="Ground-comparison_Objects_48" class="st0" d="M901,905h46v11h-46V905Z"/>
+      <path id="Ground-comparison_Objects_49" class="st0" d="M710.96,929.32l.41,11.81-26,.91-.41-11.81L710.96,929.32Z"/>
+      <path id="Ground-comparison_Objects_50" class="st0" d="M763.75,929.46l18.5,11.11-5.47,9.1-18.5-11.12L763.75,929.46Z"/>
+      <path id="Ground-comparison_Objects_51" class="st0" d="M1024,933h12v49h-12V933Z"/>
+      <path id="Ground-comparison_Objects_52" class="st0" d="M890,937h26v11h-26V937Z"/>
+      <path id="Ground-comparison_Objects_53" class="st0" d="M713,950h75v14h-75V950Z"/>
+      <path id="Ground-comparison_Objects_54" class="st0" d="M787,950h75v15h-75V950Z"/>
+      <path id="Ground-comparison_Objects_55" class="st0" d="M862,950h57v14h-57V950Z"/>
+      <path id="Ground-comparison_Objects_56" class="st0" d="M928,950h70v14h-70V950Z"/>
+      <path id="Ground-comparison_Objects_57" class="st0" d="M685,952h25v10h-25V952Z"/>
+      <path id="Ground-comparison_Objects_58" class="st0" d="M845.76,967.69l7.84,9.34-32.14,26.97-7.84-9.35L845.76,967.69Z"/>
+      <path id="Ground-comparison_Objects_59" class="st0" d="M720.98,979.75l7.67,10.95-25.18,17.63-7.67-10.95L720.98,979.75Z"/>
+      <path id="Ground-comparison_Objects_60" class="st0" d="M1024.34,985.95l8.41,31.39-11.98,3.21-8.41-31.39L1024.34,985.95Z"/>
+      <path id="Ground-comparison_Objects_61" class="st0" d="M935,999h26v11h-26V999Z"/>
+      <path id="Ground-comparison_Objects_62" class="st0" d="M808.95,999.08l.42,11.89-48.98,1.71-.42-11.89L808.95,999.08Z"/>
+      <path id="Ground-comparison_Objects_63" class="st0" d="M916,1009h45v23h-45V1009Z"/>
+      <path id="Ground-comparison_Objects_64" class="st0" d="M802.01,1014.37l15.8,3.94-1.71,6.85-15.79-3.94L802.01,1014.37Z"/>
+      <path id="Ground-comparison_Objects_65" class="st0" d="M876,1032h34v14h-34V1032Z"/>
+      <path id="Ground-comparison_Objects_66" class="st0" d="M707,1043h41v15h-41V1043Z"/>
+      <path id="Ground-comparison_Objects_67" class="st0" d="M780,1043h2v15h-2V1043Z"/>
+      <path id="Ground-comparison_Objects_68" class="st0" d="M781,1043h75v15h-75V1043Z"/>
+      <path id="Ground-comparison_Objects_69" class="st0" d="M978,1043h63v15h-63V1043Z"/>
+      <path id="Ground-comparison_Objects_70" class="st0" d="M1051,1043h3v15h-3V1043Z"/>
+      <path id="Ground-comparison_Objects_71" class="st0" d="M855,1044h58v14h-58V1044Z"/>
+      <path id="Ground-comparison_Objects_72" class="st0" d="M912,1044h58v14h-58V1044Z"/>
+      <path id="Ground-comparison_Objects_73" class="st0" d="M679,1045h26v11h-26V1045Z"/>
+      <path id="Ground-comparison_Objects_74" class="st0" d="M858,1045h26v11h-26V1045Z"/>
+      <path id="Ground-comparison_Objects_75" class="st0" d="M914.07,1063.49l5.39,20.13-10.36,2.77-5.4-20.12L914.07,1063.49Z"/>
+      <path id="Ground-comparison_Objects_76" class="st0" d="M685,1070.7l25.61,6.87-3.18,11.84-25.6-6.86L685,1070.7Z"/>
+      <path id="Ground-comparison_Objects_77" class="st0" d="M948.45,1072.36l16.95,13.24-6.56,8.4-16.95-13.25L948.45,1072.36Z"/>
+      <path id="Ground-comparison_Objects_78" class="st0" d="M698,1075h47v13h-47V1075Z"/>
+      <path id="Ground-comparison_Objects_79" class="st0" d="M698,1076h47v11h-47V1076Z"/>
+      <path id="Ground-comparison_Objects_80" class="st0" d="M717,1076h27v11h-27V1076Z"/>
+      <path id="Ground-comparison_Objects_81" class="st0" d="M813.71,1078.14l32.25,18.63-5.36,9.29-32.26-18.62L813.71,1078.14Z"/>
+      <path id="Ground-comparison_Objects_82" class="st0" d="M1139.15,789.24l16.08,27.84-10.65,6.15-16.08-27.85L1139.15,789.24Z"/>
+      <path id="Ground-comparison_Objects_83" class="st0" d="M1143.27,913.78l11.79,3.16-8.38,31.27-11.79-3.16L1143.27,913.78Z"/>
+      <path id="Ground-comparison_Objects_84" class="st0" d="M1203.11,946.52l45.14,7.96-4.01,22.71-45.14-7.96L1203.11,946.52Z"/>
+      <path id="Ground-comparison_Objects_85" class="st0" d="M1067,949h69v16h-69V949Z"/>
+      <path id="Ground-comparison_Objects_86" class="st0" d="M1253.5,1024.79l18.71,18.71-8.21,8.21-18.71-18.71L1253.5,1024.79Z"/>
+      <path id="Ground-comparison_Objects_87" class="st0" d="M1220.87,1025.92l26.04,7.47-3.53,12.32-26.05-7.47L1220.87,1025.92Z"/>
+      <path id="Ground-comparison_Objects_88" class="st0" d="M1299.93,1040.13l3.06,12.28-26.16,6.52-3.06-12.28L1299.93,1040.13Z"/>
+      <path id="Ground-comparison_Objects_89" class="st0" d="M1112,1042h63v17h-63V1042Z"/>
+      <path id="Ground-comparison_Objects_90" class="st0" d="M1202,1044h58v14h-58V1044Z"/>
+      <path id="Ground-comparison_Objects_91" class="st0" d="M1204,1045h26v11h-26V1045Z"/>
+      <path id="Ground-comparison_Objects_92" class="st0" d="M1229,1045h26v11h-26V1045Z"/>
+      <path id="Ground-comparison_Objects_93" class="st0" d="M1262.14,1052.55l7.36,9.42-17.08,13.35-7.37-9.42L1262.14,1052.55Z"/>
+      <path id="Ground-comparison_Objects_94" class="st0" d="M1090.03,1057.32l1.9,12.02-31.85,5.05-1.9-12.03L1090.03,1057.32Z"/>
+      <path id="Ground-comparison_Objects_95" class="st0" d="M1314,1064h55v32h-55V1064Z"/>
+      <path id="Ground-comparison_Objects_96" class="st0" d="M1460,1088h59v13h-59V1088Z"/>
+      <path id="Ground-comparison_Objects_97" class="st0" d="M1546,1089.29l8.21,8.21-22.21,22.21-8.21-8.21L1546,1089.29Z"/>
+      <path id="Ground-comparison_Objects_98" class="st0" d="M133.03,1120.54l1.07,15.42-7.54.53-1.08-15.42L133.03,1120.54Z"/>
+      <path id="Ground-comparison_Objects_99" class="st0" d="M103,1136h76v14h-76V1136Z"/>
+      <path id="Ground-comparison_Objects_100" class="st0" d="M183,1136h58v13h-58V1136Z"/>
+      <path id="Ground-comparison_Objects_101" class="st0" d="M585.9,1117.08l3.21-11.68,47.82,13.14-3.21,11.68L585.9,1117.08Z"/>
+      <path id="Ground-comparison_Objects_102" class="st0" d="M499.82,1123.25l15.6,35.04-24.19,10.78-15.61-35.05L499.82,1123.25Z"/>
+      <path id="Ground-comparison_Objects_103" class="st0" d="M378,1135h70v16h-70V1135Z"/>
+      <path id="Ground-comparison_Objects_104" class="st0" d="M587,1135h69v16h-69V1135Z"/>
+      <path id="Ground-comparison_Objects_105" class="st0" d="M512,1136h70v14h-70V1136Z"/>
+      <path id="Ground-comparison_Objects_106" class="st0" d="M658,1136h56v14h-56V1136Z"/>
+      <path id="Ground-comparison_Objects_107" class="st0" d="M405,1159h25v12h-25V1159Z"/>
+      <path id="Ground-comparison_Objects_108" class="st0" d="M450.45,1175.67l39.56,14.4-4.14,11.38-39.56-14.4L450.45,1175.67Z"/>
+      <path id="Ground-comparison_Objects_109" class="st0" d="M633.5,1182.6l6.79,1.32-3.11,16-6.79-1.32L633.5,1182.6Z"/>
+      <path id="Ground-comparison_Objects_110" class="st0" d="M653.9,1198.7l29.84,12.06-4.47,11.07-29.85-12.05L653.9,1198.7Z"/>
+      <path id="Ground-comparison_Objects_111" class="st0" d="M665,1296h12v31h-12V1296Z"/>
+      <path id="Ground-comparison_Objects_112" class="st0" d="M661.07,1352.41l12.11,2.57-6.65,31.31-12.11-2.57L661.07,1352.41Z"/>
+      <path id="Ground-comparison_Objects_113" class="st0" d="M660.79,1411.53l4.03,17.48-9,2.08-4.04-17.48L660.79,1411.53Z"/>
+      <path id="Ground-comparison_Objects_114" class="st0" d="M880.52,1096.09l26.8,1.88-.83,11.87-26.8-1.87L880.52,1096.09Z"/>
+      <path id="Ground-comparison_Objects_115" class="st0" d="M878.64,1116.18l1.06,6.69-15.27,2.41-1.05-6.68L878.64,1116.18Z"/>
+      <path id="Ground-comparison_Objects_116" class="st0" d="M994,1120h23v11h-23V1120Z"/>
+      <path id="Ground-comparison_Objects_117" class="st0" d="M712,1136h75v14h-75V1136Z"/>
+      <path id="Ground-comparison_Objects_118" class="st0" d="M787,1136h27v14h-27V1136Z"/>
+      <path id="Ground-comparison_Objects_119" class="st0" d="M822,1136h40v14h-40V1136Z"/>
+      <path id="Ground-comparison_Objects_120" class="st0" d="M862,1136h57v14h-57V1136Z"/>
+      <path id="Ground-comparison_Objects_121" class="st0" d="M928,1136h70v14h-70V1136Z"/>
+      <path id="Ground-comparison_Objects_122" class="st0" d="M864,1138h29v11h-29V1138Z"/>
+      <path id="Ground-comparison_Objects_123" class="st0" d="M743.24,1149.42l10.39,2.59-5.34,21.45-10.39-2.59L743.24,1149.42Z"/>
+      <path id="Ground-comparison_Objects_124" class="st0" d="M937.57,1155.17l6.06,11.38-23.79,12.65-6.05-11.38L937.57,1155.17Z"/>
+      <path id="Ground-comparison_Objects_125" class="st0" d="M998,1155h33v14h-33V1155Z"/>
+      <path id="Ground-comparison_Objects_126" class="st0" d="M702.13,1171.63l.92,26.35-11.6.41-.92-26.36L702.13,1171.63Z"/>
+      <path id="Ground-comparison_Objects_127" class="st0" d="M727.48,1183.53l.61,11.71-26.66,1.39-.62-11.7L727.48,1183.53Z"/>
+      <path id="Ground-comparison_Objects_128" class="st0" d="M847.05,1190.64l10.56,6.35-13.59,22.61-10.56-6.34L847.05,1190.64Z"/>
+      <path id="Ground-comparison_Objects_129" class="st0" d="M867.75,1193.96l13.5,22.47-10.41,6.26-13.51-22.47L867.75,1193.96Z"/>
+      <path id="Ground-comparison_Objects_130" class="st0" d="M880.75,1194.96l13.59,22.61-10.42,6.26-13.59-22.61L880.75,1194.96Z"/>
+      <path id="Ground-comparison_Objects_131" class="st0" d="M854.24,1228.68l10.5,7.08-14.06,20.86-10.5-7.08L854.24,1228.68Z"/>
+      <path id="Ground-comparison_Objects_132" class="st0" d="M1017,1231h9v11h-9V1231Z"/>
+      <path id="Ground-comparison_Objects_133" class="st0" d="M692.11,1231.5l1.69,32.33-11.44.6-1.7-32.33L692.11,1231.5Z"/>
+      <path id="Ground-comparison_Objects_134" class="st0" d="M841.94,1256.47l11.98.84-3.71,53.09-11.98-.84L841.94,1256.47Z"/>
+      <path id="Ground-comparison_Objects_135" class="st0" d="M841.83,1258.67l11.92.84-3.44,49.25-11.93-.84L841.83,1258.67Z"/>
+      <path id="Ground-comparison_Objects_136" class="st0" d="M727,1324h13v34h-13V1324Z"/>
+      <path id="Ground-comparison_Objects_137" class="st0" d="M777.4,1341.66l1.39,15.88-7.51.66-1.39-15.89L777.4,1341.66Z"/>
+      <path id="Ground-comparison_Objects_138" class="st0" d="M836.27,1341.23l23.02,24.69-9.11,8.49-23.02-24.68L836.27,1341.23Z"/>
+      <path id="Ground-comparison_Objects_139" class="st0" d="M724,1413h12v8h-12V1413Z"/>
+      <path id="Ground-comparison_Objects_140" class="st0" d="M737,1413h17v10h-17V1413Z"/>
+      <path id="Ground-comparison_Objects_141" class="st0" d="M763.09,1406.26l16.32,40.37-17.72,7.16-16.31-40.38L763.09,1406.26Z"/>
+      <path id="Ground-comparison_Objects_142" class="st0" d="M841.24,1430.42l11.8,2.94-6.4,25.69-11.8-2.95L841.24,1430.42Z"/>
+      <path id="Ground-comparison_Objects_143" class="st0" d="M1362,1102h31v11h-31V1102Z"/>
+      <path id="Ground-comparison_Objects_144" class="st0" d="M1286.82,1126.55l-22.03,14.76-6.58-9.82,22.03-14.77L1286.82,1126.55Z"/>
+      <path id="Ground-comparison_Objects_145" class="st0" d="M1300.21,1117.55l11.62,3.78-15.28,47.04-11.63-3.78L1300.21,1117.55Z"/>
+      <path id="Ground-comparison_Objects_146" class="st0" d="M1116,1123h31v12h-31V1123Z"/>
+      <path id="Ground-comparison_Objects_147" class="st0" d="M1170,1136h70v14h-70V1136Z"/>
+      <path id="Ground-comparison_Objects_148" class="st0" d="M1240,1151h33v13h-33V1151Z"/>
+      <path id="Ground-comparison_Objects_149" class="st0" d="M1545.07,1145.19l-8.1-9.24,20.41-17.9,8.1,9.23L1545.07,1145.19Z"/>
+      <path id="Ground-comparison_Objects_150" class="st0" d="M1524.03,1157.28l-11.73-1.98,4.51-26.61,11.72,1.99L1524.03,1157.28Z"/>
+      <path id="Ground-comparison_Objects_151" class="st0" d="M1526,1136h57v26h-57V1136Z"/>
+      <path id="Ground-comparison_Objects_152" class="st0" d="M1578,1136h59v14h-59V1136Z"/>
+      <path id="Ground-comparison_Objects_153" class="st0" d="M646,1518h26v11h-26V1518Z"/>
+      <path id="Ground-comparison_Objects_154" class="st0" d="M683.86,1523.13l5.53,10.87-24.05,12.26-5.53-10.87L683.86,1523.13Z"/>
+      <path id="Ground-comparison_Objects_155" class="st0" d="M673.98,1557.43l-7.6,9.65-21.29-16.79,7.6-9.64L673.98,1557.43Z"/>
+      <path id="Ground-comparison_Objects_156" class="st0" d="M748.8,1530.56l1.33,25.36-12.08.63-1.32-25.35L748.8,1530.56Z"/>
+      <path id="Ground-comparison_Objects_157" class="st0" d="M719,1554h13v10h-13V1554Z"/>
+      <path id="Ground-comparison_Objects_158" class="st0" d="M814,1585h49v11h-49V1585Z"/>
+      <path id="Ground-comparison_Objects_159" class="st0" d="M729,1588h48v11h-48V1588Z"/>
+      <path id="Ground-comparison_Objects_160" class="st0" d="M644,134h10v12h-10V134Z"/>
+      <path id="Ground-comparison_Objects_161" class="st0" d="M655,135h26v11h-26V135Z"/>
+      <path id="Ground-comparison_Objects_162" class="st0" d="M686.88,152.15l2.49,7.24-15.03,5.17-2.49-7.23L686.88,152.15Z"/>
+      <path id="Ground-comparison_Objects_163" class="st0" d="M552.59,157.08l14.19,6.93-3.39,6.97-14.2-6.93L552.59,157.08Z"/>
+      <path id="Ground-comparison_Objects_164" class="st0" d="M627.99,157.27l4.96,10.15-19.8,9.66-4.95-10.16L627.99,157.27Z"/>
+      <path id="Ground-comparison_Objects_165" class="st0" d="M586.88,167.47l10.88,3.54-6.96,21.41-10.88-3.53L586.88,167.47Z"/>
+      <path id="Ground-comparison_Objects_166" class="st0" d="M661,169h11v26h-11V169Z"/>
+      <path id="Ground-comparison_Objects_167" class="st0" d="M548,178h29v14h-29V178Z"/>
+      <path id="Ground-comparison_Objects_168" class="st0" d="M661,194h11v26h-11V194Z"/>
+      <path id="Ground-comparison_Objects_169" class="st0" d="M679.6,203.03l12.35,4.01-10.58,32.57-12.35-4.02L679.6,203.03Z"/>
+      <path id="Ground-comparison_Objects_170" class="st0" d="M665.32,259.58l2.74,9.56-21.03,6.03-2.74-9.56L665.32,259.58Z"/>
+      <path id="Ground-comparison_Objects_171" class="st0" d="M566.21,271.94l31.27,8.38-3.12,11.63-31.27-8.38L566.21,271.94Z"/>
+      <path id="Ground-comparison_Objects_172" class="st0" d="M642,284h2v7h-2V284Z"/>
+      <path id="Ground-comparison_Objects_173" class="st0" d="M582.3,314.19l49.46,3.46-.83,11.92-49.46-3.46L582.3,314.19Z"/>
+      <path id="Ground-comparison_Objects_174" class="st0" d="M642,357h7v7h-7V357Z"/>
+      <path id="Ground-comparison_Objects_175" class="st0" d="M655,326.59l10.58,6.11-14.16,24.53-10.59-6.11L655,326.59Z"/>
+      <path id="Ground-comparison_Objects_176" class="st0" d="M643.5,355.79l3.71,3.71-4.71,4.71-3.71-3.71L643.5,355.79Z"/>
+      <path id="Ground-comparison_Objects_177" class="st0" d="M620,351.29l8.21,8.21-29.21,29.21-8.21-8.21L620,351.29Z"/>
+      <path id="Ground-comparison_Objects_178" class="st0" d="M619.9,349.98l9.25,8.33-28.47,31.62-9.25-8.33L619.9,349.98Z"/>
+      <path id="Ground-comparison_Objects_179" class="st0" d="M620.27,350.07l8.96,8.36-16.6,17.81-8.96-8.36L620.27,350.07Z"/>
+      <path id="Ground-comparison_Objects_180" class="st0" d="M642,359h6v12h-6V359Z"/>
+      <path id="Ground-comparison_Objects_181" class="st0" d="M555.94,380.8l6.78.84-1.95,15.89-6.78-.83L555.94,380.8Z"/>
+      <path id="Ground-comparison_Objects_182" class="st0" d="M994,136h16v12h-16V136Z"/>
+      <path id="Ground-comparison_Objects_183" class="st0" d="M979,135h12v26h-12V135Z"/>
+      <path id="Ground-comparison_Objects_184" class="st0" d="M995,135h12v30h-12V135Z"/>
+      <path id="Ground-comparison_Objects_185" class="st0" d="M681,138h26v10h-26V138Z"/>
+      <path id="Ground-comparison_Objects_186" class="st0" d="M882,141h15v53h-15V141Z"/>
+      <path id="Ground-comparison_Objects_187" class="st0" d="M693,181h10v26h-10V181Z"/>
+      <path id="Ground-comparison_Objects_188" class="st0" d="M946.28,184.69l9.98,7.8-19.08,24.43-9.98-7.8L946.28,184.69Z"/>
+      <path id="Ground-comparison_Objects_189" class="st0" d="M918,187h12v26h-12V187Z"/>
+      <path id="Ground-comparison_Objects_190" class="st0" d="M979.2,188.55l7.56.79-1.67,15.83-7.55-.79L979.2,188.55Z"/>
+      <path id="Ground-comparison_Objects_191" class="st0" d="M742.94,192.13l6.34,25.45-11.56,2.88-6.35-25.45L742.94,192.13Z"/>
+      <path id="Ground-comparison_Objects_192" class="st0" d="M936.54,227.44l21.85,44.79-10.95,5.34-21.85-44.79L936.54,227.44Z"/>
+      <path id="Ground-comparison_Objects_193" class="st0" d="M813.88,248.88l17.16,21.2-9.52,7.71-17.16-21.2L813.88,248.88Z"/>
+      <path id="Ground-comparison_Objects_194" class="st0" d="M880.85,268.65l33.39,5.88-2.2,12.45-33.39-5.88L880.85,268.65Z"/>
+      <path id="Ground-comparison_Objects_195" class="st0" d="M842,271h12v34h-12V271Z"/>
+      <path id="Ground-comparison_Objects_196" class="st0" d="M738.97,276.22l23.11,13.35-6.21,10.76-23.12-13.34L738.97,276.22Z"/>
+      <path id="Ground-comparison_Objects_197" class="st0" d="M804.28,289.83l6.34,10.56-48.63,29.22-6.34-10.55L804.28,289.83Z"/>
+      <path id="Ground-comparison_Objects_198" class="st0" d="M685.75,292.24l50.32,17.32-3.98,11.56-50.32-17.33L685.75,292.24Z"/>
+      <path id="Ground-comparison_Objects_200" class="st0" d="M743.18,309.77l16.89,19.42-9.57,8.32-16.89-19.42L743.18,309.77Z"/>
+      <path id="Ground-comparison_Objects_201" class="st0" d="M841.66,311.78l15.56,3.88-1.65,6.62-15.56-3.88L841.66,311.78Z"/>
+      <path id="Ground-comparison_Objects_202" class="st0" d="M994,322h14v7h-14V322Z"/>
+      <path id="Ground-comparison_Objects_203" class="st0" d="M1013,357h15v5h-15V357Z"/>
+      <path id="Ground-comparison_Objects_204" class="st0" d="M786,357h11v6h-11V357Z"/>
+      <path id="Ground-comparison_Objects_205" class="st0" d="M898.83,331.46l23.55,13.59-6.12,10.59-23.54-13.59L898.83,331.46Z"/>
+      <path id="Ground-comparison_Objects_206" class="st0" d="M711,349.29l9.21,9.21-8.21,8.21-9.21-9.21L711,349.29Z"/>
+      <path id="Ground-comparison_Objects_207" class="st0" d="M994,344h17v11h-17V344Z"/>
+      <path id="Ground-comparison_Objects_208" class="st0" d="M958.39,352.79l7.12,18.55-11.93,4.58-7.12-18.56L958.39,352.79Z"/>
+      <path id="Ground-comparison_Objects_209" class="st0" d="M935.29,371l8.21-8.21,19.21,19.21-8.21,8.21L935.29,371Z"/>
+      <path id="Ground-comparison_Objects_210" class="st0" d="M733.18,391.35l-11.9,1.17-2.63-26.75,11.91-1.17L733.18,391.35Z"/>
+      <path id="Ground-comparison_Objects_211" class="st0" d="M994.25,367.42l14.86,3.71-2.42,9.68-14.85-3.7L994.25,367.42Z"/>
+      <path id="Ground-comparison_Objects_212" class="st0" d="M1017,371h11v26h-11V371Z"/>
+      <path id="Ground-comparison_Objects_213" class="st0" d="M694.79,380.5l8.21-8.21,18.71,18.71-8.21,8.21L694.79,380.5Z"/>
+      <path id="Ground-comparison_Objects_214" class="st0" d="M935.16,369.41l28.65,35.38-18.2,14.74-28.65-35.38L935.16,369.41Z"/>
+      <path id="Ground-comparison_Objects_215" class="st0" d="M1215.49,125.74l9.66,7.54-16.7,21.38-9.66-7.55L1215.49,125.74Z"/>
+      <path id="Ground-comparison_Objects_216" class="st0" d="M1227,169h11v26h-11V169Z"/>
+      <path id="Ground-comparison_Objects_217" class="st0" d="M1222.27,175.84l6.28,11.33-23.81,13.2-6.28-11.33L1222.27,175.84Z"/>
+      <path id="Ground-comparison_Objects_218" class="st0" d="M1219.34,188.77l25.53,19.95-7.67,9.81-25.52-19.95L1219.34,188.77Z"/>
+      <path id="Ground-comparison_Objects_219" class="st0" d="M1218.5,218.79l8.21,8.21-20.21,20.21-8.21-8.21L1218.5,218.79Z"/>
+      <path id="Ground-comparison_Objects_220" class="st0" d="M1218.5,217.79l9.21,9.21-33.21,33.21-9.21-9.21L1218.5,217.79Z"/>
+      <path id="Ground-comparison_Objects_221" class="st0" d="M1219,218.29l8.21,8.21-33.21,33.21-8.21-8.21L1219,218.29Z"/>
+      <path id="Ground-comparison_Objects_222" class="st0" d="M1051.79,236.55l3.93,12.08-10.34,3.36-3.92-12.08L1051.79,236.55Z"/>
+      <path id="Ground-comparison_Objects_223" class="st0" d="M1198.03,245.09l3.21,11.98-25.54,6.84-3.21-11.98L1198.03,245.09Z"/>
+      <path id="Ground-comparison_Objects_224" class="st0" d="M1099.51,255.71l4.27,10.56-20.57,8.31-4.27-10.56L1099.51,255.71Z"/>
+      <path id="Ground-comparison_Objects_225" class="st0" d="M1234.52,278.11l11.91,3.19-8.3,30.96-11.91-3.19L1234.52,278.11Z"/>
+      <path id="Ground-comparison_Objects_226" class="st0" d="M628.08,400.13l7,9.29-37.53,28.28-7-9.29L628.08,400.13Z"/>
+      <path id="Ground-comparison_Objects_227" class="st0" d="M628.54,400.26l6.97,9.95-38.61,27.02-6.96-9.94L628.54,400.26Z"/>
+      <path id="Ground-comparison_Objects_228" class="st0" d="M628.07,400.59l6.92,9.88-23.3,16.31-6.92-9.88L628.07,400.59Z"/>
+      <path id="Ground-comparison_Objects_229" class="st0" d="M655.2,451.41l-7.68-9.56,26.86-21.54,7.67,9.56L655.2,451.41Z"/>
+      <path id="Ground-comparison_Objects_230" class="st0" d="M625.87,425.7l7.76,9.57-32.59,26.39-7.76-9.57L625.87,425.7Z"/>
+      <path id="Ground-comparison_Objects_231" class="st0" d="M652,441h23v45h-23V441Z"/>
+      <path id="Ground-comparison_Objects_232" class="st0" d="M631.5,443.79l8.21,8.21-20.21,20.21-8.21-8.21L631.5,443.79Z"/>
+      <path id="Ground-comparison_Objects_233" class="st0" d="M632,443.29l8.21,8.21-33.21,33.21-8.21-8.21L632,443.29Z"/>
+      <path id="Ground-comparison_Objects_234" class="st0" d="M631.5,443.79l7.71,7.71-32.71,32.71-7.71-7.71L631.5,443.79Z"/>
+      <path id="Ground-comparison_Objects_235" class="st0" d="M606,468.29l8.71,8.71-18.71,18.71-8.71-8.71L606,468.29Z"/>
+      <path id="Ground-comparison_Objects_236" class="st0" d="M623.15,502.56l7.5,9.95-25.72,19.38-7.49-9.95L623.15,502.56Z"/>
+      <path id="Ground-comparison_Objects_237" class="st0" d="M546,534h13v10h-13V534Z"/>
+      <path id="Ground-comparison_Objects_238" class="st0" d="M575.11,533.84l3.88,15.56-6.86,1.7-3.88-15.55L575.11,533.84Z"/>
+      <path id="Ground-comparison_Objects_239" class="st0" d="M638.4,555.25l5.75,11.27-30.03,15.3-5.74-11.27L638.4,555.25Z"/>
+      <path id="Ground-comparison_Objects_240" class="st0" d="M586.13,559.2l3.19,11.9-30.95,8.29-3.19-11.89L586.13,559.2Z"/>
+      <path id="Ground-comparison_Objects_241" class="st0" d="M400.8,571.2l11.9,10.71-5.24,5.83-11.9-10.72L400.8,571.2Z"/>
+      <path id="Ground-comparison_Objects_242" class="st0" d="M713.79,399.5l8.21-8.21,18.71,18.71-8.21,8.21L713.79,399.5Z"/>
+      <path id="Ground-comparison_Objects_243" class="st0" d="M812.71,396.83l8.13,9.35-37.95,32.99-8.12-9.35L812.71,396.83Z"/>
+      <path id="Ground-comparison_Objects_244" class="st0" d="M866.47,398.12l12.66,1.11-2.95,33.62-12.65-1.11L866.47,398.12Z"/>
+      <path id="Ground-comparison_Objects_245" class="st0" d="M920,398.29l18.71,18.71-8.21,8.21-18.71-18.71L920,398.29Z"/>
+      <path id="Ground-comparison_Objects_246" class="st0" d="M710,401.29l23.71,23.71-10.21,10.21-23.71-23.71L710,401.29Z"/>
+      <path id="Ground-comparison_Objects_247" class="st0" d="M904.83,404.28l15.16,22.47-10.71,7.22-15.15-22.47L904.83,404.28Z"/>
+      <path id="Ground-comparison_Objects_248" class="st0" d="M994.09,411.64l26.86,2.82-1.28,12.19-26.86-2.83L994.09,411.64Z"/>
+      <path id="Ground-comparison_Objects_249" class="st0" d="M1028.99,410.37l5.28,21.21-9.68,2.41-5.28-21.21L1028.99,410.37Z"/>
+      <path id="Ground-comparison_Objects_250" class="st0" d="M890.38,415.59l3.39,32.17-12.19,1.29-3.38-32.18L890.38,415.59Z"/>
+      <path id="Ground-comparison_Objects_251" class="st0" d="M930.29,425l8.21-8.21,18.71,18.71-8.21,8.21L930.29,425Z"/>
+      <path id="Ground-comparison_Objects_252" class="st0" d="M838.5,417.79l11.21,11.21-38.21,38.21-11.21-11.21L838.5,417.79Z"/>
+      <path id="Ground-comparison_Objects_253" class="st0" d="M994,432h25v12h-25V432Z"/>
+      <path id="Ground-comparison_Objects_254" class="st0" d="M786,437h6v16h-6V437Z"/>
+      <path id="Ground-comparison_Objects_255" class="st0" d="M703.29,438.19l26.8,2.35-1.05,11.95-26.8-2.35L703.29,438.19Z"/>
+      <path id="Ground-comparison_Objects_256" class="st0" d="M915.9,441.34l40.47,37.74-8.33,8.93-40.47-37.74L915.9,441.34Z"/>
+      <path id="Ground-comparison_Objects_257" class="st0" d="M995.04,447.71l26.56,1.4-.63,12.02-26.56-1.39L995.04,447.71Z"/>
+      <path id="Ground-comparison_Objects_258" class="st0" d="M701.56,449.44l26.8,1.88-.83,11.89-26.8-1.87L701.56,449.44Z"/>
+      <path id="Ground-comparison_Objects_259" class="st0" d="M843.6,467.29l-30.7,21.64-6.31-8.95,30.7-21.65L843.6,467.29Z"/>
+      <path id="Ground-comparison_Objects_260" class="st0" d="M743,459.29l23.71,23.71-8.71,8.71-23.71-23.71L743,459.29Z"/>
+      <path id="Ground-comparison_Objects_261" class="st0" d="M699,464.29l45.21,45.21-9.21,9.21-45.21-45.21L699,464.29Z"/>
+      <path id="Ground-comparison_Objects_262" class="st0" d="M915,467.29l37.71,37.71-8.21,8.21-37.71-37.71L915,467.29Z"/>
+      <path id="Ground-comparison_Objects_263" class="st0" d="M883,472h11v32h-11V472Z"/>
+      <path id="Ground-comparison_Objects_264" class="st0" d="M1003.34,484.58l22.1,1.94-.97,11.09-22.1-1.93L1003.34,484.58Z"/>
+      <path id="Ground-comparison_Objects_265" class="st0" d="M842,490v11h-36v-11H842Z"/>
+      <path id="Ground-comparison_Objects_266" class="st0" d="M967.15,497.51l11.76.62-1.73,33.12-11.76-.62L967.15,497.51Z"/>
+      <path id="Ground-comparison_Objects_267" class="st0" d="M696.89,510.22l6.1-10.56,23.54,13.59-6.1,10.56L696.89,510.22Z"/>
+      <path id="Ground-comparison_Objects_268" class="st0" d="M919.88,499.08l22.96,25.49-9.81,8.82-22.95-25.49L919.88,499.08Z"/>
+      <path id="Ground-comparison_Objects_269" class="st0" d="M812.53,502.63l6.18,10.7-27.92,16.13-6.19-10.71L812.53,502.63Z"/>
+      <path id="Ground-comparison_Objects_270" class="st0" d="M835.02,505.15l7.84,9.34-31.97,26.83-7.84-9.35L835.02,505.15Z"/>
+      <path id="Ground-comparison_Objects_271" class="st0" d="M994,509h10v26h-10V509Z"/>
+      <path id="Ground-comparison_Objects_272" class="st0" d="M1003,511h12v26h-12V511Z"/>
+      <path id="Ground-comparison_Objects_273" class="st0" d="M895.37,525.8l16.14,27.96-10.65,6.15-16.14-27.96L895.37,525.8Z"/>
+      <path id="Ground-comparison_Objects_274" class="st0" d="M1030.85,535.15l1.35,38.83-27.03.94-1.36-38.83L1030.85,535.15Z"/>
+      <path id="Ground-comparison_Objects_275" class="st0" d="M936.96,540.86l26.14,37.33-19.07,13.35-26.14-37.32L936.96,540.86Z"/>
+      <path id="Ground-comparison_Objects_276" class="st0" d="M707.35,571.2l28.81,17.99-6.55,10.47-28.8-18L707.35,571.2Z"/>
+      <path id="Ground-comparison_Objects_277" class="st0" d="M1020,596h13v10h-13V596Z"/>
+      <path id="Ground-comparison_Objects_278" class="st0" d="M730.41,624.42l30.96,8.3-3.21,11.98-30.96-8.3L730.41,624.42Z"/>
+      <path id="Ground-comparison_Objects_279" class="st0" d="M879,709h12v15h-12V709Z"/>
+      <path id="Ground-comparison_Objects_280" class="st0" d="M845,701.29l17.71,17.71-8.21,8.21-17.71-17.71L845,701.29Z"/>
+      <path id="Ground-comparison_Objects_281" class="st0" d="M801,709h11v16h-11V709Z"/>
+      <path id="Ground-comparison_Objects_282" class="st0" d="M730.96,704.25l43.19,24.93-6.67,11.56-43.19-24.94L730.96,704.25Z"/>
+      <path id="Ground-comparison_Objects_283" class="st0" d="M827.37,711.59l18.1,26.83-10.07,6.8-18.1-26.84L827.37,711.59Z"/>
+      <path id="Ground-comparison_Objects_284" class="st0" d="M846.44,713.49l1.69,12.02-28,3.94-1.69-12.02L846.44,713.49Z"/>
+      <path id="Ground-comparison_Objects_285" class="st0" d="M847.17,713.69l1.49,12.12-46.68,5.73-1.49-12.12L847.17,713.69Z"/>
+      <path id="Ground-comparison_Objects_286" class="st0" d="M841.86,714.38l1.64,11.64-17.11,2.41-1.64-11.64L841.86,714.38Z"/>
+      <path id="Ground-comparison_Objects_287" class="st0" d="M847.05,713.69l1.62,11.51-46.52,6.54-1.62-11.52L847.05,713.69Z"/>
+      <path id="Ground-comparison_Objects_288" class="st0" d="M721.84,716.56l21.9,41.19-10.22,5.43-21.89-41.19L721.84,716.56Z"/>
+      <path id="Ground-comparison_Objects_289" class="st0" d="M722.46,716.39l21.18,41.56-11.05,5.63-21.18-41.56L722.46,716.39Z"/>
+      <path id="Ground-comparison_Objects_290" class="st0" d="M723.25,717.33l11.78,25.28-10.87,5.07-11.78-25.27L723.25,717.33Z"/>
+      <path id="Ground-comparison_Objects_291" class="st0" d="M724.66,721.38l7.53,15.44-10.54,5.14-7.53-15.44L724.66,721.38Z"/>
+      <path id="Ground-comparison_Objects_292" class="st0" d="M892,724v12h-49v-12H892Z"/>
+      <path id="Ground-comparison_Objects_293" class="st0" d="M898,1359h5v9h-5V1359Z"/>
+      <path id="Ground-comparison_Objects_1381" class="st0" d="M747.01,1494.04l.44,33.76-12.45.16-.45-33.75L747.01,1494.04Z"/>
+      <path id="Ground-comparison_Objects_1382" class="st0" d="M835.98,1459.57l-31.99,10.77-3.97-11.81,31.98-10.77L835.98,1459.57Z"/>
+      <path id="Ground-comparison_Objects_2441" class="st0" d="M756.67,245.56l10.98,6.39-16.99,29.16-10.97-6.39L756.67,245.56Z"/>
+      <path id="Ground-comparison_Objects_2442" class="st0" d="M734.59,157.9l12.7.47-1.24,33.73-12.69-.47L734.59,157.9Z"/>
+    </g>
+    <g id="Ground_Rocks" inkscape:label="Rocks">
+      <path class="st1" d="M559.23,1013.41c.09.89.3,2.03.42,3,.42,3.22-.98,5.24-2.42,7.68-.71,1.02-1.61,1.98-2.19,3.2-.52,1-.89,2.22-1.76,2.94-2.85,1.57-7.42,1.77-10.55,2.75-2.14.33-3.01,2.8-5.17,2.93-2.13-.07-5.23-1.23-7.54-1.65-1.02-.23-2.08-.25-2.99.29-1.28.7-2.27,1.75-3.77,2.05-2.87.66-6.7.17-9.29,1.37-1.25.79-2.33,2.2-3.92,2.28-1.31.05-2.49-.73-3.65-1.23-1.15-.6-4.21-.4-6.62-.43-2.67.04-5.46-.09-8.03.08-1.86.17-3.28,1.55-5.5,2.01-2.99.79-6.78-.11-9.25,2-.96.89-2.24,2.33-3.6,2.22-.95-.06-1.72-.68-2.43-1.35-2.57-3.29-6.89-2.67-10.56-3.23-1.34-.29-2.53-.99-3.81-1.58-1.92-1.04-4.07-.86-6.16-.63-1.13.05-2.47.19-3.2-.71-1.08-1.33-.73-5.92-1.66-7.63-.31-.64-.89-.97-1.58-1.13-2.12-.52-5.13.2-6.96-1.17-1.51-1.38-3.49-1.46-5.38-.81-2.23.6-5.02.37-6.78-1.02-1.81-1.64-2.84-4.56-4.14-6.72-2.42-4-2.35-6.52-2.99-11.13-.28-3.38-1.59-6.93.25-9.88,1.58-2.54,3.33-5.78,5.29-8.13,2.02-1.99,5.56-1.79,8.26-2.43.82-.15,1.62-.27,2.38-.54,1.63-.52,2.28-1.96,3.91-2.69,1.25-.59,2.75-.48,4.08-.74,2.75-.36,3.32-3.49,5.06-5.17,1.57-1.62,4.72-1.8,6.54-3.3,1.47-1.12,2.29-3.18,4.02-3.91,2.43-.66,6,.91,8.49.87,1.55.04,2.7-.86,4.15-1.22,2.57-.59,5.7,0,8.11-1.44,3.35-1.63,2.75,1.31,4.4,3.23.68.7,1.98.94,3,.75,2-.27,3.04-2.06,4.89-2.88,2.74-1.14,5.65.6,8.32,1.29,5.13,1.5,10.76.41,16.1.83,2.41.31,3.95,2.38,6.86,2.26,2.43.25,5.32.27,7.65.75,1.76.4,2.68,2.07,3.85,3.31,1.44,1.58,3.47,1.84,5.03,3.08,2.63,2.58,6.66.94,10.04,1,1.37-.06,2.72.17,3.59,1.34,1.88,2.7,4.33,6.48,5.23,9.53.82,5.79,1.38,14.61,1.97,19.58v.13h0ZM517.76,1247.88c-9.85-.75-30.36.09-44.33-2.2-4.38-.64-7.77-3.05-11.13-6-3.31-2.98-6.7-4.77-10.67-6.45-6.6-3.01-12.63-6.68-19.37-8.36-4.2-1.11-8.64-2.02-12.99-2.61-8.16-.82-17.57-1-24.58-5.7-5.37-3.78-10.77-7.23-13.41-13.25-1.15-3.8,2.66-5.55,5.96-7.5,3.71-2.09,8.4-2.61,12.61-2.47,4.06.23,8.27,2.62,11.01,5.7,2.39,3.09,4.57,4.14,8.62,4.14,3.09.19,6.45.23,9.53.54,3.63.35,5.63,2,8.61,3.41,5.48,2.51,11.01,2.2,13.78-3.84,1.61-2.89,3.22-6.29,6.9-6.36,5.17-.51,12.13.39,17.05-.61,2.86-.78,4.9-3.53,7.1-5.49,3.83-3.81,9.45-4.47,14.06-2.38,1.94.9,3.76,2.05,5.78,2.8,3.13,1.32,7.75,1.38,10.14,3.92,2.15,2.37,2.21,5.88,2.6,8.91.31,2.33.68,4.85,3.15,5.56,3.26.99,7.29.54,10.66,1.33,3.28.67,4.64,2.85,7.69,3.75,2.68.73,5.81.6,8.66.81,3.58.19,7.18.38,9.95-.06,1.75-.23,3.58-.55,5.33-.31,3.29.19,4.12,3.59,4.75,6.29,1.21,4.99,4.86,8.75,7.28,13.03,1.76,3.14,4.2,6.84,4.12,10.76-.37,5.82-5.82,8.61-11.19,9.22-15.16,1.41-33.75-4.72-47.56-6.57h-.11,0ZM975.17,831c-1.16-6.66,3.51-15.6,4.83-24.76,2.23-15.5-1.46-36.34,3.5-43.41,3.72-5.29,9.9-10.43,11.17-17,.56-2.86,6.18-21.12,10.16-26.83,2.15-3.08,21-7,21-7,7.36-3.68,11.04-14.13,16.84-17.33,3.66-2.03,10.26-.28,14.83.16,2.49.24,4.18,8.77,3.5,11.17-3,10.56-12.67,19.33-22,26l-13,14q-13,13-23,30l-8,11q-4,19-6,42-2,9-8,6C975,832,975.85,834.91,975.17,831ZM891,860q5-10,16-14l28,4q7,1,19,4l4,8q0,8-11,7h-30q-14,4-21,2L891,860ZM609.77,845.96c6.64.05,14.72-3.78,20.42.89,2.78,2.1,8.1,1.96,10.51,4.28,1.67,2.63.03,6.36,4.36,7.09,3.74.46,8.7.39,11.77-1.5,1.1-.75,1.93-1.79,3.05-2.5,1.78-1.21,4.07-1.07,6.14-1.09,3.05.06,8.74-1.76,11.42-.13,2.85,1.64,1.71,6.65,1.5,9.74-.33,4.37-4.61,6.88-8.16,8.38-3.04,1.02-6.29.97-9.43,1.53-4.15.36-7.38,3.06-11.65,2.86-7.19-.45-4.46-3.7-12.2-.51-2.8.82-6.86.7-9.5,0-1.95-.58-5.17-.16-7-1-1.63-.71-4.07.6-5.78,0-4.23-1.25-6.33-2.38-10.72-3.67-5.14-.94-9.63-3.86-14.74-4-3.04.16-7.43,1.61-10.62,1.96-2.69.33-5.6-.44-8.26.26-2.59.56-5.61,2.27-7.95.16-3.06-3.17-5.73-6.33-10.41-3.46-2.14,1.35-4.32,2.7-6.46,4.06-1.67,1.13-2.87,2.31-4.57,2.76-7.75.99-16.06-1.85-15.68,9.54.21,3.91.23,7.96.18,11.99-.02,1.1-.11,2.31-.5,3.29-1.25,2.49-3.14,4.79-4.74,7.15-3.71,3.83-3.2,11.34-8.6,13.42-3.22.8-6.28,2.28-9.57,2.37-1.89,0-3.88-.73-5.73-.2-2.43.71-3.5,3.48-5.79,4.44-2.5,1.05-6.56.41-9.29.8-2.22.27-4.51,1.14-6.61-.03-1.2-.61-2.22-1.58-3.44-2.19-2.07-1.1-4.62-.91-6.8-1.96-1.31-.55-2.51-1.44-3.75-2.04-1.27-.67-2.58-.55-3.97-.27-3.82.76-12.75,2.58-16.97,3.42-4.82,1.72-6.47-3.19-10.48-4.45-3.16-.84-7.11-1.35-10.38-2-1.35-.26-2.71-.62-3.73-1.52-1.2-1.02-2.06-2.37-3.76-2.62-5.72-.02-11.41,1.66-17.13,2.1-2.69.24-5.68,1.01-8.27.63-1.55-.31-2.91-.97-4.49-1.19-8.37-.45-8.58-2.81-7.54-10.92.47-4.27,1.03-10.11,1.48-14.78.45-4.11.33-7.03,1.75-10.45,1.56-3.52,4.28-6.91,7.47-8.94,1.73-.98,4.47-.63,6.8-1.6,2.02-.76,3.63-2.2,5.73-2.77,2.58-.76,5.41-.25,7.98-1.08,3.79-1.4,6.81-4.87,11.1-4.13,7.82.38,9.98.99,9.79,9.05.19,2.94,2.66,4.53,3.67,7.32.45,1.31.59,2.75.86,4.1.73,7.07,9.23,2.57,13.05,4.42,1.39.63,2.49,1.7,3.98,2.16,1.35.46,2.81.5,4.21.7,5.68,1.24,5.67,1.09,10.55-1.59,1.79-.84,3.86-.78,5.77-.38,3.34.79,6.71,2.42,8.22-1.55.98-2.31,3.01-3.83,4.21-5.64,1.43-2.17,1.8-4.89,4.02-6.53,5.91-4.72,12.1-8.47,18.71-12.42,3.89-2.34,6.7-4.72,10.52-6.55,3.17-1.45,7.04-1.66,10.15-1.59,1.48,0,2.84-.18,4.13-.81,1.8-.83,2.41-2.09,4.69-2.54,3.65-.49,6.46.71,9.27-1.67,3.68-3.14-2.28-4.71,3.11-7.56,3.29-1.74,10.77-2.52,14.06-1.4,5.61,1.9,2.38,6.31,6.38,5.84,5.23-1.15,7.61,1.81,12.77.77,4.1-.74,8.23,1.85,12.34,2.38,5.5.74,12.65,1.12,18.39,1.37h.16ZM1120,716c2.78,5.57,7.59,13.61-.99,22.67-3.75,3.96-4.75,12.07-9.01,16.33-1.92,1.92-14.06,4.79-16,6.67-6.29,6.07-8.64,11.15-14.33,18-5.35,6.43-13.94,11.39-17.7,20.16-2.78,6.26-.69,15.11-2.97,20.5-4.27,10.13-16.82,13.41-24,16.67q-10,0-10-16c0-18,15-39,28-54s31-31,50-45Q1113,714,1120,716ZM1242.3,1079.81c1.24-2.56,5.16-1.57,7.39-2.13,1.68-.11,3.27-.87,4.78-.18.61.48.98,1.35,1.01,2.3.06,2.93-1.56,10.2-1.06,12.26,1.13,4.64,4.88,7.77,5.16,11.72.16,1.83-3.5,4.89-3.34,6.73.08,1.34.29,2.93-.16,3.91-.38.77-1.28.83-2.68.84-2.31-.04-5.05.11-7.38-.08-3.97.04-2.02-8.04-1.89-12.18.18-5.99-2.29-8.2-2.49-14-.08-1.76.31-8.2.63-9.09L1242.3,1079.81ZM1062.15,695.34c.97-2.3,7.57-9.06,9.61-4.97.41,2.65.3,8.46-4.05,7.71C1065.74,698.09,1061,698.41,1062.15,695.34ZM1038.92,887c-.44-3.33-.17-6.42.5-9.42.6-2.72,3.43-3.23,3.25-10.66-.17-6.92-6.09-6.25-5.64-13.25.21-3.31,3.3-3.25,3.3-3.25.83,0,2.44-.22,2.78-.98l4.38-1.3q.51-1.14,1.75-1.25l8.52-.78q1.24-.11,2.28.58c1.04.69,6.07-1.19,9.52-.69,2.91.42,6.32,5.27,10.44,5.44,5.14.23,15.67-.77,19,5.56,3.1,5.88-1.52,18.08-5.56,26-3.11,6.11,1.06,23.67-2.66,28.22-2.55,3.12-9.12-2.12-13.11-1.55-3.11.44-3.89,0-6-1-.91-.43-3.67.13-4.67,0-1.65-.21-4.3.95-7,.66-.95-.1-5.39,2.61-7.17.11-.48-.68-2.02-1.81-2.39-2.56l-1.88-3.76q-.56-1.12-1.79-1.37l-2.54-.5q-1.23-.25-1.87-1.32l-1.72-2.86c-.43-.71-1.35-.59-1.88-1.23-.99-1.19.32-6.17.32-6.17L1038.92,887ZM1229.55,1113.11c-1.28,2.55-5.19,1.5-7.42,2.03-1.68.08-3.28.82-4.79.1-.59-.49-.95-1.36-.97-2.31-.01-2.93-1.37-7.87-1.84-9.93-1.06-4.67,1.39-8.27,1.16-12.22-.12-1.83.51-6.73.38-8.57-.07-1.34-.25-2.94.22-3.91.38-.76,1.29-.8,2.69-.8,2.31.08,5.05-.03,7.38.2,3.97,0,2.47,7.72,2.28,11.86-.27,5.99-.28,10.03-.17,15.83.06,1.76,1.45,6.74,1.11,7.63L1229.55,1113.11Z"/>
+      <path class="st1" d="M1206.83,460s3.89,24.78,1.84,34c-2.89,13-6.31,32.04-7.67,48-.11,1.25.39,3.81,0,5-.58,1.76-1.36,3.57-1.83,5.38s-.45,3.84-1.17,5.62c-1.11,2.74-3.23,5.04-4,8,0,0-1.71.52-2,1-.26.43.21,1.54,0,2-1.1,2.42-5.99,4.19-7.25,6.53-.1.19-.62,3.6-.71,3.79-.83,1.77-2.76,3.07-4.17,4-.41.27-1.51.34-1.87.68-.64.6-1.26,2.88-2.13,2.78-3.44-.41-4.14-9.34-4-13.29.09-2.25,5.13-11.49,5.13-11.49,0,0,.04-9.81.67-13,1.87-9.53,7.33-6.43,8.22-16.16.89-9.97-8.69-11.26-8.45-21.84.95-7.35,3.71-16.02,5.14-22.76,1.2-5.96,1.41-12.13,2.01-18.24.8-9.98,1.7-11.34-4.6-19.26-1.33-2.02-1.25-4.21-.2-6.52,1.34-2.9,3.26-5.78,4.18-8.9,1.07-3.37.77-6.29.07-9.64-1.02-5.25-2.83-10.62-4.89-15.86-3.31-7.72-3.89-14.55-4.32-22.56-.19-6.76,4.11-14.09,6.55-20.51,1.7-4.3,2.64-7.21,1.64-11.63-3.02-11.24-5.84-13.63,1.21-24.36,2.69-4.23,7.78-15.72,13.13-15.38,6.08,1.89,5.04,20.35,5.51,24.5.4,5.01,1.34,9.26,2.02,14.49,1.15,8.66,2.98,17.73,3.15,26.28.1,4.2.08,8.66-.04,12.82-.63,14.9-4.34,32.01-4.69,46.71l2.38,16.64L1206.83,460ZM1265.58,461.83s.05.83-.02,1.33c-.26,1.89,1.22,3,1.22,5.44,0,2.63-.82,6.01-.78,9,.08,5.3.09,11.41,1.12,16.45.81,3.99-2.77,9.19-2.5,13.4.09,1.33.57,2.49.94,3.71,3.23,10.63-7.35,41.84-7.35,41.84-1.39,4.27-2.04,8.52-4.39,12.11-2.01,2.47-4.32,4.51-4.33,7.48-.22,3.68-3.16,6.18-4.57,9.4-1.39,2.72-1.5,5.58-3.76,8.42-1.94,2.12-4.41,4.81-6.35,6.46-1.6,1.12-2.56,2.83-3.34,4.21-.98,1.39-1.8,2.86-2.14,4.55-.37,1.62-1.48,3.35-2.3,5.43-.87,2.42-2.1,4.83-3.82,6.94,0,0-10.44,6.06-13.21,4-2.61-1.94-1.85-10.33,0-13,.32-.46,1.61-.6,2-1,4.71-4.75,6.69-10.53,9.92-16.36,1.8-3.27,4.29-6.45,6.08-9.64.77-1.38,2.78-8,2.78-8,3.01-5.78,5.98-8.89,8.13-15.21,1.77-4.77,1.66-9.6,1.72-15.55.1-4.46-.81-8.93-1.63-13.24,0,0,.58-41.35,0-55.11-.13-2.98-1-11.89-1-11.89v-4s.03-.73.09-2.2l1.82-42.6c-.22-10.57-1.73-22.34-1.54-33.06.28-6.62,2.06-12.82,2.96-19.71,1.34-5.12-.72-23.6,6.59-23.07,6.1,1.6,9.35,12.41,12.58,17.71,1.1,2.17,2.18,4.37,3.14,6.56,3.9,8.37,3.18,17.79,4.1,27.02.24,8.41,1.95,16.79.98,24.95-1.31,7.2-4.38,14.49-6.15,21.76l3.42,22.64-.43,2.16L1265.58,461.83Z"/>
+    </g>
+    <g id="Ground_Stairs" inkscape:label="Stairs">
+      <path id="Ground-comparison_Stairs_1" class="st4" d="M989,573h29v26h-29V573Z"/>
+      <path id="Ground-comparison_Stairs_2" class="st4" d="M1012,558h6v14h-6V558Z"/>
+      <path id="Ground-comparison_Stairs_3" class="st4" d="M1011,147h14v29h-14V147Z"/>
+      <path id="Ground-comparison_Stairs_4" class="st4" d="M608,192h29v26h-29V192Z"/>
+      <path id="Ground-comparison_Stairs_5" class="st4" d="M1023,1191h23v15h-23V1191Z"/>
+      <path id="Ground-comparison_Stairs_6" class="st4" d="M1109,568h9v11h-9V568Z"/>
+      <path id="Ground-comparison_Stairs_7" class="st4" d="M914,803h9v5h-9V803Z"/>
+      <path id="Ground-comparison_Stairs_8" class="st4" d="M1131,1093h5v8h-5V1093Z"/>
+      <path id="Ground-comparison_Stairs_9" class="st4" d="M569,1029h11v5h-11V1029Z"/>
+      <path id="Ground-comparison_Stairs_10" class="st4" d="M1131,1000h5v9h-5V1000Z"/>
+      <path id="Ground_Stairs_SouthLanding" class="st4" d="M922,1346h9v20h-9V1346Z"/>
+    </g>
+  </g>
+  <g id="LowerPlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="Lower Platforms">
+    <g id="LowerPlatforms_Exterior">
+      <path class="st6" d="M958,920h80v6h-86v-8h-26v8h-112v-6h106v-8h38V920ZM666,920v9l-4,1h130v-10h19v10h37v1h-41v2h-3v-2h-5v2h-3v-2h-74v53l1,1v3h-61l4,1v9h-19v-9l5-1v-3h2v2h5v-2h3v1h43v-54h-43v1h-3v-2h-5v2h-3v-3l-4-1v-9H666ZM574,926v-6h61v-8h39v8h114v6h-121v-8h-25v8H574ZM565,1034v72h74v-9h15v-90h-19v-9h-35v36H565ZM661,1097h16v9h83v-3h3v3h19v-9h16v-41h-14v-12h14v-37h-16v-9h-109v9h-12V1097ZM945,988l5,1v9h-20v-9l5-1h-128l4,1v9h-19v-9l4-1h-46v-1h46v-2h3v2h5v-2h3v2h128v-2h2v2h6v-2h2v2h63v-53l-2-1v-4h33v2h-15v55h27v2H945ZM706,1119l-4-1v-3h20v60h-20v-3l4-1V1119ZM667,1178h10v-3h7v3h104v8h26v-83h-26v9h-38v3h-7v-3h-72v-9h-26v9h-49v66h45v8h26V1178ZM948,1175v9h-18v-9h-14l2-55-2-1v-4h14v-9h20v9h-5v4h-3v-4h-5v4h-3v51l3,1v4h6v-4h2v4H948ZM1060,1141l-1-29h-58v3h-7v-3h-42v-9h-26v9h-80v3h-7v-3h-17v66h45v-3h7v3h52v8h26v-8h108V1141ZM1087,1114v-20h-37v-87h37v-61h15v-7h20v42h-21v13h36v20h-36v72h35v20h-35v8H1087ZM1079,998h-121v9h-38v-9h-100v9h-16v37h2v12h-2v41h16v9h100v-9h38v9h120v6h-11v66h11v6h-32v22h-30v-22h-58v8h-38v-8h-100v8h-38v-8h-109v8h-38v-8h-110v-6h63v-63h-30v-117h-3v-6h86v9h26v-9h121v9h26v-9h112v9h26v-9h127V998ZM894,932l-1-2h37v-9h20v9h42v2h-47v1h-3v-2h-5v2h-3v-1H894ZM913,1344h14v29h-14V1344Z"/>
+    </g>
+    <g id="LowerPlatforms_Ground" inkscape:label="Ground">
+      <path class="st2" d="M958,920h80v6h-86v-8h-26v8h-112v-6h106v-8h38V920ZM666,920v9l-4,1h130v-10h19v10h37v1h-41v2h-3v-2h-5v2h-3v-2h-74v53l1,1v3h-61l4,1v9h-19v-9l5-1v-3h2v2h5v-2h3v1h43v-54h-43v1h-3v-2h-5v2h-3v-3l-4-1v-9H666ZM574,926v-6h61v-8h39v8h114v6h-121v-8h-25v8H574ZM565,1034v72h74v-9h15v-90h-19v-9h-35v36H565ZM661,1097h16v9h83v-3h3v3h19v-9h16v-41h-14v-12h14v-37h-16v-9h-109v9h-12V1097ZM945,988l5,1v9h-20v-9l5-1h-128l4,1v9h-19v-9l4-1h-46v-1h46v-2h3v2h5v-2h3v2h128v-2h2v2h6v-2h2v2h63v-53l-2-1v-4h33v2h-15v55h27v2H945ZM706,1119l-4-1v-3h20v60h-20v-3l4-1V1119ZM667,1178h10v-3h7v3h104v8h26v-83h-26v9h-38v3h-7v-3h-72v-9h-26v9h-49v66h45v8h26V1178ZM948,1175v9h-18v-9h-14l2-55-2-1v-4h14v-9h20v9h-5v4h-3v-4h-5v4h-3v51l3,1v4h6v-4h2v4H948ZM1060,1141l-1-29h-58v3h-7v-3h-42v-9h-26v9h-80v3h-7v-3h-17v66h45v-3h7v3h52v8h26v-8h108V1141ZM1087,1114v-20h-37v-87h37v-61h15v-7h20v42h-21v13h36v20h-36v72h35v20h-35v8H1087ZM1079,998h-121v9h-38v-9h-100v9h-16v37h2v12h-2v41h16v9h100v-9h38v9h120v6h-11v66h11v6h-32v22h-30v-22h-58v8h-38v-8h-100v8h-38v-8h-109v8h-38v-8h-110v-6h63v-63h-30v-117h-3v-6h86v9h26v-9h121v9h26v-9h112v9h26v-9h127V998ZM894,932l-1-2h37v-9h20v9h42v2h-47v1h-3v-2h-5v2h-3v-1H894ZM913,1344h14v29h-14V1344Z"/>
+    </g>
+    <g id="LowerPlatforms_Walls">
+      <path id="LowerPlatforms_Walls_1" class="st3" d="M789,1171h20v12h-20V1171Z"/>
+      <path id="LowerPlatforms_Walls_7" class="st3" d="M647,920h19v13h-19V920Z"/>
+      <path id="LowerPlatforms_Walls_9" class="st3" d="M603,923h3v4h-3V923Z"/>
+      <path id="LowerPlatforms_Walls_12" class="st3" d="M930,921h20v12h-20V921Z"/>
+      <path id="LowerPlatforms_Walls_13" class="st3" d="M791,985h20v13h-20V985Z"/>
+      <path id="LowerPlatforms_Walls_14" class="st3" d="M792,920h19v13h-19V920Z"/>
+      <path id="LowerPlatforms_Walls_15" class="st3" d="M789,1106h20v13h-20V1106Z"/>
+      <path id="LowerPlatforms_Walls_16" class="st3" d="M647,1171h19v13h-19V1171Z"/>
+      <path id="LowerPlatforms_Walls_17" class="st3" d="M893,929h3v3h-3V929Z"/>
+      <path id="LowerPlatforms_Walls_18" class="st3" d="M582,1109h4v3h-4V1109Z"/>
+      <path id="LowerPlatforms_Walls_19" class="st3" d="M749,923h4v4h-4V923Z"/>
+      <path id="LowerPlatforms_Walls_20" class="st3" d="M647,985h19v13h-19V985Z"/>
+      <path id="LowerPlatforms_Walls_21" class="st3" d="M846,929h2v3h-2V929Z"/>
+      <path id="LowerPlatforms_Walls_23" class="st3" d="M702,1109h3v3h-3V1109Z"/>
+      <path id="LowerPlatforms_Walls_24" class="st3" d="M702,923h3v4h-3V923Z"/>
+      <path id="LowerPlatforms_Walls_26" class="st3" d="M930,985h20v13h-20V985Z"/>
+      <path id="LowerPlatforms_Walls_29" class="st3" d="M1083,997h3v30h-3V997Z"/>
+      <path id="LowerPlatforms_Walls_31" class="st3" d="M930,1171h19v13h-19V1171Z"/>
+      <path id="LowerPlatforms_Walls_32" class="st3" d="M930,1106h20v13h-20V1106Z"/>
+      <path id="LowerPlatforms_Walls_36" class="st3" d="M990,929h2v3h-2V929Z"/>
+      <path id="LowerPlatforms_Walls_37" class="st3" d="M845,1109h4v6h-4V1109Z"/>
+      <path id="LowerPlatforms_Walls_38" class="st3" d="M749,1177h4v4h-4V1177Z"/>
+      <path id="LowerPlatforms_Walls_43" class="st3" d="M702,1177h3v4h-3V1177Z"/>
+      <path id="LowerPlatforms_Walls_44" class="st3" d="M1048,1177h3v4h-3V1177Z"/>
+      <path id="LowerPlatforms_Walls_51" class="st3" d="M893,986h3v3h-3V986Z"/>
+      <path id="LowerPlatforms_Walls_52" class="st3" d="M603,992h3v3h-3V992Z"/>
+      <path id="LowerPlatforms_Walls_53" class="st3" d="M846,986h2v3h-2V986Z"/>
+      <path id="LowerPlatforms_Walls_54" class="st3" d="M845,923h4v4h-4V923Z"/>
+      <path id="LowerPlatforms_Walls_55" class="st3" d="M582,1177h4v4h-4V1177Z"/>
+      <path id="LowerPlatforms_Walls_56" class="st3" d="M845,1177h4v4h-4V1177Z"/>
+      <path id="LowerPlatforms_Walls_60" class="st3" d="M702,992h3v3h-3V992Z"/>
+      <path id="LowerPlatforms_Walls_61" class="st3" d="M1048,992h3v3h-3V992Z"/>
+      <path id="LowerPlatforms_Walls_62" class="st3" d="M845,992h4v3h-4V992Z"/>
+      <path id="LowerPlatforms_Walls_64" class="st3" d="M1084,1039h5v4h-5V1039Z"/>
+      <path id="LowerPlatforms_Walls_65" class="st3" d="M893,1109h3v3h-3V1109Z"/>
+      <path id="LowerPlatforms_Walls_66" class="st3" d="M1037,929h2v3h-2V929Z"/>
+      <path id="LowerPlatforms_Walls_67" class="st3" d="M749,992h4v3h-4V992Z"/>
+      <path id="LowerPlatforms_Walls_68" class="st3" d="M990,986h2v3h-2V986Z"/>
+      <path id="LowerPlatforms_Walls_72" class="st3" d="M603,929h3v3h-3V929Z"/>
+      <path id="LowerPlatforms_Walls_73" class="st3" d="M702,1115h3v3h-3V1115Z"/>
+      <path id="LowerPlatforms_Walls_74" class="st3" d="M893,1177h3v4h-3V1177Z"/>
+      <path id="LowerPlatforms_Walls_75" class="st3" d="M702,929h3v3h-3V929Z"/>
+      <path id="LowerPlatforms_Walls_76" class="st3" d="M893,923h3v4h-3V923Z"/>
+      <path id="LowerPlatforms_Walls_77" class="st3" d="M750,1115h2v3h-2V1115Z"/>
+      <path id="LowerPlatforms_Walls_78" class="st3" d="M989,1109h4v3h-4V1109Z"/>
+      <path id="LowerPlatforms_Walls_79" class="st3" d="M749,1109h4v6h-4V1109Z"/>
+      <path id="LowerPlatforms_Walls_80" class="st3" d="M750,929h2v3h-2V929Z"/>
+      <path id="LowerPlatforms_Walls_82" class="st3" d="M989,923h4v4h-4V923Z"/>
+      <path id="LowerPlatforms_Walls_84" class="st3" d="M846,1115h2v3h-2V1115Z"/>
+      <path id="LowerPlatforms_Walls_85" class="st3" d="M989,1177h4v4h-4V1177Z"/>
+      <path id="LowerPlatforms_Walls_87" class="st3" d="M603,986h3v3h-3V986Z"/>
+      <path id="LowerPlatforms_Walls_88" class="st3" d="M893,992h3v3h-3V992Z"/>
+      <path id="LowerPlatforms_Walls_89" class="st3" d="M702,1172h3v3h-3V1172Z"/>
+      <path id="LowerPlatforms_Walls_91" class="st3" d="M702,986h3v3h-3V986Z"/>
+      <path id="LowerPlatforms_Walls_92" class="st3" d="M1036,1109h4v3h-4V1109Z"/>
+      <path id="LowerPlatforms_Walls_94" class="st3" d="M750,986h2v3h-2V986Z"/>
+      <path id="LowerPlatforms_Walls_95" class="st3" d="M989,992h4v3h-4V992Z"/>
+      <path id="LowerPlatforms_Walls_96" class="st3" d="M1048,986h3v3h-3V986Z"/>
+      <path id="LowerPlatforms_Walls_98" class="st3" d="M1036,923h3v4h-3V923Z"/>
+      <path id="LowerPlatforms_Walls_100" class="st3" d="M716,1119h1v26h-1V1119Z"/>
+      <path id="LowerPlatforms_Walls_101" class="st3" d="M717,1140h1v5h-1V1140Z"/>
+      <path id="LowerPlatforms_Walls_102" class="st3" d="M921,1142h9v6h-9V1142Z"/>
+      <path id="LowerPlatforms_Walls_103" class="st3" d="M928,1148h1v22h-1V1148Z"/>
+      <path id="LowerPlatforms_Walls_104" class="st3" d="M928,1132h1v10h-1V1132Z"/>
+      <path id="LowerPlatforms_Walls_122" class="st3" d="M710,1119h2v30h-2V1119Z"/>
+      <path id="LowerPlatforms_Walls_123" class="st3" d="M712,1140h3v6h-3V1140Z"/>
+      <path id="LowerPlatforms_Walls_124" class="st3" d="M710,1150h2v7h-2V1150Z"/>
+      <path id="LowerPlatforms_Walls_125" class="st3" d="M709,1140h1v6h-1V1140Z"/>
+      <path id="LowerPlatforms_Walls_133" class="st3" d="M711,930h6v1h-6V930Z"/>
+      <path id="LowerPlatforms_Walls_140" class="st3" d="M1101,938.5h2v29.5h-2V938.5Z"/>
+      <path id="LowerPlatforms_Walls_142" class="st3" d="M1011,957h8v6h-8V957Z"/>
+      <path id="LowerPlatforms_Walls_143" class="st3" d="M1017,963h1v22h-1V963Z"/>
+      <path id="LowerPlatforms_Walls_144" class="st3" d="M1011,966h2v19h-2V966Z"/>
+      <path id="LowerPlatforms_Walls_145" class="st3" d="M1017,947h1v10h-1V947Z"/>
+      <path id="LowerPlatforms_Walls_146" class="st3" d="M1012,947h1v10h-1V947Z"/>
+      <path id="LowerPlatforms_Walls_147" class="st3" d="M1011,943h1v8h-1V943Z"/>
+      <path id="LowerPlatforms_Walls_160" class="st3" d="M709,1116h8v1h-8V1116Z"/>
+      <path id="LowerPlatforms_Walls_163" class="st3" d="M1005,930h4v1h-4V930Z"/>
+      <path id="LowerPlatforms_Walls_176" class="st3" d="M921,1124h5v2h-5V1124Z"/>
+      <path id="LowerPlatforms_Walls_177" class="st3" d="M893,1172h3v3h-3V1172Z"/>
+      <path id="LowerPlatforms_Walls_178" class="st3" d="M710,944h8v6h-8V944Z"/>
+      <path id="LowerPlatforms_Walls_179" class="st3" d="M710,956h2v15h-2V956Z"/>
+      <path id="LowerPlatforms_Walls_180" class="st3" d="M716,933h1v11h-1V933Z"/>
+      <path id="LowerPlatforms_Walls_181" class="st3" d="M710,933h2v11h-2V933Z"/>
+      <path id="LowerPlatforms_Walls_182" class="st3" d="M710,950h2v5h-2V950Z"/>
+      <path id="LowerPlatforms_Walls_183" class="st3" d="M710,971h1v4h-1V971Z"/>
+      <path id="LowerPlatforms_Walls_184" class="st3" d="M1101,974.67h2v40.33h-2V974.67Z"/>
+      <path id="LowerPlatforms_Walls_186" class="st3" d="M917,1120h1v4h-1V1120Z"/>
+      <path id="LowerPlatforms_Walls_187" class="st3" d="M711,987h6v1h-6V987Z"/>
+      <path id="LowerPlatforms_Walls_192" class="st3" d="M920,1172h9v2h-9V1172Z"/>
+      <path id="LowerPlatforms_Walls_196" class="st3" d="M893,1115h3v3h-3V1115Z"/>
+      <path id="LowerPlatforms_Walls_197" class="st3" d="M1048,1172h3v3h-3V1172Z"/>
+      <path id="LowerPlatforms_Walls_202" class="st3" d="M716,964h1v7h-1V964Z"/>
+      <path id="LowerPlatforms_Walls_206" class="st3" d="M721,1165h1v6h-1V1165Z"/>
+      <path id="LowerPlatforms_Walls_216" class="st3" d="M846,1172h2v3h-2V1172Z"/>
+      <path id="LowerPlatforms_Walls_220" class="st3" d="M1012,987h6v1h-6V987Z"/>
+      <path id="LowerPlatforms_Walls_234" class="st3" d="M922,1116h7v1h-7V1116Z"/>
+      <path id="LowerPlatforms_Walls_236" class="st3" d="M990,1172h2v3h-2V1172Z"/>
+      <path id="LowerPlatforms_Walls_238" class="st3" d="M1012,930h6v1h-6V930Z"/>
+      <path id="LowerPlatforms_Walls_244" class="st3" d="M1037,1115h2v3h-2V1115Z"/>
+      <path id="LowerPlatforms_Walls_250" class="st3" d="M716,1149h1v8h-1V1149Z"/>
+      <path id="LowerPlatforms_Walls_258" class="st3" d="M714,1164h4v1h-4V1164Z"/>
+      <path id="LowerPlatforms_Walls_263" class="st3" d="M990,1115h2v3h-2V1115Z"/>
+      <path id="LowerPlatforms_Walls_268" class="st3" d="M583,1115h2v3h-2V1115Z"/>
+      <path id="LowerPlatforms_Walls_272" class="st3" d="M721,979h1v5h-1V979Z"/>
+      <path id="LowerPlatforms_Walls_273" class="st3" d="M710,1173h7v1h-7V1173Z"/>
+      <path id="LowerPlatforms_Walls_276" class="st3" d="M1005,987h4v1h-4V987Z"/>
+      <path id="LowerPlatforms_Walls_287" class="st3" d="M720,930h4v1h-4V930Z"/>
+      <path id="LowerPlatforms_Walls_290" class="st3" d="M714,978h4v1h-4V978Z"/>
+      <path id="LowerPlatforms_Walls_293" class="st3" d="M583,1172h2v3h-2V1172Z"/>
+      <path id="LowerPlatforms_Walls_295" class="st3" d="M1007,938h6v1h-6V938Z"/>
+      <path id="LowerPlatforms_Walls_296" class="st3" d="M1007,934h1v4h-1V934Z"/>
+      <path id="LowerPlatforms_Walls_297" class="st3" d="M1011,939h4v1h-4V939Z"/>
+      <path id="LowerPlatforms_Walls_299" class="st3" d="M720,987h4v1h-4V987Z"/>
+      <path id="LowerPlatforms_Walls_302" class="st3" d="M750,1172h2v3h-2V1172Z"/>
+      <path id="LowerPlatforms_Walls_291" class="st3" d="M1083,1033.22h3v15h-3V1033.22Z"/>
+      <path id="LowerPlatforms_Walls_292" class="st3" d="M1083,1056.28h3v40.72h-3V1056.28Z"/>
+      <path id="LowerPlatforms_Walls_294" class="st3" d="M1101,1077.5h3v16.06h-3V1077.5Z"/>
+      <path id="LowerPlatforms_Walls_298" class="st3" d="M1101,1100.22h3v9.29h-3V1100.22Z"/>
+      <path id="LowerPlatforms_Walls_641" class="st3" d="M1084,1060.44h5v4h-5V1060.44Z"/>
+    </g>
+    <g id="LowerPlatforms_Stairs" inkscape:label="Stairs">
+      <path id="LowerPlatforms_Stairs_2" class="st4" d="M558,998h42v117h-42V998Z"/>
+      <path id="LowerPlatforms_Stairs_5" class="st4" d="M1016,1184h30v22h-30V1184Z"/>
+      <path id="LowerPlatforms_Stairs_7" class="st4" d="M1114,1008h9v6h-9V1008Z"/>
+      <path id="LowerPlatforms_Stairs_8" class="st4" d="M913,1344h14v29h-14V1344Z"/>
+      <path id="LowerPlatforms_Stairs_9" class="st4" d="M1115,1087h9v6h-9V1087Z"/>
+      <path id="LowerPlatforms_Stairs_12" class="st4" d="M1114,1101h9v5h-9V1101Z"/>
+      <path id="LowerPlatforms_Stairs_13" class="st4" d="M1115,994h9v6h-9V994Z"/>
+    </g>
+  </g>
+  <g id="IntermediatePlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="Intermediate Platforms">
+    <g id="IntermediatePlatforms_Exterior">
+      <path class="st6" d="M1101,995h35v19h-35V995ZM913,1365v-21h15v-5h-18v34h-2v2h5V1365ZM606,1041h-22l-27-1h-5v-46h5l27-1h22V1041ZM908,775h9l-1-2h5l-1,2h8v34h-20V775ZM565,1005h28v22h-28V1005ZM895,1325h15v-31h16v32h15v12h2v37h-2v13h-15v67l-3,1h-13v-68h-15v-16h-15v-32h15V1325ZM1101,1086h35v21h-35V1086Z"/>
+    </g>
+    <g id="IntermediatePlatforms_Ground" inkscape:label="Ground">
+      <path class="st2" d="M1101,995h35v19h-35V995ZM913,1365v-21h15v-5h-18v34h-2v2h5V1365ZM606,1041h-22l-27-1h-5v-46h5l27-1h22V1041ZM908,775h9l-1-2h5l-1,2h8v34h-20V775ZM565,1005h28v22h-28V1005ZM895,1325h15v-31h16v32h15v12h2v37h-2v13h-15v67l-3,1h-13v-68h-15v-16h-15v-32h15V1325ZM1101,1086h35v21h-35V1086Z"/>
+    </g>
+    <g id="IntermediatePlatforms_Walls">
+      <path id="IntermediatePlatforms_Walls_2" class="st3" d="M927,1339h2v37h-2V1339Z"/>
+      <path id="IntermediatePlatforms_Walls_7" class="st3" d="M923,1373h5v3h-5V1373Z"/>
+    </g>
+    <g id="IntermediatePlatforms_Stairs" inkscape:label="Stairs">
+      <path id="IntermediatePlatforms_Stairs_1" class="st4" d="M909,787h6v9h-6V787Z"/>
+      <path id="IntermediatePlatforms_Stairs_2" class="st4" d="M558,998h42v37h-42V998Z"/>
+      <path id="IntermediatePlatforms_Stairs_3" class="st4" d="M1114,1101h9v5h-9V1101Z"/>
+      <path id="IntermediatePlatforms_Stairs_4" class="st4" d="M1114,1008h9v6h-9V1008Z"/>
+      <path id="IntermediatePlatforms_Stairs_5" class="st4" d="M913,1344h14v29h-14V1344Z"/>
+      <path id="IntermediatePlatforms_Stairs_6" class="st4" d="M922,787h6v9h-6V787Z"/>
+      <path id="IntermediatePlatforms_Stairs_7" class="st4" d="M1115,1087h9v6h-9V1087Z"/>
+      <path id="IntermediatePlatforms_Stairs_8" class="st4" d="M1115,994h9v6h-9V994Z"/>
+    </g>
+  </g>
+  <g id="UpperPlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="Upper Platforms">
+    <g id="UpperPlatforms_Exterior">
+      <path class="st6" d="M725.38,736l-.05,8h-19.33v-7h-2v38h-11v33h13l2,3h4l2-3h13v10h10v-2h8v3h5v-7h-3v-4h4v3h2v-18h-4v-37h-22v-20.04L725.38,736ZM727,730.54v-10.54h127v36h21v-35h27v42.42l-11.94-.04v-7.38h-2.06l.06,15.18h2v-5.16l12.94.15v39.83h-9v5h21v-2l-7-.03v-34.97h20v35h-6v2h21v3h3v-2h3v-2h-4v-16l-2-3v-18h5v-4h-18v-30h36v30h7v-3h15v3h26v9h11v3l7,4v26h-8v67h-59v3h47v22l23,.11v13.89h-10v-3h-61v27h2v3h2v-26h20v4.17h2v-4.17h32v56h-8v32h-5v2h-42v-33h2v-23h-1v-3h-2v3h-1v59h-12v-13h-23v6h2v-2h10l5,7v11l1,8v57h-3v4h130.5l.5,1h2v-151h3v-3h11v3h2v57h6v6h2v-7h35v19h-35v-8h-2v5h-6v77h7l1-2h34v20h-34l-1-1h-7v26h-2v3h-11v-3h-3v-28h-2l-.46,1h-145.54v6h-2v3l-2,2h-2v14h-43v-13h-2l-1-2v-4h-4v8h-3v3h-10v-3h-2v-50h-4v26h-1v17h-36v-17h20v-56h-24v-17h24v-34h-4v-17h4v-24h-2v-8h2v-54h5v-2h-5l-3-1h-30v39h14v52h13v14h-55v-6l-.04-1h-16.96v-7h18v-4h-3v-21h3v-3h-3v-27h-21v3h13v6h2v29h-41v-32l4.29-2.32,2.7-.68h6.01v-3h-4.85l-8.65.71-4.5-.71h-7v6.82l-37.5.18-.5-40h18v2h4v-2h20v2h2v-5h-30v-17h58v-31h-23v9h-89v-35h3l-2-28h2v-4h4l1-2h13v-52h45v8h2v-7.96l19.29.1.04,9.44L727,730.54ZM876,784.22v-9.22h-24l-.04,3.04,21.26-.04v6.22H876ZM873.25,789.76l.03,12.41-14.7-.06v-5.72l-21.52.05-.12-18.51,7.56.07-.06-3h-10.44v16h-14v2h-58v15h4v4h-2v33h2v2h16v-2h6.33v-2.5l-21.33.04v-32.54h49v32.5h-20.34v2.5h5.34v2h16v-2h2v-33h-2v-4h3v2h10v1h2v-3h4v4h-2v20h4v-21h46v-5h-8v-16.24H873.25ZM1115,1092h8v9h-8V1092ZM606,1035h-48v-37h48V1035ZM936,851.83v12.17h10v-10l1-25h-11V851.83ZM928,1374h-15v-30h15V1374ZM867,834v-4l-2-1h-5l-2,4v9h-2v21h10v-25L867,834ZM848,1048v2h7v7h4v-37h17v-4h-26v2h5v30H848ZM931,917h18v-37h-18V917ZM865,916h-4l-3-2h-3v17h13l1-3.36-.22-8.64h16.22v-2l-7-1H865ZM869,886h31l4-.04,9,.04v-4h-15v-2h-27l-3,2h-13v2h13L869,886ZM948,954v-25h-18v28h16v2h2V954ZM839,859l-1-2v-14h-4v20h3l2-1V859Z"/>
+    </g>
+    <g id="UpperPlatforms_Ground" inkscape:label="Ground">
+      <path class="st2" d="M725.38,736l-.05,8h-19.33v-7h-2v38h-11v33h13l2,3h4l2-3h13v10h10v-2h8v3h5v-7h-3v-4h4v3h2v-18h-4v-37h-22v-20.04L725.38,736ZM727,730.54v-10.54h127v36h21v-35h27v42.42l-11.94-.04v-7.38h-2.06l.06,15.18h2v-5.16l12.94.15v39.83h-9v5h21v-2l-7-.03v-34.97h20v35h-6v2h21v3h3v-2h3v-2h-4v-16l-2-3v-18h5v-4h-18v-30h36v30h7v-3h15v3h26v9h11v3l7,4v26h-8v67h-59v3h47v22l23,.11v13.89h-10v-3h-61v27h2v3h2v-26h20v4.17h2v-4.17h32v56h-8v32h-5v2h-42v-33h2v-23h-1v-3h-2v3h-1v59h-12v-13h-23v6h2v-2h10l5,7v11l1,8v57h-3v4h130.5l.5,1h2v-151h3v-3h11v3h2v57h6v6h2v-7h35v19h-35v-8h-2v5h-6v77h7l1-2h34v20h-34l-1-1h-7v26h-2v3h-11v-3h-3v-28h-2l-.46,1h-145.54v6h-2v3l-2,2h-2v14h-43v-13h-2l-1-2v-4h-4v8h-3v3h-10v-3h-2v-50h-4v26h-1v17h-36v-17h20v-56h-24v-17h24v-34h-4v-17h4v-24h-2v-8h2v-54h5v-2h-5l-3-1h-30v39h14v52h13v14h-55v-6l-.04-1h-16.96v-7h18v-4h-3v-21h3v-3h-3v-27h-21v3h13v6h2v29h-41v-32l4.29-2.32,2.7-.68h6.01v-3h-4.85l-8.65.71-4.5-.71h-7v6.82l-37.5.18-.5-40h18v2h4v-2h20v2h2v-5h-30v-17h58v-31h-23v9h-89v-35h3l-2-28h2v-4h4l1-2h13v-52h45v8h2v-7.96l19.29.1.04,9.44L727,730.54ZM876,784.22v-9.22h-24l-.04,3.04,21.26-.04v6.22H876ZM873.25,789.76l.03,12.41-14.7-.06v-5.72l-21.52.05-.12-18.51,7.56.07-.06-3h-10.44v16h-14v2h-58v15h4v4h-2v33h2v2h16v-2h6.33v-2.5l-21.33.04v-32.54h49v32.5h-20.34v2.5h5.34v2h16v-2h2v-33h-2v-4h3v2h10v1h2v-3h4v4h-2v20h4v-21h46v-5h-8v-16.24H873.25ZM1115,1092h8v9h-8V1092ZM606,1035h-48v-37h48V1035ZM936,851.83v12.17h10v-10l1-25h-11V851.83ZM928,1374h-15v-30h15V1374ZM867,834v-4l-2-1h-5l-2,4v9h-2v21h10v-25L867,834ZM848,1048v2h7v7h4v-37h17v-4h-26v2h5v30H848ZM931,917h18v-37h-18V917ZM865,916h-4l-3-2h-3v17h13l1-3.36-.22-8.64h16.22v-2l-7-1H865ZM869,886h31l4-.04,9,.04v-4h-15v-2h-27l-3,2h-13v2h13L869,886ZM948,954v-25h-18v28h16v2h2V954ZM839,859l-1-2v-14h-4v20h3l2-1V859Z"/>
+    </g>
+    <g id="UpperPlatforms_Walls">
+      <path id="UpperPlatforms_Walls_1" class="st3" d="M720,863h3v3h-3V863Z"/>
+      <path id="UpperPlatforms_Walls_3" class="st3" d="M747,808h4v4h-4V808Z"/>
+      <path id="UpperPlatforms_Walls_4" class="st3" d="M762,845h4v4h-4V845Z"/>
+      <path id="UpperPlatforms_Walls_5" class="st3" d="M834,860h5v5h-5V860Z"/>
+      <path id="UpperPlatforms_Walls_6" class="st3" d="M817,789h4v4h-4V789Z"/>
+      <path id="UpperPlatforms_Walls_7" class="st3" d="M834,880h6v10h-6V880Z"/>
+      <path id="UpperPlatforms_Walls_8" class="st3" d="M798,845h4v4h-4V845Z"/>
+      <path id="UpperPlatforms_Walls_9" class="st3" d="M746,886h4v3h-4V886Z"/>
+      <path id="UpperPlatforms_Walls_11" class="st3" d="M832,808h4v4h-4V808Z"/>
+      <path id="UpperPlatforms_Walls_14" class="st3" d="M817,774h4v5h-4V774Z"/>
+      <path id="UpperPlatforms_Walls_17" class="st3" d="M781,845h4v4h-4V845Z"/>
+      <path id="UpperPlatforms_Walls_21" class="st3" d="M774.5,880.5h1.5v15.33h-1.5V880.5Z"/>
+      <path id="UpperPlatforms_Walls_22" class="st3" d="M817,845h4v4h-4V845Z"/>
+      <path id="UpperPlatforms_Walls_23" class="st3" d="M721,906h2v11h-2V906Z"/>
+      <path id="UpperPlatforms_Walls_26" class="st3" d="M800,860h5v4h-5V860Z"/>
+      <path id="UpperPlatforms_Walls_29" class="st3" d="M778,860h5v4h-5V860Z"/>
+      <path id="UpperPlatforms_Walls_30" class="st3" d="M762,789h4v4h-4V789Z"/>
+      <path id="UpperPlatforms_Walls_32" class="st3" d="M746,863h4v3h-4V863Z"/>
+      <path id="UpperPlatforms_Walls_33" class="st3" d="M855,880h60v4h-60V880Z"/>
+      <path id="UpperPlatforms_Walls_34" class="st3" d="M762,808h4v4h-4V808Z"/>
+      <path id="UpperPlatforms_Walls_36" class="st3" d="M721,881h2v8h-2V881Z"/>
+      <path id="UpperPlatforms_Walls_38" class="st3" d="M944,828h5v4h-5V828Z"/>
+      <path id="UpperPlatforms_Walls_39" class="st3" d="M762,774h4v5h-4V774Z"/>
+      <path id="UpperPlatforms_Walls_40" class="st3" d="M817,808h4v4h-4V808Z"/>
+      <path id="UpperPlatforms_Walls_41" class="st3" d="M853,860h5v5h-5V860Z"/>
+      <path id="UpperPlatforms_Walls_42" class="st3" d="M837,911h3v5h-3V911Z"/>
+      <path id="UpperPlatforms_Walls_48" class="st3" d="M876,950h4v2h-4V950Z"/>
+      <path id="UpperPlatforms_Walls_51" class="st3" d="M906,942h2v10h-2V942Z"/>
+      <path id="UpperPlatforms_Walls_53" class="st3" d="M904,950h2v2h-2V950Z"/>
+      <path id="UpperPlatforms_Walls_54" class="st3" d="M930,973h23v2h-23V973Z"/>
+      <path id="UpperPlatforms_Walls_56" class="st3" d="M922,973h8v2h-8V973Z"/>
+      <path id="UpperPlatforms_Walls_57" class="st3" d="M946,968h2v6h-2V968Z"/>
+      <path id="UpperPlatforms_Walls_59" class="st3" d="M946,958h2v5h-2V958Z"/>
+      <path id="UpperPlatforms_Walls_65" class="st3" d="M868,920h2v37h-2V920Z"/>
+      <path id="UpperPlatforms_Walls_75" class="st3" d="M894,959h2v4h-2V959Z"/>
+      <path id="UpperPlatforms_Walls_76" class="st3" d="M875,959h2v4h-2V959Z"/>
+      <path id="UpperPlatforms_Walls_81" class="st3" d="M855,932h1v6h-1V932Z"/>
+      <path id="UpperPlatforms_Walls_97" class="st3" d="M826,718.97h2v10.03h-2V718.97Z"/>
+      <path id="UpperPlatforms_Walls_104" class="st3" d="M963,914h2v5h-2V914Z"/>
+      <path id="UpperPlatforms_Walls_108" class="st3" d="M964,903.78h2v10.22h-2V903.78Z"/>
+      <path id="UpperPlatforms_Walls_111" class="st3" d="M695,741h10v1h-10V741Z"/>
+      <path id="UpperPlatforms_Walls_121" class="st3" d="M967,975h1v33h-1V975Z"/>
+      <path id="UpperPlatforms_Walls_123" class="st3" d="M967,974h11.5v2h-11.5V974Z"/>
+      <path id="UpperPlatforms_Walls_125" class="st3" d="M968,981h7v1h-7V981Z"/>
+      <path id="UpperPlatforms_Walls_126" class="st3" d="M968,988h7v1h-7V988Z"/>
+      <path id="UpperPlatforms_Walls_127" class="st3" d="M968,994h7v1h-7V994Z"/>
+      <path id="UpperPlatforms_Walls_128" class="st3" d="M968,1000h7v1h-7V1000Z"/>
+      <path id="UpperPlatforms_Walls_130" class="st3" d="M774,906.34h2v11.66h-2V906.34Z"/>
+      <path id="UpperPlatforms_Walls_134" class="st3" d="M783,970h23v1h-23V970Z"/>
+      <path id="UpperPlatforms_Walls_135" class="st3" d="M797,968h3v2h-3V968Z"/>
+      <path id="UpperPlatforms_Walls_141" class="st3" d="M937.97,1029h3.03v18h-3.03V1029Z"/>
+      <path id="UpperPlatforms_Walls_142" class="st3" d="M988,927h2v47h-2V927Z"/>
+      <path id="UpperPlatforms_Walls_147" class="st3" d="M875,973h40v2h-40V973Z"/>
+      <path id="UpperPlatforms_Walls_148" class="st3" d="M875.11,974.81h2v8.69h-2V974.81Z"/>
+      <path id="UpperPlatforms_Walls_149" class="st3" d="M856,974h19.11v2h-19.11V974Z"/>
+      <path id="UpperPlatforms_Walls_150" class="st3" d="M875,969h2v4h-2V969Z"/>
+      <path id="UpperPlatforms_Walls_151" class="st3" d="M894,969h2v4h-2V969Z"/>
+      <path id="UpperPlatforms_Walls_164" class="st3" d="M962,767h4v2h-4V767Z"/>
+      <path id="UpperPlatforms_Walls_169" class="st3" d="M689,807h2v26.28h-2V807Z"/>
+      <path id="UpperPlatforms_Walls_174" class="st3" d="M678,814h2v4h-2V814Z"/>
+      <path id="UpperPlatforms_Walls_186" class="st3" d="M903.56,812.09l.99-.13.89,6.95-.99.13L903.56,812.09Z"/>
+      <path id="UpperPlatforms_Walls_191" class="st3" d="M1100,1099h2v8h-2V1099Z"/>
+      <path id="UpperPlatforms_Walls_194" class="st3" d="M984,974h18v2h-18V974Z"/>
+      <path id="UpperPlatforms_Walls_199" class="st3" d="M756,735h2v20h-2V735Z"/>
+      <path id="UpperPlatforms_Walls_200" class="st3" d="M727,755h107.67v2h-107.67V755Z"/>
+      <path id="UpperPlatforms_Walls_203" class="st3" d="M875,991.5h2v33.5h-2V991.5Z"/>
+      <path id="UpperPlatforms_Walls_212" class="st3" d="M854,1012h2v4h-2V1012Z"/>
+      <path id="UpperPlatforms_Walls_213" class="st3" d="M952,990h1v8h-1V990Z"/>
+      <path id="UpperPlatforms_Walls_217" class="st3" d="M901.33,997h28.67v3h-28.67V997Z"/>
+      <path id="UpperPlatforms_Walls_218" class="st3" d="M953,990h4v1h-4V990Z"/>
+      <path id="UpperPlatforms_Walls_225" class="st3" d="M964,812h2v15h-2V812Z"/>
+      <path id="UpperPlatforms_Walls_229" class="st3" d="M790,875h2v6h-2V875Z"/>
+      <path id="UpperPlatforms_Walls_230" class="st3" d="M774,881h19.9v2h-19.9V881Z"/>
+      <path id="UpperPlatforms_Walls_239" class="st3" d="M837.11,1048h4.89v2h-4.89V1048Z"/>
+      <path id="UpperPlatforms_Walls_240" class="st3" d="M833.33,1092h8.67v2h-8.67V1092Z"/>
+      <path id="UpperPlatforms_Walls_247" class="st3" d="M645.33,771.99h26.67v1h-26.67V771.99Z"/>
+      <path id="UpperPlatforms_Walls_248" class="st3" d="M690,774h16v1h-16V774Z"/>
+      <path id="UpperPlatforms_Walls_250" class="st3" d="M988,982h1v19h-1V982Z"/>
+      <path id="UpperPlatforms_Walls_251" class="st3" d="M994,982h1v19h-1V982Z"/>
+      <path id="UpperPlatforms_Walls_252" class="st3" d="M989,982h5v1h-5V982Z"/>
+      <path id="UpperPlatforms_Walls_253" class="st3" d="M989,1000h5v1h-5V1000Z"/>
+      <path id="UpperPlatforms_Walls_254" class="st3" d="M866,1081.11h1v16.22h-1V1081.11Z"/>
+      <path id="UpperPlatforms_Walls_258" class="st3" d="M756,718.31h2v10.69h-2V718.31Z"/>
+      <path id="UpperPlatforms_Walls_272" class="st3" d="M949,915h4v2h-4V915Z"/>
+      <path id="UpperPlatforms_Walls_279" class="st3" d="M964,863h2v15h-2V863Z"/>
+      <path id="UpperPlatforms_Walls_281" class="st3" d="M964,878h2v16h-2V878Z"/>
+      <path id="UpperPlatforms_Walls_282" class="st3" d="M854,974h2v33h-2V974Z"/>
+      <path id="UpperPlatforms_Walls_284" class="st3" d="M672,774h13.03l-.03,1-3,3h-8L672,774Z"/>
+      <path id="UpperPlatforms_Walls_289" class="st3" d="M1095,1131h-1"/>
+      <path id="UpperPlatforms_Walls_295" class="st3" d="M816,944h2v3h-2V944Z"/>
+      <path id="UpperPlatforms_Walls_296" class="st3" d="M816,968h2v3h-2V968Z"/>
+      <path id="UpperPlatforms_Walls_308" class="st3" d="M931,915.68h2v4.21h-2V915.68Z"/>
+      <path id="UpperPlatforms_Walls_310" class="st3" d="M674,790h19v2h-19V790Z"/>
+      <path id="UpperPlatforms_Walls_328" class="st3" d="M838,946h1v25h-1V946Z"/>
+      <path id="UpperPlatforms_Walls_329" class="st3" d="M834,970h4v1h-4V970Z"/>
+      <path id="UpperPlatforms_Walls_336" class="st3" d="M836.5,1016h5.5v2h-5.5V1016Z"/>
+      <path id="UpperPlatforms_Walls_350" class="st3" d="M754,917h2v2h-2V917Z"/>
+      <path id="UpperPlatforms_Walls_351" class="st3" d="M930,1020h2v85.11h-2V1020Z"/>
+      <path id="UpperPlatforms_Walls_375" class="st3" d="M826,737h2v18h-2V737Z"/>
+      <path id="UpperPlatforms_Walls_382" class="st3" d="M638,806h55v2h-55V806Z"/>
+      <path id="UpperPlatforms_Walls_384" class="st3" d="M689,838.94h2v3.06h-2V838.94Z"/>
+      <path id="UpperPlatforms_Walls_400" class="st3" d="M781,987h13v1h-13V987Z"/>
+      <path id="UpperPlatforms_Walls_401" class="st3" d="M789,980h1v7h-1V980Z"/>
+      <path id="UpperPlatforms_Walls_410" class="st3" d="M961,973h4v2h-4V973Z"/>
+      <path id="UpperPlatforms_Walls_411" class="st3" d="M925.82,883h5.18v2h-5.18V883Z"/>
+      <path id="UpperPlatforms_Walls_425" class="st3" d="M928,775h1v12h-1V775Z"/>
+      <path id="UpperPlatforms_Walls_438" class="st3" d="M1079,1131h-1"/>
+      <path id="UpperPlatforms_Walls_442" class="st3" d="M975,843h4v1h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_443" class="st3" d="M975,843h4v4h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_445" class="st3" d="M672,720.5h2v53.5h-2V720.5Z"/>
+      <path id="UpperPlatforms_Walls_448" class="st3" d="M802,775h1v18h-1V775Z"/>
+      <path id="UpperPlatforms_Walls_451" class="st3" d="M762,971h11v1h-11V971Z"/>
+      <path id="UpperPlatforms_Walls_479" class="st3" d="M915,883h4v2h-4V883Z"/>
+      <path id="UpperPlatforms_Walls_480" class="st3" d="M993,843h4v1h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_481" class="st3" d="M993,846h4v1h-4V846Z"/>
+      <path id="UpperPlatforms_Walls_485" class="st3" d="M780,775h1v18h-1V775Z"/>
+      <path id="UpperPlatforms_Walls_490" class="st3" d="M579,997h23v1h-23V997Z"/>
+      <path id="UpperPlatforms_Walls_493" class="st3" d="M946,927h2v2h-2V927Z"/>
+      <path id="UpperPlatforms_Walls_496" class="st3" d="M931,927h2v2h-2V927Z"/>
+      <path id="UpperPlatforms_Walls_504" class="st3" d="M1010,843h4v1h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_505" class="st3" d="M1010,846h4v1h-4V846Z"/>
+      <path id="UpperPlatforms_Walls_512" class="st3" d="M1100,1085h2v8h-2V1085Z"/>
+      <path id="UpperPlatforms_Walls_518" class="st3" d="M848,1048h6v2h-6V1048Z"/>
+      <path id="UpperPlatforms_Walls_524" class="st3" d="M906,924h2v10h-2V924Z"/>
+      <path id="UpperPlatforms_Walls_526" class="st3" d="M904,924h2v2h-2V924Z"/>
+      <path id="UpperPlatforms_Walls_540" class="st3" d="M876,924h4v2h-4V924Z"/>
+      <path id="UpperPlatforms_Walls_543" class="st3" d="M834,986h5v1h-5V986Z"/>
+      <path id="UpperPlatforms_Walls_547" class="st3" d="M797,944h3v3h-3V944Z"/>
+      <path id="UpperPlatforms_Walls_553" class="st3" d="M775,970h5v1h-5V970Z"/>
+      <path id="UpperPlatforms_Walls_560" class="st3" d="M838,933h1v6h-1V933Z"/>
+      <path id="UpperPlatforms_Walls_568" class="st3" d="M915,985h1v8h-1V985Z"/>
+      <path id="UpperPlatforms_Walls_592" class="st3" d="M850,1016h4v2h-4V1016Z"/>
+      <path id="UpperPlatforms_Walls_596" class="st3" d="M795,918h10v1h-10V918Z"/>
+      <path id="UpperPlatforms_Walls_601" class="st3" d="M751,934h1v8h-1V934Z"/>
+      <path id="UpperPlatforms_Walls_603" class="st3" d="M930,998h2v9h-2V998Z"/>
+      <path id="UpperPlatforms_Walls_612" class="st3" d="M928,795h1v13h-1V795Z"/>
+      <path id="UpperPlatforms_Walls_615" class="st3" d="M812,987h5v1h-5V987Z"/>
+      <path id="UpperPlatforms_Walls_616" class="st3" d="M782,979h7v1h-7V979Z"/>
+      <path id="UpperPlatforms_Walls_617" class="st3" d="M888,984h1v8h-1V984Z"/>
+      <path id="UpperPlatforms_Walls_631" class="st3" d="M790,808h3v4h-3V808Z"/>
+      <path id="UpperPlatforms_Walls_632" class="st3" d="M745,930.22h6v5.81h-6V930.22Z"/>
+      <path id="UpperPlatforms_Walls_633" class="st3" d="M833,982h1v4h-1V982Z"/>
+      <path id="UpperPlatforms_Walls_644" class="st3" d="M919,1356h2v6h-2V1356Z"/>
+      <path id="UpperPlatforms_Walls_652" class="st3" d="M840,883h2v2h-2V883Z"/>
+      <path id="UpperPlatforms_Walls_654" class="st3" d="M833,971h1v4h-1V971Z"/>
+      <path id="UpperPlatforms_Walls_656" class="st3" d="M744,934h1v8h-1V934Z"/>
+      <path id="UpperPlatforms_Walls_3511" class="st3" d="M875,1032h2v85.11h-2V1032Z"/>
+      <path id="UpperPlatforms_Walls_1411" class="st3" d="M941,1046v3.03h-10v-3.03H941Z"/>
+      <path id="UpperPlatforms_Walls_2401" class="st3" d="M846.67,1092h8.66v2h-8.66V1092Z"/>
+      <path id="UpperPlatforms_Walls_3361" class="st3" d="M837.46,997h16.83v2h-16.83V997Z"/>
+      <path id="UpperPlatforms_Walls_2171" class="st3" d="M876.11,997h15.39v3h-15.39V997Z"/>
+      <path id="UpperPlatforms_Walls_1481" class="st3" d="M930,959h2v24.5h-2V959Z"/>
+      <path id="UpperPlatforms_Walls_1501" class="st3" d="M930,991.5h2v6.5h-2V991.5Z"/>
+      <path id="UpperPlatforms_Walls_82" class="st3" d="M854,957h62.56v2h-62.56V957Z"/>
+      <path id="UpperPlatforms_Walls_821" class="st3" d="M926,957h6v2h-6V957Z"/>
+      <path id="UpperPlatforms_Walls_1941" class="st3" d="M1007.33,974h14.67v2h-14.67V974Z"/>
+      <path id="UpperPlatforms_Walls_2721" class="st3" d="M948,915.78v4h-2v-4H948Z"/>
+      <path id="UpperPlatforms_Walls_2722" class="st3" d="M959,915h4v2h-4V915Z"/>
+      <path id="UpperPlatforms_Walls_1081" class="st3" d="M1001,881h2v35.11h-2V881Z"/>
+      <path id="UpperPlatforms_Walls_2723" class="st3" d="M953.39,840.55l13.31-2.25.58,3.45-13.31,2.25L953.39,840.55Z"/>
+      <path id="UpperPlatforms_Walls_4431" class="st3" d="M993,843h4v4h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_4432" class="st3" d="M1010,843h4v4h-4V843Z"/>
+      <path id="UpperPlatforms_Walls_4433" class="st3" d="M974,854h17v6h-17V854Z"/>
+      <path id="UpperPlatforms_Walls_4434" class="st3" d="M998,854h17v6h-17V854Z"/>
+      <path id="UpperPlatforms_Walls_4435" class="st3" d="M974,865h17v6h-17V865Z"/>
+      <path id="UpperPlatforms_Walls_4436" class="st3" d="M998,865h17v6h-17V865Z"/>
+      <path id="UpperPlatforms_Walls_4437" class="st3" d="M974,829h17v6h-17V829Z"/>
+      <path id="UpperPlatforms_Walls_4438" class="st3" d="M974,819h17v6h-17V819Z"/>
+      <path id="UpperPlatforms_Walls_4439" class="st3" d="M998,829h17v6h-17V829Z"/>
+      <path id="UpperPlatforms_Walls_44310" class="st3" d="M998,819h17v6h-17V819Z"/>
+      <path id="UpperPlatforms_Walls_2251" class="st3" d="M993.67,810.5v2h-27.67v-2H993.67Z"/>
+      <path id="UpperPlatforms_Walls_2252" class="st3" d="M1032,810.5v2h-27.67v-2H1032Z"/>
+      <path id="UpperPlatforms_Walls_2253" class="st3" d="M1009.22,811.33h-2v-27.66h2V811.33Z"/>
+      <path id="UpperPlatforms_Walls_2254" class="st3" d="M966,785.67v-2h17.56v2H966Z"/>
+      <path id="UpperPlatforms_Walls_2255" class="st3" d="M993,785.67v-2h14.64v2H993Z"/>
+      <path id="UpperPlatforms_Walls_2256" class="st3" d="M1012.72,780.84l-1.47-1.36,4.03-4.32,1.47,1.36L1012.72,780.84Z"/>
+      <path id="UpperPlatforms_Walls_2257" class="st3" d="M966,812.33h-2v-28.66h2V812.33Z"/>
+      <path id="UpperPlatforms_Walls_2258" class="st3" d="M964,810v2h-7.17v-2H964Z"/>
+      <path id="UpperPlatforms_Walls_2259" class="st3" d="M936,829v2h-37v-2H936Z"/>
+      <path id="UpperPlatforms_Walls_22510" class="st3" d="M946,863v2h-21.17v-2H946Z"/>
+      <path id="UpperPlatforms_Walls_1471" class="st3" d="M868,918h48v2h-48V918Z"/>
+      <path id="UpperPlatforms_Walls_822" class="st3" d="M836.06,931h31.94v2h-31.94V931Z"/>
+      <path id="UpperPlatforms_Walls_5241" class="st3" d="M850.45,865.36l3.75,4.92-18.83,14.34-3.75-4.93L850.45,865.36Z"/>
+      <path id="UpperPlatforms_Walls_5242" class="st3" d="M850.49,860.56l6.4,1.17-1.6,8.75-6.39-1.17L850.49,860.56Z"/>
+      <path id="UpperPlatforms_Walls_1472" class="st3" d="M858,863h48v2h-48V863Z"/>
+      <path id="UpperPlatforms_Walls_5243" class="st3" d="M861.75,810l3.58.36-2.08,20.86-3.58-.36L861.75,810Z"/>
+      <path id="UpperPlatforms_Walls_22511" class="st3" d="M876,829v2h-16v-2H876Z"/>
+      <path id="UpperPlatforms_Walls_1473" class="st3" d="M749,861h89v2h-89V861Z"/>
+      <path id="UpperPlatforms_Walls_1474" class="st3" d="M729.08,828.87v10.25h-2v-10.24h2Z"/>
+      <path id="UpperPlatforms_Walls_1475" class="st3" d="M729.08,812v10.25h-2v-10.25H729.08Z"/>
+      <path id="UpperPlatforms_Walls_1691" class="st3" d="M678,823.14h2v18.86h-2V823.14Z"/>
+      <path id="UpperPlatforms_Walls_2001" class="st3" d="M842.17,755h32.83v2h-32.83V755Z"/>
+      <path id="UpperPlatforms_Walls_4851" class="st3" d="M818.5,778.24h1v11.52h-1V778.24Z"/>
+      <path id="UpperPlatforms_Walls_4852" class="st3" d="M763.5,778.24h1v11.52h-1V778.24Z"/>
+      <path id="UpperPlatforms_Walls_971" class="st3" d="M888.06,761.15h2v10.03h-2V761.15Z"/>
+      <path id="UpperPlatforms_Walls_1476" class="st3" d="M787.5,918h31.5v2h-31.5V918Z"/>
+      <path id="UpperPlatforms_Walls_1477" class="st3" d="M774,918h5.31v2h-5.31V918Z"/>
+      <path id="UpperPlatforms_Walls_1478" class="st3" d="M778.88,898h12.12v2h-12.12V898Z"/>
+      <path id="UpperPlatforms_Walls_1479" class="st3" d="M777.43,900.34l1.45-2.34,1.7,1.05-1.44,2.34L777.43,900.34Z"/>
+      <path id="UpperPlatforms_Walls_14710" class="st3" d="M774.01,906.33l1.17-1.97,1.72,1.02-1.17,1.97L774.01,906.33Z"/>
+      <path id="UpperPlatforms_Walls_2301" class="st3" d="M801,881h5v2h-5V881Z"/>
+      <path id="UpperPlatforms_Walls_2291" class="st3" d="M790,863h2v6h-2V863Z"/>
+      <path id="UpperPlatforms_Walls_14711" class="st3" d="M778.23,899.69l-3.72-3.89,1.44-1.39,3.72,3.89L778.23,899.69Z"/>
+    </g>
+    <g id="UpperPlatforms_Rocks" inkscape:label="Rocks">
+      <path class="st1" d="M721.32,917.96q-.32-.96.93-.96l3.28-1.44c.83,0,3-.68,4.71.52.91.65,3.36.2,4.45.42.82.17,3.75,1.63,3,2l-2,2.94c-.74.38-4.72,1.98-4.77,2.81l-1.78,6.69c-.02.29,1.51,7.96,1.28,11.06-.17,2.19-2.16,5.41-2.34,7.67-.31,3.88,1.44,5.11.39,6.61-.59.84-4.1,1.28-4.89.72-2.08-1.47-1.94-10-1.94-10,.12-1.89.6-4.18.46-6.1-.15-1.13-1.05-1.89-1.81-2.68-.69-.71-1.32-1.4-1.36-2.4.08-2.18.67-5,1.3-6.86.52-1.37,1.08-2.91,1.03-4.23-.18-1.95-.1-3.74.42-5.69L721.32,917.96ZM946,941.25v-8q0-1.25.64-1.57l.72-.36q.64-.32.96.32l.36.72q.32.64.32,1.89v23.5q0,1.25-.96.61l-1.08-.72q-.96-.64-.96-1.89v-14.5H946ZM930,942.25v-9q0-1.25.64-1.25h.72q.64,0,.64,1.25v21.5q0,1.25-.64.93l-.72-.36q-.64-.32-.64-1.57V942.25ZM945.56,836.88l.88-1.76q.56-1.12.77.11l.58,3.54c-.23,1.58-1.44,3.27-.97,4.94.26.46.61.57.61,1.33-.29,2.77-.48,5.78-.25,8.57-.14.44-.75.59-.99,1.25-.2.53.31,1.04.31,1.7,0,.83-.29,1.55.14,1.76,0,0,.23.54.17.71-.23.59-.58.48-.81.55-.6.2-.13.41-.43,1.06-.13.28-.49.81-.57,1.11-.2.81.28.93.8,1.1.21.07.31.65.24.86-.19.61-.87.6-1.71.6l-5.08-.31q-1.25,0-1-1.23l.5-2.54q.25-1.23-.39-1.55l-.72-.36q-.64-.32,0-.96l.72-.72q.64-.64.64-1.89v-2.5c.94-1.79,1.11-3.74,1.74-5.63.59-1.53,1.69-2.97,1.75-4.69.03-1.48-.18-3.36,1.55-3.93Q945,838,945.56,836.88ZM860,856.67c-.43.42-.52-.08-1.25.33l-.75.58c-.73.42-1,0-1-.83l-1-5.29c0-.83.39-5.25,1.03-5.25-.24-.61-.83-2.02-1.05-2.66-.16-.5-.07-.68-.12-1.16-.04-.43-.22-.96-.15-1.48.18-1.11.77-2.29,1.03-3.17.16-.51.53-.95.73-1.43.1-.75.22-1.4.22-2.19-.05-.37-.16-.72-.11-1.09.09-.44.58-.64.78-1.17.33-1.07.51-2.4,1.39-3.2.3-.24.07-.3.92-.37l3.08.71q1.25,0,1.13,1.24l-.76,7.52c2.46,2.49,1.82,3.98.51,6.87-.65,1.95-1.01,4.46-1.29,6.69-.11,1.44-.6,2.65-1.59,3.6L860,856.67ZM761.96,922q-.96,0-.96-.64v-.72q0-.64,1.2-1l5.59-3.47c.8-.24,3.09.12,3.92.12l2.8-1.16c.73,0,.61,2.37.79,3.08,0,0,1.71,4.64,1.79,6.26.1,2.22-.66,8.7-.67,9.53,0,0-1.28,12.69-1.45,16.86-.04.97,1.6,6.17,1.68,8.28.11,2.68-1.63,10.61-1.63,10.61q-.02,1.25-.66.93l-.72-.36c-.43-.21-4.2-.82-4.22-1.65l-1.7-13.17c-.31-2.73-.86-5.47.05-8.85.44-1.87.17-3.74.48-5.61.25-2.02-1.61-6.18-1.25-8.41.78-4.64-.26-7.04-4.28-9.02L761.96,922Z"/>
+    </g>
+    <g id="UpperPlatforms_Stairs" inkscape:label="Stairs">
+      <path id="UpperPlatforms_Stairs_1" class="st4" d="M909,787h6v9h-6V787Z"/>
+      <path id="UpperPlatforms_Stairs_2" class="st4" d="M867,1083h7v14h-7V1083Z"/>
+      <path id="UpperPlatforms_Stairs_3" class="st4" d="M941,1029h6v18h-6V1029Z"/>
+      <path id="UpperPlatforms_Stairs_4" class="st4" d="M932,1029h6v17h-6V1029Z"/>
+      <path id="UpperPlatforms_Stairs_5" class="st4" d="M558,998h48v37h-48V998Z"/>
+      <path id="UpperPlatforms_Stairs_6" class="st4" d="M1114,1008h9v6h-9V1008Z"/>
+      <path id="UpperPlatforms_Stairs_7" class="st4" d="M913,1344h14v29h-14V1344Z"/>
+      <path id="UpperPlatforms_Stairs_8" class="st4" d="M1115,1087h9v5h-9V1087Z"/>
+      <path id="UpperPlatforms_Stairs_9" class="st4" d="M854,938h7v14h-7V938Z"/>
+      <path id="UpperPlatforms_Stairs_10" class="st4" d="M859,1083h7v13h-7V1083Z"/>
+      <path id="UpperPlatforms_Stairs_11" class="st4" d="M759.94,972h13.06v7h-13.06V972Z"/>
+      <path id="UpperPlatforms_Stairs_111" class="st4" d="M729.52,955h35.81v5.61h-35.81V955Z"/>
+      <path id="UpperPlatforms_Stairs_12" class="st4" d="M862,937h6v15h-6V937Z"/>
+      <path id="UpperPlatforms_Stairs_13" class="st4" d="M1114,1101h9v5h-9V1101Z"/>
+      <path id="UpperPlatforms_Stairs_14" class="st4" d="M922,787h6v9h-6V787Z"/>
+      <path id="UpperPlatforms_Stairs_15" class="st4" d="M1115,994h9v6h-9V994Z"/>
+    </g>
+  </g>
+  <g id="UpperWalkways" class="st5" inkscape:groupmode="layer" inkscape:label="Upper Walkways">
+    <g id="UpperWalkways_Exterior">
+      <path class="st6" d="M1101,995h14v18h-14V995ZM917,973v-25h-5v-30h-9v55H917ZM902,1086.75v9.12h-11v-23.37h-17v31.5h-15v-16h-21v-33l-3.03.06v9.77h-23.14l.11-23.9,23.09-.03-.03,7.71,3-.05v-10.56h-23v-17h23v-33h-1l-.19-17h1.19v-21h-2v-3h-7.97l-.03-1v-8h11v-4h16v36h13v-18h23v-54h-3v4h-32v-72h1v-10h46v10h65v48h-42v40h6v-32h14v33h4v-29h60.5l-.5,99h-6v1h-54v29h-3v36h-15l-1-2v-63h-8v41h-19v-3.5h-2v51.5h3v-33h21v61h-21v-20.27L902,1086.75ZM1115,1087v19h-14v-19H1115ZM745,1033.75v9.25h-1v12h-40v2h-6v-2h-16v8l-6,1-3-1v-8h-37l-30.47-.35.47-12.65h6.5l.04-13.66-6.54.24v-18.41h0l1.86-.06,3.17-.1v-3.01h-24.95l-.07-7.38,35.12.05.37,6.98-3.06.1.14,3.01,13.09-.43,31.41-1.61,28.92-12.72,3.03-1.18,3.11-1.36,6.26-2.15,16.6.69v-20h12v-12h28v13h10.44l-.02,9h-11.42v11h7.75l12.22-.19h4s18.6.15,25.02-1.68c8.23-2.33,6.45-11.17,4.45-13.55-1.73-2.06-5.33-3.63-8-3.89l16.83-11.81c5.2,1.96,12.76,10.68,12.53,20.89.03,5.71-1.31,11.07-4.22,16-2.56,4.34-6.41,8.2-11.56,8.84-15.88,1.96-51.69,1.39-51.69,1.39h-42.33l-3-3h-4l-2-1h-8l-12,7-30.08,15.25-33.34,1.36-11.33.41.29,13.98h110.46v-8.43M745,1033.75H745"/>
+    </g>
+    <g id="UpperWalkways_Ground" inkscape:label="Ground">
+      <path class="st2" d="M1101,995h14v18h-14V995ZM917,973v-25h-5v-30h-9v55H917ZM902,1086.75v9.12h-11v-23.37h-17v31.5h-15v-16h-21v-33l-3.03.06v9.77h-23.14l.11-23.9,23.09-.03-.03,7.71,3-.05v-10.56h-23v-17h23v-33h-1l-.19-17h1.19v-21h-2v-3h-7.97l-.03-1v-8h11v-4h16v36h13v-18h23v-54h-3v4h-32v-72h1v-10h46v10h65v48h-42v40h6v-32h14v33h5v-29h59.5l-.5,99h-6v1h-54v29h-3v36h-15l-1-2v-63h-8v41h-19v-3.5h-2v51.5h3v-33h21v61h-21v-20.27L902,1086.75ZM1115,1087v19h-14v-19H1115ZM745,1033.75v9.25h-1v12h-40v2h-6v-2h-16v8l-6,1-3-1v-8h-37l-30.47-.35.47-12.65h6.5l.04-13.66-6.54.24v-18.41h0l1.86-.06,3.17-.1v-3.01h-24.95l-.07-7.38,35.12.05.37,6.98-3.06.1.14,3.01,13.09-.43,31.41-1.61,28.92-12.72,3.03-1.18,3.11-1.36,6.26-2.15,16.6.69v-20h12v-12h28v13h10.44l-.02,9h-11.42v11h7.75l12.22-.19h4s18.6.15,25.02-1.68c8.23-2.33,6.45-11.17,4.45-13.55-1.73-2.06-5.33-3.63-8-3.89l16.83-11.81c5.2,1.96,12.76,10.68,12.53,20.89.03,5.71-1.31,11.07-4.22,16-2.56,4.34-6.41,8.2-11.56,8.84-15.88,1.96-51.69,1.39-51.69,1.39h-42.33l-3-3h-4l-2-1h-8l-12,7-30.08,15.25-33.34,1.36-11.33.41.29,13.98h110.46v-8.43L745,1033.75Z"/>
+    </g>
+    <g id="UpperWalkways_Walls">
+      <path id="UpperWalkways_Walls_4" class="st3" d="M721,1001h2v6.38h-2V1001Z"/>
+      <path id="UpperWalkways_Walls_16" class="st3" d="M912,947h10.56v2h-10.56V947Z"/>
+      <path id="UpperWalkways_Walls_17" class="st3" d="M912,936h9v1h-9V936Z"/>
+      <path id="UpperWalkways_Walls_18" class="st3" d="M912,942h9v1h-9V942Z"/>
+      <path id="UpperWalkways_Walls_24" class="st3" d="M856,867h5v2h-5V867Z"/>
+      <path id="UpperWalkways_Walls_25" class="st3" d="M978,889h2v46h-2V889Z"/>
+      <path id="UpperWalkways_Walls_30" class="st3" d="M978,935h2v3h-2V935Z"/>
+      <path id="UpperWalkways_Walls_32" class="st3" d="M869,971h21v2h-21V971Z"/>
+      <path id="UpperWalkways_Walls_33" class="st3" d="M890,963h2v10h-2V963Z"/>
+      <path id="UpperWalkways_Walls_50" class="st3" d="M856,1050h6v2h-6V1050Z"/>
+      <path id="UpperWalkways_Walls_59" class="st3" d="M949,919h2v19h-2V919Z"/>
+      <path id="UpperWalkways_Walls_62" class="st3" d="M943,916h3v2h-3V916Z"/>
+      <path id="UpperWalkways_Walls_67" class="st3" d="M989,949h2v8h-2V949Z"/>
+      <path id="UpperWalkways_Walls_70" class="st3" d="M919,836h2v33h-2V836Z"/>
+      <path id="UpperWalkways_Walls_71" class="st3" d="M905,848h14v2h-14V848Z"/>
+      <path id="UpperWalkways_Walls_72" class="st3" d="M914,839h5v9h-5V839Z"/>
+      <path id="UpperWalkways_Walls_73" class="st3" d="M905,839h5v9h-5V839Z"/>
+      <path id="UpperWalkways_Walls_77" class="st3" d="M899.89,867h19.11v2h-19.11V867Z"/>
+      <path id="UpperWalkways_Walls_83" class="st3" d="M854,1013h2v8h-2V1013Z"/>
+      <path id="UpperWalkways_Walls_84" class="st3" d="M878,1004h1v7h-1V1004Z"/>
+      <path id="UpperWalkways_Walls_107" class="st3" d="M891,867h5v2h-5V867Z"/>
+      <path id="UpperWalkways_Walls_108" class="st3" d="M867.83,867h23.17v2h-23.17V867Z"/>
+      <path id="UpperWalkways_Walls_109" class="st3" d="M887,869h4v20h-4V869Z"/>
+      <path id="UpperWalkways_Walls_111" class="st3" d="M721,988h2v5.21h-2V988Z"/>
+      <path id="UpperWalkways_Walls_113" class="st3" d="M989,964.44h2v25.56h-2V964.44Z"/>
+      <path id="UpperWalkways_Walls_117" class="st3" d="M915,878h11v2h-11V878Z"/>
+      <path id="UpperWalkways_Walls_121" class="st3" d="M913,876h2v4h-2V876Z"/>
+      <path id="UpperWalkways_Walls_125" class="st3" d="M891,987h3.1v2h-3.1V987Z"/>
+      <path id="UpperWalkways_Walls_132" class="st3" d="M932,916h4v2h-4V916Z"/>
+      <path id="UpperWalkways_Walls_134" class="st3" d="M930,918h2v2h-2V918Z"/>
+      <path id="UpperWalkways_Walls_138" class="st3" d="M936,967h7v4h-7V967Z"/>
+      <path id="UpperWalkways_Walls_140" class="st3" d="M993,910h4v3.59h-4V910Z"/>
+      <path id="UpperWalkways_Walls_142" class="st3" d="M930,930h2v17h-2V930Z"/>
+      <path id="UpperWalkways_Walls_143" class="st3" d="M912,929h20v1h-20V929Z"/>
+      <path id="UpperWalkways_Walls_144" class="st3" d="M930,925h2v4h-2V925Z"/>
+      <path id="UpperWalkways_Walls_145" class="st3" d="M927.44,947h8.56v2h-8.56V947Z"/>
+      <path id="UpperWalkways_Walls_147" class="st3" d="M1102,1086h13v1h-13V1086Z"/>
+      <path id="UpperWalkways_Walls_155" class="st3" d="M854,987h2v16h-2V987Z"/>
+      <path id="UpperWalkways_Walls_157" class="st3" d="M878,989h1v6h-1V989Z"/>
+      <path id="UpperWalkways_Walls_159" class="st3" d="M868,1050h21v2h-21V1050Z"/>
+      <path id="UpperWalkways_Walls_162" class="st3" d="M915,1000h2v20h-2V1000Z"/>
+      <path id="UpperWalkways_Walls_163" class="st3" d="M917,999.98h6v11.02h-6V999.98Z"/>
+      <path id="UpperWalkways_Walls_169" class="st3" d="M919,830h2v2h-2V830Z"/>
+      <path id="UpperWalkways_Walls_178" class="st3" d="M909,888.5h4v3.5h-4V888.5Z"/>
+      <path id="UpperWalkways_Walls_182" class="st3" d="M1102,1106h13v1h-13V1106Z"/>
+      <path id="UpperWalkways_Walls_187" class="st3" d="M755,970h6v2h-6V970Z"/>
+      <path id="UpperWalkways_Walls_190" class="st3" d="M943,947h51.5v2h-51.5V947Z"/>
+      <path id="UpperWalkways_Walls_191" class="st3" d="M978,945h2v2h-2V945Z"/>
+      <path id="UpperWalkways_Walls_200" class="st3" d="M1101,995h1v18h-1V995Z"/>
+      <path id="UpperWalkways_Walls_202" class="st3" d="M869,881.75h5v3.25h-5V881.75Z"/>
+      <path id="UpperWalkways_Walls_213" class="st3" d="M892,952h10v1h-10V952Z"/>
+      <path id="UpperWalkways_Walls_216" class="st3" d="M890,952h2v5h-2V952Z"/>
+      <path id="UpperWalkways_Walls_217" class="st3" d="M902,999h2v23h-2V999Z"/>
+      <path id="UpperWalkways_Walls_218" class="st3" d="M909,1000h2v20h-2V1000Z"/>
+      <path id="UpperWalkways_Walls_219" class="st3" d="M904,999.98h5v19.96h-5V999.98Z"/>
+      <path id="UpperWalkways_Walls_223" class="st3" d="M871,842h5v3.88h-5V842Z"/>
+      <path id="UpperWalkways_Walls_225" class="st3" d="M902,1027.5h2v2.5h-2V1027.5Z"/>
+      <path id="UpperWalkways_Walls_226" class="st3" d="M859,1103h15v1h-15V1103Z"/>
+      <path id="UpperWalkways_Walls_228" class="st3" d="M859,1097h1v6h-1V1097Z"/>
+      <path id="UpperWalkways_Walls_229" class="st3" d="M904,989h9.54v2h-9.54V989Z"/>
+      <path id="UpperWalkways_Walls_235" class="st3" d="M1101,1087h1v19h-1V1087Z"/>
+      <path id="UpperWalkways_Walls_238" class="st3" d="M993,930h4v3.78h-4V930Z"/>
+      <path id="UpperWalkways_Walls_244" class="st3" d="M913,869h2v3h-2V869Z"/>
+      <path id="UpperWalkways_Walls_245" class="st3" d="M1102,994h13v1h-13V994Z"/>
+      <path id="UpperWalkways_Walls_258" class="st3" d="M1102,1013h13v1h-13V1013Z"/>
+      <path id="UpperWalkways_Walls_267" class="st3" d="M887,896.14h4v5.86h-4V896.14Z"/>
+      <path id="UpperWalkways_Walls_271" class="st3" d="M964,967.41h6v3.59h-6V967.41Z"/>
+      <path id="UpperWalkways_Walls_285" class="st3" d="M874,899h2v3h-2V899Z"/>
+      <path id="UpperWalkways_Walls_288" class="st3" d="M947,852h5v4.31h-5V852Z"/>
+      <path id="UpperWalkways_Walls_294" class="st3" d="M909,904.5h4v3.5h-4V904.5Z"/>
+      <path id="UpperWalkways_Walls_303" class="st3" d="M949,945h2v2h-2V945Z"/>
+      <path id="UpperWalkways_Walls_1871" class="st3" d="M721,970h19.39v2h-19.39V970Z"/>
+      <path id="UpperWalkways_Walls_1591" class="st3" d="M838,1017h5v2h-5V1017Z"/>
+      <path id="UpperWalkways_Walls_1592" class="st3" d="M849,1017h5v2h-5V1017Z"/>
+      <path id="UpperWalkways_Walls_1551" class="st3" d="M888.97,1011v2h-34.97v-2H888.97Z"/>
+      <path id="UpperWalkways_Walls_1552" class="st3" d="M889,1029v2h-33v-2H889Z"/>
+      <path id="UpperWalkways_Walls_831" class="st3" d="M854,1026h2v5h-2V1026Z"/>
+      <path id="UpperWalkways_Walls_331" class="st3" d="M867,970h2v5.31h-2V970Z"/>
+      <path id="UpperWalkways_Walls_332" class="st3" d="M867,981.69h2v5.31h-2V981.69Z"/>
+      <path id="UpperWalkways_Walls_321" class="st3" d="M856,987h35v2h-35V987Z"/>
+      <path id="UpperWalkways_Walls_1553" class="st3" d="M854,990v2h-5.5v-2H854Z"/>
+      <path id="UpperWalkways_Walls_1554" class="st3" d="M843,990v2h-5v-2H843Z"/>
+      <path id="UpperWalkways_Walls_1555" class="st3" d="M856,1072.5h-2v-41.5h2V1072.5Z"/>
+      <path id="UpperWalkways_Walls_501" class="st3" d="M854,1072.5h8.5v2h-8.5V1072.5Z"/>
+      <path id="UpperWalkways_Walls_502" class="st3" d="M859,1074.5v2.47h-2v-2.47H859Z"/>
+      <path id="UpperWalkways_Walls_503" class="st3" d="M859,1082.06v5.94h-2v-5.94H859Z"/>
+      <path id="UpperWalkways_Walls_504" class="st3" d="M869.64,1072.5h6.36v2h-6.36V1072.5Z"/>
+      <path id="UpperWalkways_Walls_1593" class="st3" d="M891,1043.06v18.05h-2v-18.05H891Z"/>
+      <path id="UpperWalkways_Walls_1594" class="st3" d="M891,1066.36v6.14h-2v-6.14H891Z"/>
+      <path id="UpperWalkways_Walls_1595" class="st3" d="M876,1074.5v29.5h-2v-29.5H876Z"/>
+      <path id="UpperWalkways_Walls_2171" class="st3" d="M902,984h2v9.5h-2V984Z"/>
+      <path id="UpperWalkways_Walls_2291" class="st3" d="M919.33,989h16.67v2h-16.67V989Z"/>
+      <path id="UpperWalkways_Walls_1596" class="st3" d="M891,989v48.53h-2v-48.53H891Z"/>
+      <path id="UpperWalkways_Walls_1251" class="st3" d="M898.46,987h3.54v2h-3.54V987Z"/>
+      <path id="UpperWalkways_Walls_2172" class="st3" d="M902,918h2v57.75h-2V918Z"/>
+      <path id="UpperWalkways_Walls_1252" class="st3" d="M898.94,918h3.06v2h-3.06V918Z"/>
+      <path id="UpperWalkways_Walls_1253" class="st3" d="M891,918h3.39v2h-3.39V918Z"/>
+      <path id="UpperWalkways_Walls_1081" class="st3" d="M891,855v12.08h-2v-12.08H891Z"/>
+      <path id="UpperWalkways_Walls_1082" class="st3" d="M891,836.46v12.08h-2v-12.08H891Z"/>
+      <path id="UpperWalkways_Walls_1083" class="st3" d="M891,820v10h-2v-10H891Z"/>
+      <path id="UpperWalkways_Walls_1084" class="st3" d="M905,829.96v2.04h-2v-2.04H905Z"/>
+      <path id="UpperWalkways_Walls_1085" class="st3" d="M905,837.9v23.1h-2v-23.1H905Z"/>
+      <path id="UpperWalkways_Walls_1086" class="st3" d="M933,846.83v14.21h-2v-14.21H933Z"/>
+      <path id="UpperWalkways_Walls_1087" class="st3" d="M933,830v9h-2v-9H933Z"/>
+      <path id="UpperWalkways_Walls_1088" class="st3" d="M933,869v9h-2v-9H933Z"/>
+      <path id="UpperWalkways_Walls_1901" class="st3" d="M1001.67,947h8.83v2h-8.83V947Z"/>
+      <path id="UpperWalkways_Walls_2292" class="st3" d="M942.67,989h46.33v2h-46.33V989Z"/>
+      <path id="UpperWalkways_Walls_2293" class="st3" d="M942.67,1018.94h4.33v2h-4.33V1018.94Z"/>
+      <path id="UpperWalkways_Walls_2294" class="st3" d="M931,1018.94h6.46v2h-6.46V1018.94Z"/>
+    </g>
+    <g id="UpperWalkways_Stairs" inkscape:label="Stairs">
+      <path id="UpperWalkways_Stairs_3" class="st4" d="M867,1083h7v14h-7V1083Z"/>
+      <path id="UpperWalkways_Stairs_4" class="st4" d="M941,1029h6v18h-6V1029Z"/>
+      <path id="UpperWalkways_Stairs_6" class="st4" d="M932,1029h6v18h-6V1029Z"/>
+      <path id="UpperWalkways_Stairs_7" class="st4" d="M859,1083h7v14h-7V1083Z"/>
+      <path id="UpperPlatforms_Stairs_112" class="st4" d="M733,953.39h28v5.61h-28V953.39Z"/>
+      <path id="Walkway_DownStairs" class="st4" d="M586.01,999.58h12v7.42h-12V999.58Z"/>
+      <path id="UpperPlatforms_Stairs_1121" class="st4" d="M764,971.99h7.43v4.3h-7.43V971.99Z"/>
+      <path id="Walkway_DownStairs1" class="st4" d="M732.02,1033.56h12.98v7.42h-12.98V1033.56Z"/>
+    </g>
+  </g>
+  <g id="Switchback1" class="st5" inkscape:groupmode="layer" inkscape:label="Switchback 1">
+    <g id="Switchback1_Exterior">
+      <path class="st6" d="M803.33,972.79c-3.42,0-8.03.48-9.91.78-7.41,1.18-27.42,2.43-27.42,2.43h-19v11l9,4h24v1h4s18.61.14,25.03-1.68c8.22-2.33,6.44-11.17,4.44-13.56-1.73-2.06-5.33-3.63-8-3.89C804.85,972.81,804.13,972.79,803.33,972.79ZM798.81,957.46c6.33-.03,17.57,1.38,23.5,3.61,5.19,1.96,12.76,10.68,12.52,20.89.04,5.71-1.31,11.07-4.22,16-2.55,4.33-6.41,8.2-11.55,8.83-15.89,1.96-63.09,1.21-63.09,1.21v-4h-10.97v37M732,1041v-37h-13.33l-.15-26.06-20.41.23-.11-15.17h51v.87l14.08-1.88,12.92-1.99s17.07-2.51,22.81-2.54h0"/>
+    </g>
+    <g id="Switchback1_Ground">
+      <path class="st2" d="M756,992h28s18.61.14,25.03-1.68c8.22-2.33,6.44-11.17,4.44-13.56-1.73-2.06-5.33-3.63-8-3.89-3.29-.31-9.74.33-12.05.7-7.41,1.18-27.42,2.43-27.42,2.43h-18v-12l15.08-2.01,12.92-1.99s17.07-2.51,22.81-2.54c6.33-.03,17.57,1.38,23.5,3.61,5.19,1.96,12.76,10.68,12.52,20.89.04,5.71-1.31,11.07-4.22,16-2.55,4.33-6.41,8.2-11.55,8.83-15.89,1.96-63.09,1.21-63.09,1.21L756,992Z"/>
+      <path id="Switchback1_WestLanding" class="st2" d="M718.44,963h30.56v13h-2v11l9,4h24v13h-35v37h-13v-37h-13.33l-.15-26.06-20.41.23-.11-15.17H718.44Z"/>
+    </g>
+    <g id="Switchback1_Stairs">
+      <path class="st4" d="M732.02,1033.56h12.98v7.42h-12.98V1033.56Z"/>
+    </g>
+  </g>
+  <g id="Switchback2" class="st5" inkscape:groupmode="layer" inkscape:label="Switchback 1">
+    <g id="Switchback2_Exterior">
+      <path class="st6" d="M803.33,972.79c-3.42,0-8.03.48-9.91.78-7.41,1.18-27.42,2.43-27.42,2.43h-19v11l9,4h24v1h4.75s17.86.14,24.28-1.68c8.22-2.33,6.44-11.17,4.44-13.56-1.73-2.06-5.33-3.63-8-3.89C804.85,972.81,804.13,972.79,803.33,972.79ZM798.81,957.46c6.33-.03,17.57,1.38,23.5,3.61,5.19,1.96,12.76,10.68,12.52,20.89.04,5.71-1.31,11.07-4.22,16-2.55,4.33-6.41,8.2-11.55,8.83-15.89,1.96-63.09,1.21-63.09,1.21v-4h-10.97v37M732,1041v-37h-13.33l-.23-41h30.56v.87l14.08-1.88,12.92-1.99s17.07-2.51,22.81-2.54h0"/>
+    </g>
+    <g id="Switchback2_Ground">
+      <path class="st2" d="M756,992h28s18.61.14,25.03-1.68c8.22-2.33,6.44-11.17,4.44-13.56-1.73-2.06-5.33-3.63-8-3.89-3.29-.31-9.74.33-12.05.7-7.41,1.18-27.42,2.43-27.42,2.43h-18v-12l15.08-2.01,12.92-1.99s17.07-2.51,22.81-2.54c6.33-.03,17.57,1.38,23.5,3.61,5.19,1.96,12.76,10.68,12.52,20.89.04,5.71-1.31,11.07-4.22,16-2.55,4.33-6.41,8.2-11.55,8.83-15.89,1.96-63.09,1.21-63.09,1.21L756,992Z"/>
+      <path id="Switchback1_WestLanding1" class="st2" d="M718.44,963h30.56v13h-2v11l9,4h24v13h-35v37h-13v-37h-13.33L718.44,963Z"/>
+    </g>
+    <g id="Switchback2_Stairs">
+      <path class="st4" d="M732.02,1033.56h12.98v7.42h-12.98V1033.56Z"/>
+    </g>
+  </g>
+  <g id="HighPlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="High Platforms">
+    <g id="HighPlatforms_Exterior">
+      <path class="st6" d="M938,909v-6h-6v-17h14v23H938ZM931,1020h16v10h-9v17h3v-9h6v17h-15l-1-2V1020ZM861,941v5h-7v-16h13v32h-10l-3-1v-9h8v-14L861,941ZM874,1104h-15v-21h7v7h8V1104ZM769.41,975.82l-9.91,1.05-8.5.52v-1.39h-2v3l-5,1v13h2v-2h12v-1h-2v-9h47v2h-5M798,990h-37v1h37M798.1,1005v1.06l-11.1-.06h-41v-2h-2v22h8v5h4v-20l7-.04v4.04h2v5h-2v2h1v23h-8v-10.02l-4.06.02-.06,7h-8.88v2h-19v-36h-8v-6h-2v-4h2v-25h-1v7h-11v-17h45v4h2v-1.36l7.67-.86,9.29-1.32,1.45,12.36h0"/>
+    </g>
+    <g id="HighPlatforms_Ground">
+      <path class="st2" d="M938,909v-6h-6v-17h14v23H938ZM931,1020h16v10h-9v17h3v-9h6v17h-15l-1-2V1020ZM861,941v5h-7v-16h13v32h-10l-3-1v-9h8v-11H861ZM874,1104h-15v-21h7v7h8V1104ZM769.41,975.82l-9.91,1.05-8.5.52v-1.39h-2v3l-5,1v13h2v-2h12v-1h-2v-9h47v2h-5v7h-37v1h37l.11,15.06-11.11-.06h-41v-2h-2v22h8v5h4v-20l7-.04v4.04h2v5h-2v2h1v23h-8v-10.02l-4.06.02-.06,7h-8.88v2h-19v-36h-8v-6h-2v-4h2v-25h-1v7h-11v-17h45v4h2v-1.36l7.67-.86,9.29-1.32L769.41,975.82Z"/>
+    </g>
+    <g id="HighPlatforms_Walls">
+      <path id="HighPlatforms_Walls_18" class="st3" d="M736,1015h8v2h-8V1015Z"/>
+      <path id="HighPlatforms_Walls_20" class="st3" d="M744,1026h.88v5h-.88V1026Z"/>
+      <path id="HighPlatforms_Walls_44" class="st3" d="M715,963h1v6h-1V963Z"/>
+      <path id="HighPlatforms_Walls_46" class="st3" d="M724,1015h7v2h-7V1015Z"/>
+      <path id="HighPlatforms_Walls_48" class="st3" d="M744,1036h1v6h-1V1036Z"/>
+      <path id="HighPlatforms_Walls_441" class="st3" d="M715,973h1v7.04h-1V973Z"/>
+    </g>
+    <g id="HighPlatforms_Stairs">
+      <path id="HighPlatforms_Stairs_1" class="st4" d="M862,938h6v15h-6V938Z"/>
+      <path id="HighPlatforms_Stairs_2" class="st4" d="M854,938h7v8h-7V938Z"/>
+      <path id="HighPlatforms_Stairs_3" class="st4" d="M867,1090h7v7h-7V1090Z"/>
+      <path id="HighPlatforms_Stairs_4" class="st4" d="M941,1038h6v9h-6V1038Z"/>
+      <path id="HighPlatforms_Stairs_5" class="st4" d="M932,1029h6v18h-6V1029Z"/>
+      <path id="HighPlatforms_Stairs_6" class="st4" d="M790,981h6v9h-6V981Z"/>
+      <path id="HighPlatforms_Stairs_61" class="st4" d="M793,990.92h6v15.12h-6V990.92Z"/>
+      <path id="HighPlatforms_Stairs_7" class="st4" d="M859,1083h7v14h-7V1083Z"/>
+      <path id="HighPlatforms_Stairs_8" class="st4" d="M762,1015h3v5h-3V1015Z"/>
+      <path id="HighPlatforms_Stairs_62" class="st4" d="M762,964.16l5.96-.7,1.45,12.36-5.96.7L762,964.16Z"/>
+    </g>
+  </g>
+  <g id="MedicalFloor" inkscape:groupmode="layer" inkscape:label="Medical Floor">
+    <g id="MedicalFloor_Exterior">
+      <path class="st6" d="M892,1072v3h18v-3H892ZM892,1024v18h18v-18H892ZM771,1017h6v11h-6V1017ZM772,1010h9v4l-11,2v-5L772,1010ZM855,934v11h6v1h7v16h-14v20h22v-16h17v-12h-20v-8h-5v-12H855ZM910,932v17h7v-17H910ZM885,879h44v36h-19v3h22v-16h7v4h8v18h2v-5h18v6l-7.05-.02.02-.98h-1.97v4h19v15h-17v-9h-11v-7h-2v6h-9v25l-2,2h2v6h9v6h31v50h-29v-2h-2v18h-6v-9h-3v8h-8v49h-24v4h2v31h-39.08v-16h26.06l-.06-3h-18.92v-14h5v-2h-5v-4h-2v8h-16v-21h18v-4h-43v-27h43v-24.03l-2,.03h-38v-8h-20v-2h-2v1h-27M787,991h25v-1h-16M796,983h7v-2h13v-1h12v1h2v3h2v7h3v-8l1-.5v-14.5h-29v-17h31v-19h-10v-2.97l-1-.03v3h-9v-3l.05-4h8.95l1-2h-17v-15h16v9h5v-17h49v8h-2v2h2v8h13v-7h-9v-32h1"/>
+    </g>
+    <g id="MedicalFloor_Ground">
+      <path class="st2" d="M876,1069v-4h-43v-27h43v-24.03l-2,.03h-38v-8h-20v-16h-20v-7h7v-2h27v10h5v-8l2-1v-14h-30v-17h31v-19h-10v-2.97l-1-.03v3h-9v-3l.05-4h8.95l1-2h-17v-15h16v9h5v-17h49v8h-2v2h2v8h13v-7h-9v-32h44v36h-19v3h22v-16h7v4h8v18h2v-5h18v6l-7.05-.02.02-.98h-1.97v4h19v15h-17v-9h-11v-7h-2v6h-9v25l-2,2h2v6h9v6h31v50h-29v-2h-2v18h-6v-9h-3v8h-8v49h-24v4h2v31h-39.08v-16h26.06l-.06-3h-18.92v-14h5v-2h-5v-4h-2v8h-16v-21H876ZM892,1024h18v18h-18V1024ZM892,1072v3h18v-3H892ZM854,962v20h22v-16h17v-12h-20v-8h-5v-12h-13v11h6v1h7v16H854ZM813,991l1,3v11h-27v-14H813ZM770,1011l2-1h9v4l-11,2V1011ZM910,932h7v17h-7V932ZM771,1017h6v11h-6V1017Z"/>
+      <path id="MedicalFloor_RampGround" class="st2" d="M844,954v29h-8v-15h-6v-16h14V954ZM830,984h2v8h4v2h-4v9h4v1h-24v-20h4v-4h12v4H830Z"/>
+    </g>
+    <g id="MedicalFloor_Walls">
+      <path id="MedicalFloor_Walls_3" class="st3" d="M917,947h4v2h-4V947Z"/>
+      <path id="MedicalFloor_Walls_11" class="st3" d="M910,1053h5v2h-5V1053Z"/>
+      <path id="MedicalFloor_Walls_20" class="st3" d="M912,1003h12v2h-12V1003Z"/>
+      <path id="MedicalFloor_Walls_24" class="st3" d="M938,932h9v1h-9V932Z"/>
+      <path id="MedicalFloor_Walls_26" class="st3" d="M874,981.5h2v12.5h-2V981.5Z"/>
+      <path id="MedicalFloor_Walls_49" class="st3" d="M908,1053h2v9h-2V1053Z"/>
+      <path id="MedicalFloor_Walls_54" class="st3" d="M927,967h2v13h-2V967Z"/>
+      <path id="MedicalFloor_Walls_65" class="st3" d="M926.79,1019h8.7v2h-8.7V1019Z"/>
+      <path id="MedicalFloor_Walls_73" class="st3" d="M874,999h2v15h-2V999Z"/>
+      <path id="MedicalFloor_Walls_78" class="st3" d="M920.25,1053h9.75v2h-9.75V1053Z"/>
+      <path id="MedicalFloor_Walls_83" class="st3" d="M856,911h2v5h-2V911Z"/>
+      <path id="MedicalFloor_Walls_87" class="st3" d="M908,1075h2v11.5h-2V1075Z"/>
+      <path id="MedicalFloor_Walls_106" class="st3" d="M894,1053h5v2h-5V1053Z"/>
+      <path id="MedicalFloor_Walls_118" class="st3" d="M947,927h2v7h-2V927Z"/>
+      <path id="MedicalFloor_Walls_137" class="st3" d="M856,900h2v5.67h-2V900Z"/>
+      <path id="MedicalFloor_Walls_142" class="st3" d="M926.44,947h11.56v2h-11.56V947Z"/>
+      <path id="MedicalFloor_Walls_149" class="st3" d="M891,1096h2v7h-2V1096Z"/>
+      <path id="MedicalFloor_Walls_161" class="st3" d="M812,989v2h-16v-2H812Z"/>
+      <path id="MedicalFloor_Walls_172" class="st3" d="M814,1002.33h2v2.67h-2V1002.33Z"/>
+      <path id="MedicalFloor_Walls_175" class="st3" d="M904,1053h4v2h-4V1053Z"/>
+      <path id="MedicalFloor_Walls_181" class="st3" d="M827,923h1v4h-1V923Z"/>
+      <path id="MedicalFloor_Walls_1611" class="st3" d="M835,995h-2v-9.5h2V995Z"/>
+      <path id="MedicalFloor_Walls_1612" class="st3" d="M835,1010.75h-2v-9.5h2V1010.75Z"/>
+      <path id="MedicalFloor_Walls_1613" class="st3" d="M836,973.5h-2v-9.5h2V973.5Z"/>
+      <path id="MedicalFloor_Walls_1614" class="st3" d="M836,955.5h-2v-6.5h2V955.5Z"/>
+      <path id="MedicalFloor_Walls_261" class="st3" d="M891,959.75h2v11.25h-2V959.75Z"/>
+      <path id="MedicalFloor_Walls_262" class="st3" d="M893,981v2h-17v-2H893Z"/>
+      <path id="MedicalFloor_Walls_263" class="st3" d="M891,976.92h2v4.08h-2V976.92Z"/>
+      <path id="MedicalFloor_Walls_731" class="st3" d="M874,1055.56h2v19.44h-2V1055.56Z"/>
+      <path id="MedicalFloor_Walls_732" class="st3" d="M874,1035h2v13.47h-2V1035Z"/>
+      <path id="MedicalFloor_Walls_1615" class="st3" d="M856,965.5h-2v-6.5h2V965.5Z"/>
+      <path id="MedicalFloor_Walls_1371" class="st3" d="M908,911h2v6.83h-2V911Z"/>
+      <path id="MedicalFloor_Walls_1372" class="st3" d="M947,916v2h-15.37v-2H947Z"/>
+      <path id="MedicalFloor_Walls_1373" class="st3" d="M898.94,911v2h-4.94v-2H898.94Z"/>
+      <path id="MedicalFloor_Walls_1374" class="st3" d="M908,911v2h-3.62v-2H908Z"/>
+      <path id="MedicalFloor_Walls_1375" class="st3" d="M881,916v2h-15.06v-2H881Z"/>
+      <path id="MedicalFloor_Walls_1376" class="st3" d="M859.72,916v2h-32.72v-2H859.72Z"/>
+      <path id="MedicalFloor_Walls_831" class="st3" d="M836,917.83h2v5h-2V917.83Z"/>
+      <path id="MedicalFloor_Walls_832" class="st3" d="M835.89,927.39h2v4.67h-2V927.39Z"/>
+      <path id="MedicalFloor_Walls_1377" class="st3" d="M870.42,932v2h-20.42v-2H870.42Z"/>
+      <path id="MedicalFloor_Walls_1378" class="st3" d="M893,932.06v2h-17.87v-2H893Z"/>
+      <path id="MedicalFloor_Walls_1379" class="st3" d="M843,932v2h-7.11v-2H843Z"/>
+      <path id="MedicalFloor_Walls_13710" class="st3" d="M891,934.08h2v6.84h-2V934.08Z"/>
+      <path id="MedicalFloor_Walls_13711" class="st3" d="M891,947h2v7.83h-2V947Z"/>
+      <path id="MedicalFloor_Walls_13712" class="st3" d="M910,949h2v7.83h-2V949Z"/>
+      <path id="MedicalFloor_Walls_13713" class="st3" d="M910,962.78h2v42.22h-2V962.78Z"/>
+      <path id="MedicalFloor_Walls_1421" class="st3" d="M914.61,932h11.83v2h-11.83V932Z"/>
+      <path id="MedicalFloor_Walls_1422" class="st3" d="M932.78,932h5.22v2h-5.22V932Z"/>
+      <path id="MedicalFloor_Walls_1423" class="st3" d="M927,965h3.83v2h-3.83V965Z"/>
+      <path id="MedicalFloor_Walls_1424" class="st3" d="M935.86,965h11.14v2h-11.14V965Z"/>
+      <path id="MedicalFloor_Walls_1425" class="st3" d="M911.72,980h25.84v2h-25.84V980Z"/>
+      <path id="MedicalFloor_Walls_541" class="st3" d="M922.5,995.83h2v9.17h-2V995.83Z"/>
+      <path id="MedicalFloor_Walls_542" class="st3" d="M922.5,982h2v8.25h-2V982Z"/>
+      <path id="MedicalFloor_Walls_543" class="st3" d="M947,971.87h2v21.13h-2V971.87Z"/>
+      <path id="MedicalFloor_Walls_1426" class="st3" d="M943.17,980h3.83v2h-3.83V980Z"/>
+      <path id="MedicalFloor_Walls_1427" class="st3" d="M956,986.25h23.83v2h-23.83V986.25Z"/>
+      <path id="MedicalFloor_Walls_1428" class="st3" d="M949,999.08v23.84h-2v-23.84H949Z"/>
+      <path id="MedicalFloor_Walls_651" class="st3" d="M919.78,1023h10.22v2h-10.22V1023Z"/>
+      <path id="MedicalFloor_Walls_652" class="st3" d="M932,1021v16h-2v-16H932Z"/>
+      <path id="MedicalFloor_Walls_653" class="st3" d="M926.79,1021h3.21v2h-3.21V1021Z"/>
+      <path id="MedicalFloor_Walls_654" class="st3" d="M892,1023h22.44v2h-22.44V1023Z"/>
+      <path id="MedicalFloor_Walls_655" class="st3" d="M910,1042v11.11h-2v-11.11H910Z"/>
+      <path id="MedicalFloor_Walls_656" class="st3" d="M894,1041.74v19.84h-2v-19.84H894Z"/>
+      <path id="MedicalFloor_Walls_733" class="st3" d="M892,1067h2v19h-2V1067Z"/>
+      <path id="MedicalFloor_Walls_734" class="st3" d="M906,1086v2h-6.92v-2H906Z"/>
+      <path id="MedicalFloor_Walls_735" class="st3" d="M894,1086v2h-6.92v-2H894Z"/>
+      <path id="MedicalFloor_Walls_13714" class="st3" d="M856,953h-2v-19h2V953Z"/>
+      <path id="MedicalFloor_Walls_13715" class="st3" d="M870,946h-2v-12h2V946Z"/>
+      <path id="MedicalFloor_Walls_657" data-name="MedicalFloor_Walls_65" class="st3" d="M942.32,1019h4.68v2h-4.68V1019Z"/>
+    </g>
+    <g id="MedicalFloor_Stairs">
+      <path id="MedicalFloor_Stairs_1" class="st4" d="M862,946h6v7h-6V946Z"/>
+      <path id="MedicalFloor_Stairs_2" class="st4" d="M856,945h5v8h-5V945Z"/>
+      <path id="MedicalFloor_Stairs_3" class="st4" d="M867,1083h7v8h-7V1083Z"/>
+      <path id="MedicalFloor_Stairs_4" class="st4" d="M941,1029h6v9h-6V1029Z"/>
+      <path id="MedicalFloor_Stairs_5" class="st4" d="M771,1017h6v11h-6V1017Z"/>
+      <path id="MedicalFloor_Stairs_6" class="st4" d="M796,983h8v7h-8V983Z"/>
+      <path id="MedicalFloor_Stairs_7" class="st4" d="M859,1083h7v7h-7V1083Z"/>
+      <path id="MedicalFloor_Stairs_8" class="st4" d="M932,1029h6v8h-6V1029Z"/>
+    </g>
+  </g>
+  <g id="UpperHighPlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="Upper High Platforms">
+    <g id="UpperHighPlatforms_Exterior">
+      <path class="st6" d="M863,1073v8h6.44v-8H863ZM858,1069h17v15h-1v20h-15v-15h8v-5h-9V1069ZM770,1032h5v8h8v6h-6v15h-8v-16l.08-5h.92V1032ZM941,1030h6v25h-15v-18h6v10h3V1030ZM780,968v3h50v-2M830,968h-50M838,933h30v28h-6v27h-56v1h-13v-1h-5.78l-.22.02v.98h-7v-.61l-4-.39h-1v-.14l-1-.14-3.61-1.27-.39-.04v1.59h-2v-1h-7v-1.46l-4-.38v2.84h-2v-1h-5v-1h-4v-1.9l-1-.1v-26l1-.33v-2.67h2v-1h3v-1h2v2h1l3-1h5v-1h1v1h4v-2h6v-1h34v1h23v1M830,954h6v-2h2v-19h1.54M932,886h14v9l-1,2h-6v4h-7V886Z"/>
+      <path class="st6" d="M932,1047v-26M947,1021v8M859,1097v-25M874,1072v11"/>
+    </g>
+    <g id="UpperHighPlatforms_Ground">
+      <path class="st2" d="M938,1037v10h3v-17h6v25h-15v-18H938ZM769.08,1040h.92v-8h5v8h8v6h-6v15h-8v-16L769.08,1040ZM939,897v4h-7v-15h14v9l-1,2H939ZM863,1081h6.44v-8h-6.44V1081ZM858,1084v-15h17v15H858ZM757,954h18v-3h32v17h-32l-1-2v5h56v17h-42.78l-6.43.47-4.79-.47-2-.28-3.61-1.27-25.39-2.45v-26L757,954ZM865,1089h2v-5h7v20h-15v-15H865Z"/>
+      <path id="UpperHighPlatforms_RampGround" class="st2" d="M800,966v-14h30v16h-30V966ZM781,979h3v1h-4v-1H781Z"/>
+      <path id="UpperHighPlatforms_Ground_FourthLanding" class="st2" d="M830,985v-31h6v-2h2v-19h30v28h-6v27h-32V985ZM758,985h-1v3h-2v-1h-5v-1h-4v-2h-1v-26h1v-3h2v-1h3v-1h2v2h4v-1h1v1h4v-2h1v1h4v-2h6v-1h7v20h30v17h-4v1h-13v-3h-6v3h-7v-1h-5v-2h-5v2h-2v-1h-7v-2H758Z"/>
+      <path class="st2" d="M932,1021h15v8h-9v18h-6V1021ZM859,1072h15v11h-8v14h-7V1072Z"/>
+    </g>
+    <g id="UpperHighPlatforms_Walls">
+      <path id="UpperHighPlatforms_Walls_16" class="st3" d="M852,933h2v20h-2V933Z"/>
+    </g>
+    <g id="UpperHighPlatforms_Rocks">
+      <path class="st1" d="M747.75,951c.82-.16,1.48.61,2.21.2.94-.53,3.14-.87,4.08-1.4.73-.41,1.38-.69,2.21-.73,4.4-.21,13.09-2,17.5-2.14.83-.03,4.46,2.34,4.25,2.71-.43.75-2.57.97-3,1.72-.21.37-1.42,2.66-2.25,2.7,0,0-13.12.67-17.5.88-.83.04-1.66.16-2.4.55-1.23.65-3.47,2.37-4.7,3.02-.74.39-1.36.49-1.79.49h-.72c-.43,0-1.45-.26-1.64-.64-.14-.27-.86-.45-1-.72-.19-.38,1.43-5.48,2.25-5.64C745.91,951.87,747.09,951.13,747.75,951ZM786.25,992q-1.25,0-2.49.14l-6.52-.28q-1.24.14-2.39-.35l-4.7-.02q-1.15-.49-2.4-.39l-10.5-.2q-1.25.1-1.89-.54l-.72-.72c-.43-.43-1.92-1.89-2.74-1.77l-6.34-.11c-.82.12-1.35-.91-1.78-1.34,0,0,.05-1.37-.14-1.78-.25-.55,1.78-.64,2.61-.64h21.5q1.25,0,2.32.64l2.86,1.72q1.07.64,2.32.53l20.5-1.78q1.25-.11,2.42.33l5.66,2.12c.78.29.75,3.44-.08,3.44L786.25,992ZM821,969l3,1-8,1,1-2H821Z"/>
+    </g>
+    <g id="UpperHighPlatforms_Stairs">
+      <path id="UpperHighPlatforms_Stairs_1" class="st4" d="M854,938h7v15h-7V938Z"/>
+      <path id="UpperHighPlatforms_Stairs_2" class="st4" d="M941,1030h6v17h-6V1030Z"/>
+      <path id="UpperHighPlatforms_Stairs_3" class="st4" d="M867,1084h7v13h-7V1084Z"/>
+      <path id="UpperHighPlatforms_Stairs_4" class="st4" d="M932,1029h6v18h-6V1029Z"/>
+      <path id="UpperHighPlatforms_Stairs_5" class="st4" d="M770,1032h5v8h-5V1032Z"/>
+      <path id="UpperHighPlatforms_Stairs_6" class="st4" d="M859,1083h7v14h-7V1083Z"/>
+      <path id="UpperHighPlatforms_Stairs_7" class="st4" d="M862,938h6v8h-6V938Z"/>
+      <path id="UpperHighPlatforms_Stairs_8" class="st4" d="M776,1041h7v5h-7V1041Z"/>
+    </g>
+    <g id="UpperHighPlatforms_Walls1">
+      <path id="UpperHighPlatforms_Walls_161" class="st3" d="M852,961h2v4.17h-2V961Z"/>
+    </g>
+    <g id="UpperHighPlatforms_Walls2">
+      <path id="UpperHighPlatforms_Walls_162" class="st3" d="M862.08,963.17v2h-8.08v-2H862.08Z"/>
+    </g>
+  </g>
+  <g id="Switchback4" class="st5" inkscape:groupmode="layer" inkscape:label="Switchback 4">
+    <g id="Switchback4_Exterior">
+      <path class="st6" d="M862,971v17h-56M806,971h24v-3h-28M802,951h5v1h23v2h6v-2h2v-19h30v28h-6v10h0"/>
+    </g>
+    <g id="Switchback4_Ground">
+      <path id="Switchback4_Ground_FourthLanding" class="st2" d="M862,971v17h-56v-17h24v-3h-28v-17h5v1h23v2h6v-2h2v-19h30v28h-6V971Z"/>
+      <g id="UpperHighPlatforms_Walls3">
+        <path id="UpperHighPlatforms_Walls_163" class="st3" d="M851.96,932.92h2v20h-2V932.92Z"/>
+      </g>
+      <g id="UpperHighPlatforms_Walls4">
+        <path id="UpperHighPlatforms_Walls_164" class="st3" d="M851.96,960.92h2v4.16h-2V960.92Z"/>
+      </g>
+      <g id="UpperHighPlatforms_Walls5">
+        <path id="UpperHighPlatforms_Walls_165" class="st3" d="M862.04,963.08v2h-8.08v-2H862.04Z"/>
+      </g>
+    </g>
+    <path id="UpperHighPlatforms_Stairs_11" class="st4" d="M854,937.92h7v15h-7V937.92Z"/>
+    <path id="UpperHighPlatforms_Stairs_71" class="st4" d="M862,937.92h6v8h-6V937.92Z"/>
+  </g>
+  <g id="TopPlatforms" class="st5" inkscape:groupmode="layer" inkscape:label="Top Platforms">
+    <g id="TopPlatforms_Exterior">
+      <path class="st6" d="M896,964v1.79l18-.07v24.28h5l2.33.5,2.56,1.14,2.11,1.36,5.5,2.5,3.78,2.64,3,2.44,2.39,2.42,1.44,2.53,1.39,2.33,1.39,3.51,2.11,3.63v32l-1,6h-15v-41l-.83-1.42-1.17-1.58-3-3h-8l-4,1v7h-22l-2,9-1.5,4.33-1.5,3.67-7,5-1.5,1.12-1.5.88-1.5.96-1.5,1.04v64h-15v-74.34l7.12-.95,6.88-2.71,2-1.96,3-4.04v-6h-3v-27h-7v9h-30v-9h-69v3h20v19h-9v3h17.08l-.08,8v33h-41v-41h18v-2.93l-30-.13v-54.94h60M804,968h-35v4h68v-4h-1v-16l.08-34h26.92v-1.72l.33-2.39.67-2.39v-43.5h28v18h-6l-2,26-4,2-3,8,2.5,1.56,2,1.22,2.5,2,4,4.22,1.67,3,3.33,6,1.8,6.22,1.2,6.78v11h0M939,905.06l1-.06h6v11h-13v-8l-.04-1h-.96v-21h14v11h-7V905.06ZM788,1034v-12h-24v12H788ZM868,980h2v-9h5v-5h6v-1l1-8-1-8.89-1.22-5.05-1.45-3.12-2.83-4.24-7.5-5.7h-8v2h8v32l-2-1v2h2V980Z"/>
+    </g>
+    <g id="TopPlatforms_Ground">
+      <path class="st2" d="M896,964v1.79l18-.07v24.28h5l2.33.5,2.56,1.14,2.11,1.36,5.5,2.5,3.78,2.64,3,2.44,2.39,2.42,1.44,2.53,1.39,2.33,1.39,3.51,2.11,3.63v32l-1,6h-15v-41l-.83-1.42-1.17-1.58-3-3h-8l-4,1v7h-22l-2,9-1.5,4.33-1.5,3.67-7,5-1.5,1.12-1.5.88-1.5.96-1.5,1.04v64h-15v-74.07l7.12-1.22,6.88-2.71,2-1.96,3-4.04v-6h-3v-27h-7v9h-30v-9h-69v3h20v19h-9v3h17.08l-.08,8v33h-41v-41h18v-2.93l-30-.13v-54.94h60v14h-35v4h68v-4h-1v-16l.08-34h26.92v-1.72l.33-2.39.67-2.39v-43.5h28v18h-6l-2,26-4,2-3,8,2.5,1.56,2,1.22,2.5,2,4,4.22,1.67,3,3.33,6,1.8,6.22,1.2,6.78v11H896ZM939,905.06l1-.06h6v11h-13v-8l-.04-1h-.96v-21h14v11h-7V905.06ZM788,1034v-12h-24v12H788ZM868,980h2v-9h5v-5h6v-1l1-8-1-8.89-1.22-5.05-1.45-3.12-2.83-4.24-7.5-5.7h-8v2h8v32l-2-1v2h2V980Z"/>
+    </g>
+    <g id="TopPlatforms_Walls">
+      <path id="TopPlatforms_Walls_1" class="st3" d="M930.33,1014h16.67v2h-16.67V1014Z"/>
+      <path id="TopPlatforms_Walls_3" class="st3" d="M881,964h3.92v2h-3.92V964Z"/>
+      <path id="TopPlatforms_Walls_28" class="st3" d="M859,1070h4.25v2h-4.25V1070Z"/>
+      <path id="TopPlatforms_Walls_38" class="st3" d="M766,989h23v2h-23V989Z"/>
+      <path id="TopPlatforms_Walls_40" class="st3" d="M766,987h3v2h-3V987Z"/>
+      <path id="TopPlatforms_Walls_70" class="st3" d="M854,933h2v20h-2V933Z"/>
+      <path id="TopPlatforms_Walls_76" class="st3" d="M766,968h3v4h-3V968Z"/>
+      <path id="TopPlatforms_Walls_84" class="st3" d="M862.04,915.52l4.25,1.29-.59,1.92-4.24-1.29L862.04,915.52Z"/>
+      <path id="TopPlatforms_Walls_94" class="st3" d="M838,987h30v1h-30V987Z"/>
+      <path id="TopPlatforms_Walls_281" class="st3" d="M869.79,1070h4.28v2h-4.28V1070Z"/>
+      <path id="TopPlatforms_Walls_4" class="st3" d="M915,1001.5v12.5h-2v-12.5H915Z"/>
+      <path id="TopPlatforms_Walls_41" class="st3" d="M915,965.58v26.25h-2v-26.25H915Z"/>
+      <path id="TopPlatforms_Walls_31" class="st3" d="M891.93,963.78h4.17v2h-4.17V963.78Z"/>
+      <path id="TopPlatforms_Walls_32" class="st3" d="M854,963h14v2h-14V963Z"/>
+      <path id="TopPlatforms_Walls_33" class="st3" d="M854,931h14v2h-14V931Z"/>
+      <path id="TopPlatforms_Walls_841" class="st3" d="M872.7,918.73l5.02,1.52-.58,1.91-5.02-1.52L872.7,918.73Z"/>
+    </g>
+    <g id="TopPlatforms_Rocks">
+      <path class="st1" d="M921.44,992.4c-.79-.28-4.58-1.79-4.8-2.72-.21-.88,2.72-2.36,2.72-2.36.43-.21,1.7-1.19,2.5-.96,2.06.06,6.29,1.17,7.66,1.21.67.01,1,.34,1.61.74,1.99,1.35,4.9,3.85,5.94,4.95.59.41,1.6.5,2.15.96.64.56.97,1.68,1.61,2.14.66.55,1.82,1.4,2.59,2.01.64.22,3.29,3.13,3.29,3.96,0,0-.58,1.32-.67,1.79.86.83,2.83.79,3.24,1.89.11.35.12.73.17,1.1.27,1.27.88,2.54.32,3.85-.6,1.15-.04,2.83-.73,3.84-.34.34-1.05-.15-1.62-.33-.69-.2-1.4-.05-2.09-.93-1.48-1.39-1.67-2.53-1.64-4.39,0-.83-.37-1.87-1.12-2.25l-1.45-1.34q-1.12-.56-1.37-1.79l-1.26-2.08c-.3-1.61-1.15-1.71-2.42-2.12-1.98-.54-2.9-2.53-4.92-3.08L921.44,992.4ZM888.75,1035.17c-2.16,3.38-6.76,5.28-9.09,8.25-.85.95-1.91,2.35-3.33,2.07-.49-.1-.82-.45-1.13-.89-.7-1-1.37-2.25-1.15-3.51.38-1.63,1.31-1.9,3.11-3.22,2.58-1.83,6.14-4.22,8.5-5.97,1.58-1.22,1.15-3.54,1.61-5.29.34-1.35,1.5-2.4,2.24-3.51,1.05-1.45,1.33-4.11,1.83-6.07.28-1.58.82-3.21,2.59-3.23,2.04-.11,2.64,2.31,2.92,4.14.15,1.36-.02,2.83-.87,3.77-.65.83-1.55,1.48-1.97,2.47-.59,1.55-.53,3.46-1.26,5.01-.99,2.14-3.11,3.56-3.91,5.82L888.75,1035.17ZM809.1,972.31c-.44-.77-.31-1.95-.48-2.83-.17-.94-.05-1.69.67-1.95,2.03-.73,4.26-1.6,6.17-1.44,3.02.23,7.96.59,10.19.78,1.86.09,2.69,1.87,1.94,3.55-.44,1.05-.73,2.37-1.67,3.09-1.18.74-1.69.3-3.18.3-1.45-.1-2.91-.2-4.38-.29-2.81-.23-5.2-.17-7.91-.84-.42-.05-.92.02-1.25-.27L809.1,972.31ZM887.75,920.77c.59.6,2.64,1.38,3.42,1.67,0,0,1.12,1.72,1.66,2.12.67.49,1.17,1.87,1.42,2.67.28.92,1.33,2.59,1.5,3.54.29,1.63-.51,3.33.75,4.23.52.37,3,.3,3.38,1.04.19.52.33,1.06.25,1.49-.05.78-.74,1.38-.73,1.95.11.83.93,1.53,1.28,2.31.63,1.19.4,2.93.45,4.42-.08,1.19.87,2.74-.18,3.67-1.24.76-1.62,1.94-1.62,3.37-.53.82-.49,2.75-1.56,2.94-.46.11-.91-.28-1.08-.84-.19-.72-.49-1.53-1.05-2.03q-.64-.32-.83-1.56l-1.62-10.52q-.19-1.24-.99-2.2l-3.4-4.08q-.8-.96-.8-1.92v-1.08c0-.64-3.17-2.08-3.71-2.71l-2.29-4.07c-.54-.64-2.52-.79-3.29-1.1l-1.04-1.12c-.78-.31-1.35-1.37-1.09-2.17,0,0,.69-2.69.84-3.58.76-4.62,1.52-3.35,3.75-4.25.43-.18,1.42,0,1.85-.18.77-.31.98-1.2.98-2.03v-1.5c0-.83.78-1.7,1.32-1.29.27.21,1.09-.13,1.36.08.54.41.76.58,1.28.96.8,1.47,2.32,3.21,2.27,4.62-.16,1.04-.79,1.68-1.23,2.63-.51.66-2.71,2.15-2.13,2.75C887.32,919.45,887.3,920.32,887.75,920.77ZM824.75,985.91q1.25.09,2.21.73l1.08.72q.96.64.64,1.28l-.36.72c-.21.43-1.84,1.95-2.67,1.88l-6.94-.24c-.83-.07-1.75-.69-2.39-.26l-1.36-.38q-.96.64-1.96-.11l-2-1.5q-1-.75-.36-1.71l.72-1.08q.64-.96,1.89-.87L824.75,985.91ZM787.25,955h-7q-1.25,0-.93-.96l.36-1.08q.32-.96,1.57-1.03l15.5-.86q1.25-.07,1.25,1.18v1.5q0,1.25-1.25,1.25h-9.5ZM863.15,906.76q-.15,1.24-.33,2.48l-.64,4.52q-.18,1.24-1.06,2.12l-1.24,1.24c-.59.59-5.43,1.15-6.13,1.88-1.48,1.55-8.5-1-8.5-1-1.83-1-4.64,1.85-5.41,1.54l-4.76-2.04c-.77-.31.88-4.46,1.71-4.46,1.74-2.05,4.4-2.43,7.03-2.12,1.67.07,2.89-.45,4.42-.14,3.89,1.41,7.31.37,7.32-3.9,0-1.33-1.44-3.45-1.12-4.76.96-3.91-2.24-4.56-1.97-7.66.09-1.84.99-3.12,1.48-5.07.36-2.47,2.04-4.26,3.32-6.27.64-1.23.57-2.76.8-3.83.24-1.25.83-1.94.83-3.45-.03-2.59-1.37-6.32.02-8.74.91-1.88,6.04-2.9,6.54-.37.32,1.99.15,5.58.42,7.98.15,3.73-.65,8.15-1.76,11.46-.41,1.56-.12,3.11.25,4.63.51,2.2.48,5.14.48,7.44L863.15,906.76ZM928.86,1007.99c.5.66,1.79,1.67,2.17,2.41l.41,4.48q.56,1.12-.4,1.44l-1.08.36c-.64.21-2.84-2.77-3.43-3.36-.72-.71-3.07-.59-3.84-1.25-.63-.55-.16-1.83-1-1.83l-2.45-.25c-.84,0-2.64.3-2.64-.13l.18-3.37c0-.43.66-1,1.5-1l5.96-.13c.83,0,2.41.54,2.91,1.21L928.86,1007.99ZM783.27,966.97h9.16c2.09.02,3.32-.1,4.33.3,1.25.56,2.48,2.11,2.84,3.5.58,2.61-5.1,3.34-7.11,3.08-2.43-.15-7.94-.52-10.24-.65-1.68-.14-3.59.5-4.93-.83-1.3-1.32.36-3.67,1.7-4.7,1.11-.79,2.9-.69,4.09-.7h.16,0ZM876.83,955.67c-.42-.43-2.45-3.95-2.66-4.75l-.13-5.92c-.21-.81-1.47-4.91-2.25-5.21,0,0-2.04-2.59-2.87-3.62-.6-.74-2.27-3.17-3.42-3.67-.99-.43-4.5.25-4.5.25-.78-.29-2.5-.99-2.5-1.42l1-1.96c0-.42,2.17-.37,3-.37l3.92.17c.83,0,4.84,1.8,5.54,2.25l1.54,2.76c.7.45,3.61,2.07,3.88,2.86l1.15,2.33c.27.8,1,1.95,1.64,2.38l.87,2.61q.96.64.96,1.89v7.5c0,.83-1.53,3.22-1.96,2.79L876.83,955.67ZM788.59,989.75c-1.36.67-2.49-.29-3.97-.55-1.85-.29-3.83.59-5.6-.17-2.23-.52-5-1.79-3.98-4.31,1.38-3.36,5.92.14,8.37-.15,3.29.12,8.13.02,11.35.05,1.07.02,2.18-.02,3.15.43,1.41.68,3.87,4.97,2.3,5.46-1.21.37-3.72.69-5,.73-2.22-.13-4.72-2.56-6.47-1.55L788.59,989.75ZM877.5,1015.66c.63,2.01.26,4.8-1.18,6.38-1.32,1.08-2.91,1.87-3.57,3.54-.88,1.41-2.63,3.05-4.23,3.59-1.94.44-5.94,1.08-8.55,1.57-.83.15-1.32.1-1.6-.49-.36-.71-.51-2.52.1-3.31.73-1.03,2.47-.72,3.29-1.84.49-.51,1.1-.75,1.82-.8,1.51-.09,3.27-1.25,4.5-2.34,1.74-1.93,4.22-3.21,5.55-5.49.93-1.93,2.33-4.38,3.8-.98L877.5,1015.66Z"/>
+    </g>
+    <g id="TopPlatforms_Stairs">
+      <path id="TopPlatforms_Stairs_1" class="st4" d="M863,938h5v15h-5V938Z"/>
+      <path id="TopPlatforms_Stairs_2" class="st4" d="M856,938h5v15h-5V938Z"/>
+      <path id="TopPlatforms_Stairs_3" class="st4" d="M867,1083h7v14h-7V1083Z"/>
+      <path id="TopPlatforms_Stairs_4" class="st4" d="M941,1029h6v18h-6V1029Z"/>
+      <path id="TopPlatforms_Stairs_5" class="st4" d="M932,1029h6v18h-6V1029Z"/>
+      <path id="TopPlatforms_Stairs_6" class="st4" d="M757,1022h5v9h-5V1022Z"/>
+      <path id="TopPlatforms_Stairs_7" class="st4" d="M764,1035h7v5h-7V1035Z"/>
+      <path id="TopPlatforms_Stairs_8" class="st4" d="M781,1015h8v6h-8V1015Z"/>
+      <path id="TopPlatforms_Stairs_9" class="st4" d="M790,1026h6v14h-6V1026Z"/>
+      <path id="TopPlatforms_Stairs_10" class="st4" d="M859,1083h7v14h-7V1083Z"/>
+      <path id="TopPlatforms_Stairs_11" class="st4" d="M783,1041h2v5h-2V1041Z"/>
+    </g>
+  </g>
+  <g id="HighShaft" class="st5" inkscape:groupmode="layer" inkscape:label="High Shaft">
+    <g id="HighShaft_Exterior">
+      <path class="st6" d="M765.39,1010.39c9.62-6.18,22.37-2.74,29.92,4.61,7.29,7.51,8.13,20.03,4.82,29.49-2.36,5.44-6.21,10.37-10.44,14.29-3.39,2.18-6.94,1.17-11.18.57-4.91-.89-11.51-.88-15.62-3.41-3.02-1.55-5-3.91-6.87-7.14-3.74-5.38-4.39-12.49-3.8-19.07.92-9.17,4.79-14.88,13-19.25L765.39,1010.39Z"/>
+    </g>
+    <g id="HighShaft_Ground">
+      <path class="st2" d="M765.39,1010.39c9.62-6.18,22.37-2.74,29.92,4.61,7.29,7.51,8.13,20.03,4.82,29.49-2.36,5.44-6.21,10.37-10.44,14.29-3.39,2.18-6.94,1.17-11.18.57-4.91-.89-11.51-.88-15.62-3.41-3.02-1.55-5-3.91-6.87-7.14-3.74-5.38-4.39-12.49-3.8-19.07.92-9.17,4.79-14.88,13-19.25L765.39,1010.39Z"/>
+    </g>
+    <g id="HighShaft_Stairs">
+      <path id="HighShaft_Stairs_1" class="st4" d="M766,1047h8v6h-8V1047Z"/>
+      <path id="HighShaft_Stairs_2" class="st4" d="M766,1026h6v8h-6V1026Z"/>
+      <path id="HighShaft_Stairs_3" class="st4" d="M790,1040h6v8h-6V1040Z"/>
+      <path id="HighShaft_Stairs_4" class="st4" d="M781,1034h9v4h-9V1034Z"/>
+    </g>
+  </g>
+</svg>
